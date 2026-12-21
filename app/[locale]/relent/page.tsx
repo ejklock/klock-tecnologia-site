@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 
 import { JsonLd } from "../../components/json-ld";
 import { SectionLabel } from "../../components/section-label";
-import { Steps } from "../../components/steps";
+import { Prose } from "../../components/prose";
 import { getDictionary } from "../../i18n/get-dictionary";
 import { isLocale } from "../../i18n/locales";
 import { localizedMetadata } from "../../i18n/metadata";
@@ -73,25 +73,10 @@ export default async function RelentPage({ params }: PageProps<"/[locale]/relent
                 </a>
               </div>
             </div>
-            <div className="spec">
-              <p className="spec__head mono-label">
-                <span>{t.panel.title}</span>
-                <span>{t.panel.file}</span>
-              </p>
-              <ul className="spec__tasks mono">
-                {t.panel.tasks.map((task) => (
-                  <li key={task} className="spec__task">
-                    <span aria-hidden="true" className="spec__task-mark">
-                      →
-                    </span>
-                    <span>{task}</span>
-                  </li>
-                ))}
-                <li className="spec__task spec__task--channel">
-                  <span aria-hidden="true">⌁</span>
-                  <span>{t.panel.channel}</span>
-                </li>
-              </ul>
+            <div className="hero-note">
+              <p className="hero-note__title mono-label">{t.panel.title}</p>
+              <p className="hero-note__text">{t.panel.text}</p>
+              <p className="hero-note__channel mono">{t.panel.channel}</p>
             </div>
           </div>
         </div>
@@ -108,26 +93,14 @@ export default async function RelentPage({ params }: PageProps<"/[locale]/relent
         </div>
       </section>
 
-      <section id="how" className="band band--flush-top">
+      <section id="how" className="band band--alt">
         <div className="container">
           <SectionLabel index="02">{t.how.label}</SectionLabel>
           <h2 className="section-heading section-heading--spaced">{t.how.title}</h2>
-          <Steps steps={t.how.steps} />
-          <div className="channels mono">
-            <span className="channels__label mono-label">{t.how.channels.label}</span>
-            <span className="channels__item">
-              <span aria-hidden="true" className="channels__dot" />
-              {t.how.channels.telegram}
-            </span>
-            <span className="channels__item channels__item--soon">
-              <span aria-hidden="true" className="channels__dot channels__dot--off" />
-              {t.how.channels.email}
-            </span>
-            <span className="channels__item channels__item--soon">
-              <span aria-hidden="true" className="channels__dot channels__dot--off" />
-              {t.how.channels.other}
-            </span>
-          </div>
+          <Prose paragraphs={t.how.paragraphs} />
+          <p className="channels-text">
+            {t.how.channels.label}: {t.how.channels.telegram}. {t.how.channels.email}. {t.how.channels.other}.
+          </p>
         </div>
       </section>
 
@@ -135,14 +108,7 @@ export default async function RelentPage({ params }: PageProps<"/[locale]/relent
         <div className="container">
           <SectionLabel index="03">{t.principles.label}</SectionLabel>
           <h2 className="section-heading section-heading--spaced">{t.principles.title}</h2>
-          <ul className="principles">
-            {t.principles.items.map((item) => (
-              <li key={item.title} className="principles__item">
-                <h3 className="principles__title">{item.title}</h3>
-                <p className="principles__text">{item.text}</p>
-              </li>
-            ))}
-          </ul>
+          <Prose paragraphs={t.principles.paragraphs} />
         </div>
       </section>
 
@@ -153,14 +119,10 @@ export default async function RelentPage({ params }: PageProps<"/[locale]/relent
             <h2 className="section-heading">{t.byok.title}</h2>
             <p className="byok__text">{t.byok.text}</p>
           </div>
-          <ul aria-label={t.byok.providersLabel} className="provider-list mono">
-            {t.byok.providers.map((provider) => (
-              <li key={provider.name} className="provider-list__item">
-                <span>{provider.name}</span>
-                <span className="provider-list__models">{provider.models}</span>
-              </li>
-            ))}
-          </ul>
+          <p className="byok__providers">
+            {t.byok.providersLabel}:{" "}
+            {t.byok.providers.map((provider) => `${provider.name} (${provider.models})`).join(", ")}.
+          </p>
         </div>
       </section>
 

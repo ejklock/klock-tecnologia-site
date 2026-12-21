@@ -22,61 +22,34 @@ export const pt = {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA"],
     title: "Código antigo. Cuidado novo.",
     subtitle:
-      "Seu nome na frente. A gente nos bastidores. Cuidamos do sistema que já está no ar — correção, integração, segurança e evolução — sem parar a operação e sem aparecer para o seu cliente.",
-    primary: "Falar com a gente",
+      "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses — manutenção, segurança e agentes com controle, nos bastidores, com seu nome na frente.",
+    primary: "Chama a Klock",
     primarySubject: "Sistema em produção — conversa",
     secondary: "Ver como ajudamos",
-    spec: {
-      title: "Resumo honesto",
-      file: "klock.spec",
-      rows: [
-        { key: "Para quem", value: "Agências e software houses · Brasil e EUA" },
-        { key: "Nos bastidores", value: "Seu nome na frente. O nosso, não." },
-        { key: "Sistema antigo", value: "PHP · Laravel · CodeIgniter · Node · React/Next" },
-        { key: "Segurança", value: "Fato conferido. Correção testada." },
-        { key: "Dev único", value: "Ele descansa. O sistema, não." },
-        { key: "Contrato", value: "Nem tempo integral. Nem sumido." },
-        { key: "IA", value: "IA ajuda. Quem decide é gente." },
-      ],
-      now: "Agora",
-      clocks: { saoPaulo: "SAO", newYork: "NYC", portland: "PDX", lisbon: "LIS" },
-    },
+    now: "Agora",
+    clocks: { saoPaulo: "SAO", newYork: "NYC", portland: "PDX", lisbon: "LIS" },
   },
   moat: {
     label: "Por que a Klock",
     title: "Não é só mais um dev.",
     intro:
       "Dev bom tem bastante. O difícil é achar quem entra num sistema antigo, entende rápido, cuida da segurança, não expõe seu cliente e continua por perto quando o mês aperta. É esse o trabalho.",
-    items: [
+    paragraphs: [
       {
-        title: "Seu nome na frente",
-        text: "Trabalhamos nos bastidores da sua agência ou software house. Para o cliente final, quem entregou foi você. Discrição não é favor: é parte do serviço.",
-        tagsLabel: "Na prática",
-        tags: ["Bastidores", "Sem exposição", "Brasil e EUA"],
+        lead: "Seu nome na frente.",
+        text: "Trabalhamos nos bastidores da sua agência ou software house, no Brasil ou nos Estados Unidos. Para o cliente final, quem entregou foi você. Discrição aqui não é favor nem promessa de apresentação: é parte do serviço, do primeiro acesso ao último relatório.",
       },
       {
-        title: "Sistema antigo, sem drama",
-        text: "Entramos no código que já existe, entendemos o que ele faz e melhoramos em passos pequenos. Sem propor reescrever tudo só porque é mais bonito.",
-        tagsLabel: "Na prática",
-        tags: ["PHP", "Laravel", "Node", "React/Next"],
+        lead: "Sistema antigo, sem drama.",
+        text: "Entramos no código que já existe — PHP, Laravel, CodeIgniter, Node, React/Next — entendemos o que ele faz e melhoramos em passos pequenos, com teste e caminho de volta. Sem propor reescrever tudo só porque ficaria mais bonito. E a segurança vem antes do susto: acompanhamos as correções críticas de PHP e Node, conferimos o fato, corrigimos e provamos. Quando uma versão antiga fica sem correção oficial, tratamos o risco caso a caso. Não fingimos que ele sumiu.",
       },
       {
-        title: "Segurança antes do susto",
-        text: "Acompanhamos correções críticas de PHP e Node, conferimos o fato, corrigimos e testamos. Quando uma versão antiga fica sem correção oficial, tratamos o risco caso a caso — não fingimos que ele sumiu.",
-        tagsLabel: "Na prática",
-        tags: ["PHP", "Node", "Correção testada"],
+        lead: "IA ajuda. Quem decide é gente.",
+        text: "Usamos IA para ler código desconhecido, procurar problema e testar mais do que daria tempo na mão. Isso deixa a manutenção mais rápida e mais consistente. A decisão, porém, continua com uma pessoa sênior, com nome e responsabilidade pelo que entra em produção. Rápido, sim. No automático, não.",
       },
       {
-        title: "IA ajuda. Quem decide é gente.",
-        text: "Usamos IA para ler código desconhecido, procurar problema e testar mais. A decisão continua humana, com nome e responsabilidade. Rápido, sim. No automático, não.",
-        tagsLabel: "Na prática",
-        tags: ["Leitura rápida", "Mais testes", "Decisão humana"],
-      },
-      {
-        title: "O contrato muda com o mês",
-        text: "Começa pequeno, aumenta quando aperta e diminui quando acalma. Você não contrata um dev inteiro para resolver um mês puxado — nem fica sozinho no mês seguinte.",
-        tagsLabel: "Na prática",
-        tags: ["Fracional", "Mês a mês", "Sem letra miúda"],
+        lead: "O contrato muda com o mês.",
+        text: "Começa pequeno, aumenta quando aperta e diminui quando acalma. Você não precisa contratar um dev inteiro para atravessar um mês puxado, nem fica sozinho no mês seguinte. Nem tempo integral. Nem sumido.",
       },
     ],
   },
@@ -84,42 +57,18 @@ export const pt = {
     label: "Quando chamam a gente",
     title: "Situações reais. Sem rodeio.",
     intro: "Se alguma destas frases parece familiar, provavelmente dá para ajudar.",
-    items: [
+    paragraphs: [
       {
-        title: "“Nosso único dev vai tirar férias.”",
-        text: "Cobrimos a ausência para ele descansar de verdade. Correção urgente, dúvida do cliente e sistema no ar — sem transformar férias em plantão disfarçado.",
-        tagsLabel: "Situação",
-        tags: ["Férias", "Licença", "Sobrecarga"],
+        lead: "“Nosso único dev vai tirar férias.”",
+        text: "Cobrimos a ausência para ele descansar de verdade: correção urgente, dúvida do cliente e sistema no ar, sem transformar férias em plantão disfarçado. O mesmo vale para licença e sobrecarga. E quando o problema é só um mês apertado, sem espaço para contratar, o reforço sênior entra pelo tamanho do mês e o contrato diminui quando acalma.",
       },
       {
-        title: "“Saiu uma falha crítica. E agora?”",
-        text: "Conferimos se o seu sistema está exposto, corrigimos, testamos e deixamos registrado o que foi feito. PHP, Node e dependências entram na mesma rotina.",
-        tagsLabel: "Situação",
-        tags: ["Segurança", "PHP", "Node"],
+        lead: "“Saiu uma falha crítica. E agora?”",
+        text: "Conferimos se o seu sistema está mesmo exposto, corrigimos, testamos e deixamos registrado o que foi feito — PHP, Node e as bibliotecas do projeto na mesma rotina, sem alarmismo e sem deixar para depois. Também é assim quando vocês assumem um sistema que não conhecem: lemos o código, mapeamos o que importa e começamos pelo que dói. Trocar de time não precisa significar trocar de problema.",
       },
       {
-        title: "“Assumimos um sistema que não conhecemos.”",
-        text: "Lemos o código, mapeamos o que importa e começamos pelo que dói. A troca de time não precisa virar troca de problema.",
-        tagsLabel: "Situação",
-        tags: ["Código de outro dev", "Transição", "Manutenção"],
-      },
-      {
-        title: "“É na ligação que quebra.”",
-        text: "Integração com outro sistema, serviço externo ou programa instalado no cliente: achamos onde a conversa falha e deixamos ela mais confiável.",
-        tagsLabel: "Situação",
-        tags: ["Integrações", "APIs", "Sistema externo"],
-      },
-      {
-        title: "“O portal precisa continuar no ar.”",
-        text: "Portal institucional, com ou sem painel de conteúdo: correção, segurança, velocidade e evolução sem derrubar o que o público já usa.",
-        tagsLabel: "Situação",
-        tags: ["Portal", "Conteúdo", "Segurança"],
-      },
-      {
-        title: "“Este mês apertou. Não dá para contratar.”",
-        text: "Reforço sênior pelo tamanho do mês. Quando acalma, o contrato diminui. Nem tempo integral. Nem sumido.",
-        tagsLabel: "Situação",
-        tags: ["Fracional", "Reforço", "Mês puxado"],
+        lead: "“É na ligação que quebra.”",
+        text: "Quase sempre é. Integração com outro sistema, serviço externo ou programa instalado no cliente: achamos onde a conversa falha e deixamos ela mais confiável. Vale também para o portal institucional que precisa continuar no ar, com ou sem painel de conteúdo — correção, segurança e velocidade sem derrubar o que o público já usa.",
       },
     ],
   },
@@ -128,42 +77,22 @@ export const pt = {
     title: "Cuidar, ligar, proteger, evoluir.",
     intro:
       "Quase todo sistema antigo tem o mesmo conjunto de problemas: algo quebra, algo não conversa, algo ficou inseguro e ninguém tem tempo. A gente cuida dessas quatro frentes.",
-    items: [
+    paragraphs: [
       {
-        title: "Manutenção do que já está no ar",
-        text: "Correção de erro, atualização de versão e de bibliotecas, testes e melhorias pequenas. O sistema continua trabalhando enquanto melhora.",
-        tagsLabel: "Tecnologias",
-        tags: ["Laravel", "PHP / CodeIgniter", "Node / NestJS", "React/Next"],
+        lead: "Cuidar do que já está no ar.",
+        text: "Correção de erro, atualização de versão e de bibliotecas, testes e melhorias pequenas, em Laravel, PHP e CodeIgniter, Node e NestJS, React e Next. O sistema continua trabalhando enquanto melhora, e evolui por partes: reescrever do zero só quando fizer sentido, com o motivo explicado em português claro. Publicar também faz parte do cuidado — Docker e publicação automática bem mantidos, o mesmo caminho do código ao ar, toda vez. Menos ritual manual, menos surpresa na sexta-feira.",
       },
       {
-        title: "Integrações que param de quebrar",
-        text: "Ligação entre sistemas, filas de mensagens e serviços externos. O risco costuma morar na conversa entre eles — é lá que olhamos primeiro.",
-        tagsLabel: "Tecnologias",
-        tags: ["APIs", "GraphQL", "RabbitMQ", "Sistema desktop"],
+        lead: "Ligar sem quebrar.",
+        text: "Integrações entre sistemas, APIs, GraphQL, filas de mensagens como RabbitMQ e programas desktop instalados no cliente. O risco costuma morar na conversa entre as partes, não dentro de cada uma. É lá que olhamos primeiro, e é lá que deixamos registro, limite e caminho de volta.",
       },
       {
-        title: "Segurança no dia a dia",
-        text: "Correção de falhas, leitura do risco e relatório claro do que foi achado e do que foi feito. Antes do incidente, não depois do prejuízo.",
-        tagsLabel: "Na prática",
-        tags: ["Falhas críticas", "Relatório claro", "Correção testada"],
+        lead: "Proteger antes do incidente.",
+        text: "Correção de falhas, leitura honesta do risco e relatório claro do que foi achado e do que foi feito. Antes do prejuízo, não depois. Segurança aqui não é um projeto com data para acabar: é rotina, enquanto o sistema estiver no ar.",
       },
       {
-        title: "Cobertura do dev único",
-        text: "Férias, licença ou sobrecarga: entramos como reforço e devolvemos a casa arrumada. Somos cobertura, não substituição.",
-        tagsLabel: "Na prática",
-        tags: ["Férias", "Licença", "Sobrecarga"],
-      },
-      {
-        title: "Evolução sem reescrever tudo",
-        text: "Melhorar por partes, com teste e caminho de volta. Reescrever do zero só quando fizer sentido — e com o motivo explicado em português claro.",
-        tagsLabel: "Na prática",
-        tags: ["Passos pequenos", "Testes", "Caminho de volta"],
-      },
-      {
-        title: "Publicar sem prender a respiração",
-        text: "Docker e publicação automática bem cuidados: o mesmo caminho, do código ao ar, toda vez. Menos ritual manual, menos surpresa na sexta-feira.",
-        tagsLabel: "Tecnologias",
-        tags: ["Docker", "CI/CD", "Publicação repetível"],
+        lead: "Cobrir quem não pode parar.",
+        text: "Férias, licença ou sobrecarga do dev único: entramos como reforço, cuidamos da casa e devolvemos tudo arrumado, com o que foi feito registrado. Somos cobertura, não substituição. Ele descansa. O sistema, não.",
       },
     ],
   },
@@ -172,36 +101,14 @@ export const pt = {
     title: "Seu sistema, pronto para agentes.",
     intro:
       "Não precisa ser sistema antigo. Qualquer aplicação em uso — atual, em produção, com gente dependendo dela — pode ficar pronta para agentes. E agente de IA não precisa da chave da casa inteira: API limpa, uma CLI quando faz sentido e servidor MCP com permissão, limite e registro de tudo o que foi feito.",
-    items: [
+    paragraphs: [
       {
-        title: "Consultar sem fuçar o banco",
-        text: "O agente lê pedidos, tarefas e status por uma porta feita para isso. Nada de acesso direto ao banco nem de senha compartilhada em arquivo esquecido.",
-        tagsLabel: "Na prática",
-        tags: ["API limpa", "Só leitura", "Permissão certa"],
+        lead: "Agente sem a chave da casa inteira.",
+        text: "O agente consulta pedidos, tarefas e status por uma porta feita para isso, sem fuçar o banco e sem senha compartilhada em arquivo esquecido. Quando precisa agir — abrir um chamado, atualizar uma tarefa, lançar uma hora — age dentro do limite combinado, e cada ação fica registrada para você conferir depois. O repetitivo ele prepara; o que importa, uma pessoa aprova antes. E a documentação acompanha: viva, no formato que o agente lê sem adivinhar, dizendo o que o sistema faz, onde mexer e o que não tocar.",
       },
       {
-        title: "Agir com limite e registro",
-        text: "Abrir chamado, atualizar tarefa, lançar hora: o agente age dentro do que foi permitido, e cada ação fica registrada para você conferir depois.",
-        tagsLabel: "Na prática",
-        tags: ["Servidor MCP", "Limite claro", "Tudo registrado"],
-      },
-      {
-        title: "Rotina com aprovação humana",
-        text: "O que é repetitivo, o agente prepara. O que importa, uma pessoa aprova antes. Automação boa sabe onde parar.",
-        tagsLabel: "Na prática",
-        tags: ["Rotina", "Aprovação humana", "Sem surpresa"],
-      },
-      {
-        title: "Documentação que o agente entende",
-        text: "Documentação viva, no formato que agente lê sem adivinhar: o que o sistema faz, onde mexer e o que não tocar. Menos chute, mais trabalho certo.",
-        tagsLabel: "Na prática",
-        tags: ["Documentação viva", "Contexto claro", "Menos chute"],
-      },
-      {
-        title: "IA descobre. Código repete.",
-        text: "Nem tudo precisa rodar na IA. Às vezes o processo que hoje depende de um provider pode sair de lá e virar código no seu sistema: a IA ajuda a descobrir o padrão, e o seu código repete — mais barato, rápido, testável e auditável. A IA fica onde ela é boa, interpretando e propondo. A regra fica com você.",
-        tagsLabel: "Na prática",
-        tags: ["Sem prender ao provider", "Determinístico", "Sob seu controle"],
+        lead: "IA descobre. Código repete.",
+        text: "Nem tudo precisa rodar na IA. Às vezes o processo que hoje depende de um provider, e prende você a ele, pode sair de lá e virar código no seu próprio sistema. A IA ajuda a descobrir o padrão; o seu código repete, de forma determinística — mais barato, mais rápido, testável e auditável. A IA fica onde ela é boa, interpretando e propondo. A regra fica sob o seu controle.",
       },
     ],
     proofLabel: "Prova pública",
@@ -230,24 +137,18 @@ export const pt = {
     title: "Depois não é plano.",
     intro:
       "Falha crítica não espera a sprint. Acompanhamos os avisos de PHP, Node e das bibliotecas do projeto, conferimos o que é fato e corrigimos com teste antes de publicar.",
-    items: [
+    paragraphs: [
       {
-        title: "Conferir antes de assustar",
-        text: "Nem todo aviso vira emergência e nem toda emergência aparece no aviso. Lemos a fonte, vemos se o seu sistema está exposto e só então mexemos.",
-        tagsLabel: "Na prática",
-        tags: ["Fonte oficial", "Exposição real", "Sem alarmismo"],
+        lead: "Conferir antes de assustar.",
+        text: "Nem todo aviso vira emergência, e nem toda emergência aparece no aviso. Lemos a fonte oficial, vemos se o seu sistema está de fato exposto e só então mexemos. Fato conferido primeiro; alarme, só se merecer.",
       },
       {
-        title: "Corrigir e provar",
-        text: "Correção aplicada, teste rodando e registro do que mudou. Se a versão antiga não tem correção oficial, explicamos o risco e o caminho possível, sem promessa mágica.",
-        tagsLabel: "Na prática",
-        tags: ["Correção", "Teste", "Registro"],
+        lead: "Corrigir e provar.",
+        text: "Correção aplicada, teste rodando e registro do que mudou. Se a versão antiga não tem correção oficial, explicamos o risco e o caminho possível, sem promessa mágica. Depois não é plano — mas pressa sem prova também não.",
       },
       {
-        title: "Ferramenta ajuda. Gente responde.",
-        text: "Usamos ferramentas abertas e IA para procurar problema mais rápido. Quem decide o que entra em produção é uma pessoa sênior, não um robô otimista.",
-        tagsLabel: "Na prática",
-        tags: ["Ferramentas abertas", "IA", "Decisão humana"],
+        lead: "Ferramenta ajuda. Gente responde.",
+        text: "Ferramentas abertas e IA ajudam a procurar problema mais rápido e a testar mais. Quem decide o que entra em produção continua sendo uma pessoa sênior, não um robô otimista.",
       },
     ],
     tools: {
@@ -273,12 +174,7 @@ export const pt = {
     tagline: "Um agente de IA que acompanha pendências por você.",
     text: "Remarcar uma consulta, cobrar um orçamento, pedir um documento. O Relent conversa com a outra parte, insiste com educação ao longo dos dias e te chama quando resolve — ou quando precisa de uma decisão sua.",
     cta: "Conhecer o Relent",
-    steps: [
-      { title: "Você descreve", text: "O que precisa e com quem, em linguagem natural." },
-      { title: "Você confirma", text: "Vira uma tarefa com objetivo claro. Só começa com o seu ok." },
-      { title: "Ele conversa e insiste", text: "Lê cada resposta e retoma no intervalo certo." },
-      { title: "Ele conclui ou te chama", text: "Para quando resolve. Te avisa se precisar de você." },
-    ],
+    flow: "Você descreve o que precisa, em linguagem natural, e confirma antes de qualquer coisa começar. O Relent conversa com a outra parte, lê cada resposta e insiste no intervalo certo, por dias se for preciso. Quando resolve, para e te avisa. Quando aparece uma recusa, ou uma decisão que só você pode tomar, ele te chama. Insistente, nunca inconveniente.",
   },
   openSource: {
     label: "Open source",
@@ -289,41 +185,32 @@ export const pt = {
       "living-docs-skill": {
         description:
           "Skill para agentes de IA que mantém a documentação do projeto viva: constituição, ADRs, PRDs e diagramas Mermaid, sem drift.",
-        tags: ["Agent skill", "Claude Code", "Cursor"],
       },
       "claude-code-mode": {
         description:
           "Code mode para o Claude Code: o modelo escreve um único script que chama as ferramentas da sessão — só o resultado volta.",
-        tags: ["Claude Code", "Tokens"],
       },
       "claude-mermaid-render": {
         description:
           "Plugin que renderiza diagramas Mermaid no transcript: cards Unicode coloridos no terminal, SVG nativo no desktop.",
-        tags: ["Claude Code", "Mermaid"],
       },
       "claude-usage-mod": {
         description: "Barra acima do prompt com cache, tokens, custo e limites de 5h/7d com contagem regressiva e previsão.",
-        tags: ["Claude Code", "Observabilidade"],
       },
       "claude-cache-statusline": {
         description: "Statusline em Rust: tokens acumulados, cache, custo, MCPs ativos e tokens por segundo.",
-        tags: ["Rust", "Claude Code"],
       },
       "pi-claude-hooks": {
         description: "Hooks no formato settings.json do Claude Code rodando no agente Pi, com paridade de comportamento.",
-        tags: ["Pi", "Hooks"],
       },
       "jira-cli": {
         description: "CLI para navegar e ler o Jira Cloud direto do terminal, em um único binário Rust.",
-        tags: ["Rust", "CLI"],
       },
       "active-collab-cli": {
         description: "CLI multiplataforma para ActiveCollab self-hosted (REST API v1): consulte tarefas direto do terminal.",
-        tags: ["CLI", "ActiveCollab"],
       },
       "docker-php-env-generate": {
         description: "Gera ambientes Docker Compose prontos para aplicações PHP em minutos.",
-        tags: ["PHP", "Docker"],
       },
     },
   },
@@ -332,36 +219,18 @@ export const pt = {
     title: "Trabalho real. Nome guardado.",
     intro:
       "Os clientes finais não aparecem aqui porque o trabalho foi feito nos bastidores de parceiros. Dá para mostrar o tipo de sistema, o problema e o que foi feito. O resto é discrição — e ela também é prova.",
-    items: [
+    paragraphs: [
       {
-        title: "Plataforma de marca esportiva global",
-        text: "Sistema em produção atendido via consultoria americana. Manutenção contínua, atualização de bibliotecas, correções de segurança e evolução dos blocos de conteúdo, sem tirar a plataforma do ar.",
-        tagsLabel: "Tecnologias",
-        tags: ["Laravel", "Next.js", "Segurança"],
+        lead: "Marca esportiva global e self-storage americano.",
+        text: "Numa plataforma de marca esportiva global, atendida via consultoria americana, fazemos a manutenção contínua de um sistema Laravel e Next.js em produção: bibliotecas atualizadas, falhas de segurança corrigidas e blocos de conteúdo evoluindo sem tirar a plataforma do ar. Para uma empresa americana de self-storage, assumimos o site e o painel em Laravel e React no meio de uma troca de time, com regras complexas e várias integrações. A operação continuou. As entregas não perderam ritmo.",
       },
       {
-        title: "Site e painel de empresa americana de self-storage",
-        text: "Assumimos um sistema com regras complexas e várias integrações durante uma troca de time. A operação continuou e as entregas não perderam ritmo.",
-        tagsLabel: "Tecnologias",
-        tags: ["Laravel", "React", "Integrações"],
+        lead: "Clube de fidelidade e sistema antigo ligado ao desktop.",
+        text: "Num clube de fidelidade de um grande grupo brasileiro, evoluímos uma plataforma em produção feita de serviços em NestJS conversando por GraphQL, REST e fila RabbitMQ, com React na frente. Em outro cliente, um sistema PHP antigo, em CodeIgniter, muito apoiado no banco de dados e em integrações críticas: melhoramos a ligação com o QuickBooks Desktop instalado no cliente e seguimos cuidando do conjunto.",
       },
       {
-        title: "Clube de fidelidade de grande grupo brasileiro",
-        text: "Evolução de uma plataforma de fidelidade em produção, com serviços separados conversando entre si e fila de mensagens no meio do caminho.",
-        tagsLabel: "Tecnologias",
-        tags: ["NestJS", "GraphQL + REST", "React", "RabbitMQ"],
-      },
-      {
-        title: "Aplicação antiga ligada a programa desktop",
-        text: "Sistema PHP antigo, muito apoiado no banco de dados e em integrações críticas. Melhoramos a ligação com o programa financeiro instalado no cliente e seguimos cuidando do conjunto.",
-        tagsLabel: "Tecnologias",
-        tags: ["PHP", "CodeIgniter", "QuickBooks Desktop"],
-      },
-      {
-        title: "Portais institucionais em produção",
-        text: "Manutenção de portais corporativos, com ou sem painel de conteúdo: segurança, velocidade, integrações e evolução do que o público vê.",
-        tagsLabel: "Na prática",
-        tags: ["Portal", "Conteúdo", "Segurança"],
+        lead: "Portais que precisam ficar no ar.",
+        text: "Também cuidamos de portais institucionais em produção, com ou sem painel de conteúdo. Segurança, velocidade, integrações e a evolução do que o público vê, mês após mês, sem transformar cada ajuste num evento.",
       },
     ],
   },
@@ -404,19 +273,14 @@ export const pt = {
   process: {
     label: "Como trabalhamos",
     title: "Conversa direta. Papel assinado. Entrega em partes.",
-    stepPrefix: "ETAPA",
-    steps: [
+    paragraphs: [
       {
-        title: "Você fala com quem faz",
-        text: "Sem camada de atendimento no meio. Quem ouve o problema é quem abre o código.",
+        lead: "Você fala com quem faz.",
+        text: "Sem camada de atendimento no meio: quem ouve o problema é quem abre o código. O combinado vai por escrito antes de começar — escopo, tamanho do mês e preço. Se o mês mudar, o contrato muda junto, também por escrito, sem letra miúda.",
       },
       {
-        title: "Combinado por escrito",
-        text: "Escopo, tamanho do mês e preço combinados antes. Se o mês mudar, o contrato muda junto — também por escrito.",
-      },
-      {
-        title: "Entrega que dá para conferir",
-        text: "Partes pequenas, teste e registro do que mudou. Nada de caixa-preta no fim do mês.",
+        lead: "Entrega que dá para conferir.",
+        text: "Trabalhamos em partes pequenas, com teste e registro do que mudou em cada uma. Você sabe o que entrou, por que entrou e como voltar atrás se precisar. Nada de caixa-preta no fim do mês.",
       },
     ],
   },
@@ -428,12 +292,9 @@ export const pt = {
   about: {
     label: "Sobre",
     title: "Pequena por escolha. Sênior por necessidade.",
-    text: "A Klock nasceu em 2020, em Cuiabá. Trabalhamos nos bastidores de agências e software houses do Brasil e dos Estados Unidos, cuidando dos sistemas dos clientes delas. Pouca gente, muita responsabilidade e nenhuma vontade de virar uma fábrica de devs.",
-    facts: [
-      { key: "Experiência", value: "10+ anos" },
-      { key: "Fundação", value: "2020" },
-      { key: "Sede", value: "Cuiabá, MT" },
-      { key: "Atuação", value: "BR · EUA" },
+    paragraphs: [
+      "A Klock nasceu em 2020, em Cuiabá, e continua pequena por escolha. Trabalhamos nos bastidores de agências e software houses do Brasil e dos Estados Unidos, cuidando dos sistemas dos clientes delas — sistemas antigos que não podem parar e sistemas atuais que precisam continuar evoluindo.",
+      "São mais de dez anos de experiência em plataformas web e sistemas distribuídos, com pouca gente e muita responsabilidade. Nenhuma vontade de virar uma fábrica de devs. Sênior por necessidade, discreto por princípio.",
     ],
   },
   founder: {
@@ -483,9 +344,8 @@ export const pt = {
     waitlistSubject: "Lista de espera do Relent",
     panel: {
       title: "Pedidos típicos",
-      file: "relent.tasks",
-      tasks: ["Remarcar uma consulta", "Cobrar um orçamento da oficina", "Pedir um documento ao síndico"],
-      channel: "Canal: Telegram · e-mail em breve",
+      text: "Remarcar uma consulta. Cobrar um orçamento da oficina. Pedir um documento ao síndico. Coisas pequenas, chatas e fáceis de esquecer — exatamente o tipo de pendência que o Relent acompanha até o fim.",
+      channel: "Hoje pelo Telegram. E-mail em breve.",
     },
     problem: {
       label: "O problema",
@@ -501,41 +361,28 @@ export const pt = {
         email: "E-mail · em breve",
         other: "Outros canais · em breve",
       },
-      steps: [
-        { title: "Você descreve", text: "Em linguagem natural: o que precisa e com quem." },
+      paragraphs: [
         {
-          title: "Você confirma",
-          text: "O pedido vira uma tarefa com objetivo e critério de conclusão. Só começa depois que você aprova.",
+          lead: "Você descreve e confirma.",
+          text: "Em linguagem natural: o que precisa e com quem. O pedido vira uma tarefa com objetivo e critério de conclusão, e só começa depois que você aprova. Nada sai em seu nome sem o seu ok.",
         },
         {
-          title: "Ele conversa e insiste",
-          text: "Fala com a outra parte, lê cada resposta e manda novas mensagens no intervalo certo, por dias se for preciso.",
-        },
-        {
-          title: "Ele conclui ou te chama",
-          text: "Quando o objetivo é atingido, ele para. Diante de uma recusa ou de algo que só você decide, ele te avisa.",
+          lead: "Ele conversa, insiste e conclui.",
+          text: "O Relent fala com a outra parte, lê cada resposta e retoma no intervalo certo, por dias se for preciso. Quando o objetivo é atingido, ele para. Diante de uma recusa, ou de algo que só você decide, ele te avisa e espera.",
         },
       ],
     },
     principles: {
       label: "Princípios",
       title: "Insistente, nunca inconveniente.",
-      items: [
+      paragraphs: [
         {
-          title: "Se apresenta como IA",
-          text: "Sempre informa que é um agente de IA agindo em nome de alguém.",
+          lead: "Se apresenta como IA.",
+          text: "Sempre. O Relent informa que é um agente agindo em nome de alguém, e recusa é recusa: não barganha, não pressiona, devolve a decisão para você.",
         },
         {
-          title: "Recusa é recusa",
-          text: "Não barganha nem pressiona. A decisão volta para você.",
-        },
-        {
-          title: "Você no controle",
-          text: "Acompanhe cada conversa e pause, cancele ou assuma quando quiser.",
-        },
-        {
-          title: "Privacidade",
-          text: "Usa só os dados pessoais necessários para cada tarefa, conforme a LGPD.",
+          lead: "Você no controle.",
+          text: "Acompanhe cada conversa e pause, cancele ou assuma quando quiser. Ele usa só os dados pessoais necessários para cada tarefa, conforme a LGPD.",
         },
       ],
     },

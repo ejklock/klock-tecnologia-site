@@ -8,7 +8,7 @@ type Props = { copy: Dictionary["products"]; locale: Locale };
 
 export function Products({ copy, locale }: Props) {
   return (
-    <section id="products" className="band band--flush-top">
+    <section id="products" className="band band--alt">
       <div className="container">
         <SectionLabel index="08">{copy.label}</SectionLabel>
         <div className="section-head">
@@ -31,17 +31,9 @@ export function Products({ copy, locale }: Props) {
               </span>
             </Link>
           </div>
-          <ol className="product-card__steps">
-            {copy.steps.map((step, index) => (
-              <li key={step.title} className="product-card__step">
-                <span className="product-card__step-number mono">{String(index + 1).padStart(2, "0")}</span>
-                <div>
-                  <strong className="product-card__step-title">{step.title}</strong>
-                  <p className="product-card__step-text">{step.text}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
+          <div className="product-card__flow">
+            <p className="product-card__flow-text">{copy.flow}</p>
+          </div>
         </div>
       </div>
     </section>

@@ -1,7 +1,7 @@
 import type { ReactElement } from "react";
 
 import type { Dictionary } from "../../i18n/dictionaries/pt";
-import { NumberedList } from "../numbered-list";
+import { Prose } from "../prose";
 import { SectionLabel } from "../section-label";
 
 type Props = { copy: Dictionary["experience"] };
@@ -15,7 +15,7 @@ export function Experience({ copy }: Props): ReactElement {
           <h2 className="section-heading">{copy.title}</h2>
           <p className="section-head__intro">{copy.intro}</p>
         </div>
-        <NumberedList items={copy.items} />
+        <Prose paragraphs={copy.paragraphs} />
       </div>
     </section>
   );

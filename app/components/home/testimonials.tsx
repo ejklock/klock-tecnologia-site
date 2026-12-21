@@ -15,14 +15,14 @@ export function Testimonials({ copy }: Props): ReactElement {
           <h2 className="section-heading">{copy.title}</h2>
           <p className="section-head__intro">{copy.intro}</p>
         </div>
-        <ul className="testimonial-list">
+        <div className="testimonial-list">
           {copy.items.map((item) => (
-            <li key={item.attribution} className="testimonial">
+            <figure key={item.attribution} className="testimonial">
               <blockquote className="testimonial__quote">{item.quote}</blockquote>
-              <p className="testimonial__attribution mono-label">{item.attribution}</p>
-            </li>
+              <figcaption className="testimonial__attribution mono-label">{item.attribution}</figcaption>
+            </figure>
           ))}
-        </ul>
+        </div>
         <a href={founderLinks.linkedin} rel="noopener" className="underlined-link">
           {copy.linkLabel}
         </a>

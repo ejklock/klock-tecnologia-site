@@ -11,7 +11,7 @@ export function Audit({ copy }: Props): ReactElement {
       <p className="mono-label">{copy.label}</p>
       <h3 className="audit__title">{copy.title}</h3>
       <p className="audit__text">{copy.text}</p>
-      <a href={mailto(copy.ctaSubject)} className="btn btn--primary">
+      <a href={mailto(copy.ctaSubject)} className="btn btn--dark">
         {copy.cta}
         <span aria-hidden="true" className="btn__arrow">
           →

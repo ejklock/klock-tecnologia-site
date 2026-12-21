@@ -55,7 +55,7 @@ test.describe("home page", () => {
     await expect(
       page.getByRole("heading", { name: "Cuidar, ligar, proteger, evoluir." }),
     ).toBeVisible();
-    await expect(page.locator("#services .service-row")).toHaveCount(6);
+    await expect(page.locator("#services .prose__paragraph")).toHaveCount(4);
     await expect(page.getByRole("link", { name: /conhecer o relent/i })).toHaveAttribute("href", "/pt/relent");
     await expect(page.getByRole("region", { name: "Clientes" })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Evaldo Klock" })).toBeVisible();
@@ -71,7 +71,7 @@ test.describe("home page", () => {
     await expect(
       page.getByRole("heading", { name: "Look after it. Connect it. Protect it. Improve it." }),
     ).toBeVisible();
-    await expect(page.locator("#services .service-row")).toHaveCount(6);
+    await expect(page.locator("#services .prose__paragraph")).toHaveCount(4);
     await expect(page.getByRole("link", { name: /discover relent/i })).toHaveAttribute("href", "/en/relent");
     await expect(page.getByRole("heading", { name: "Serviços" })).toHaveCount(0);
   });
@@ -124,7 +124,7 @@ test.describe("Relent page", () => {
   test("Relent is bring-your-own-key in English", async ({ page }) => {
     await page.goto("/en/relent");
     await expect(page.getByRole("heading", { name: "Use your own key." })).toBeVisible();
-    const providers = page.getByRole("list", { name: "Supported providers" });
+    const providers = page.getByText(/Supported providers:/);
     for (const provider of ["Anthropic", "OpenAI", "Google", "OpenRouter"]) {
       await expect(providers).toContainText(provider);
     }
@@ -134,7 +134,7 @@ test.describe("Relent page", () => {
   test("Relent is bring-your-own-key in Portuguese", async ({ page }) => {
     await page.goto("/pt/relent");
     await expect(page.getByRole("heading", { name: "Use a sua própria chave." })).toBeVisible();
-    const providers = page.getByRole("list", { name: "Provedores compatíveis" });
+    const providers = page.getByText(/Provedores compatíveis:/);
     for (const provider of ["Anthropic", "OpenAI", "Google", "OpenRouter"]) {
       await expect(providers).toContainText(provider);
     }
@@ -603,47 +603,25 @@ test.describe("v2 hero", () => {
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA"],
       title: "Código antigo. Cuidado novo.",
       subtitle:
-        "Seu nome na frente. A gente nos bastidores. Cuidamos do sistema que já está no ar — correção, integração, segurança e evolução — sem parar a operação e sem aparecer para o seu cliente.",
-      primary: "Falar com a gente",
+        "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses — manutenção, segurança e agentes com controle, nos bastidores, com seu nome na frente.",
+      primary: "Chama a Klock",
       subject: "Sistema%20em%20produ%C3%A7%C3%A3o%20%E2%80%94%20conversa",
       secondary: "Ver como ajudamos",
-      sheet: "Resumo honesto",
-      keys: ["Para quem", "Nos bastidores", "Sistema antigo", "Segurança", "Dev único", "Contrato", "IA", "Agora"],
-      values: [
-        "Agências e software houses · Brasil e EUA",
-        "Seu nome na frente. O nosso, não.",
-        "PHP · Laravel · CodeIgniter · Node · React/Next",
-        "Fato conferido. Correção testada.",
-        "Ele descansa. O sistema, não.",
-        "Nem tempo integral. Nem sumido.",
-        "IA ajuda. Quem decide é gente.",
-      ],
     },
     {
       locale: "en",
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA"],
       title: "Old code, new pair of hands.",
       subtitle:
-        "Your name out front. Us in the back room. We look after the system that is already live — fixes, integrations, security and steady improvement — without stopping the operation or showing up in front of your client.",
-      primary: "Talk to us",
+        "They rest. The system doesn't. Senior cover for agencies and software houses — maintenance, security and agents under control, behind the scenes, with your name out front.",
+      primary: "Call Klock",
       subject: "Production%20system%20%E2%80%94%20intro",
       secondary: "See how we help",
-      sheet: "The short version",
-      keys: ["For", "Behind the scenes", "Old systems", "Security", "Only developer", "Contract", "AI", "Now"],
-      values: [
-        "Agencies and software houses · Brazil and USA",
-        "Your name out front. Not ours.",
-        "PHP · Laravel · CodeIgniter · Node · React/Next",
-        "Facts checked. Fixes tested.",
-        "They rest. The system doesn't.",
-        "Not full-time. Not gone either.",
-        "AI helps. Humans decide.",
-      ],
     },
   ];
 
   for (const c of cases) {
-    test(`v2 hero on /${c.locale}: strip, h1, CTAs, spec sheet and crest`, async ({ page }) => {
+    test(`v2 hero on /${c.locale}: strip, giant slogan, CTAs, no spec sheet`, async ({ page }) => {
       await page.setViewportSize({ width: 1440, height: 900 });
       await page.goto(`/${c.locale}`);
       const hero = page.locator("#hero");
@@ -666,16 +644,9 @@ test.describe("v2 hero", () => {
       );
       await expect(hero.getByRole("link", { name: c.secondary })).toHaveAttribute("href", /#services$/);
 
-      const sheet = hero.getByLabel(c.sheet);
-      await expect(sheet.locator("dt")).toHaveText(c.keys);
-      await expect(sheet.locator("dd")).toHaveCount(8);
-      await expect(sheet.locator("dd").filter({ hasNotText: /SAO/ })).toHaveText(c.values);
-      await expect(hero.getByText("klock.spec", { exact: true })).toBeVisible();
-
-      const crest = hero.locator('img[src*="klock-brasao-branco"]');
-      await expect(crest).toBeVisible();
-      await expect(crest).toHaveAttribute("alt", "");
-      await expect(crest).toHaveCSS("opacity", "0.1");
+      await expect(hero.locator("dl")).toHaveCount(0);
+      await expect(hero.getByText("klock.spec", { exact: true })).toHaveCount(0);
+      await expect(hero.locator(".tag-list")).toHaveCount(0);
     });
   }
 });
@@ -748,14 +719,7 @@ test.describe("v2 services", () => {
       title: "Cuidar, ligar, proteger, evoluir.",
       intro:
         "Quase todo sistema antigo tem o mesmo conjunto de problemas: algo quebra, algo não conversa, algo ficou inseguro e ninguém tem tempo. A gente cuida dessas quatro frentes.",
-      rows: [
-        ["Manutenção do que já está no ar", "Tecnologias", 4],
-        ["Integrações que param de quebrar", "Tecnologias", 4],
-        ["Segurança no dia a dia", "Na prática", 3],
-        ["Cobertura do dev único", "Na prática", 3],
-        ["Evolução sem reescrever tudo", "Na prática", 3],
-        ["Publicar sem prender a respiração", "Tecnologias", 3],
-      ],
+      leads: ["Cuidar do que já está no ar.", "Ligar sem quebrar.", "Proteger antes do incidente.", "Cobrir quem não pode parar."],
     },
     {
       locale: "en",
@@ -763,41 +727,23 @@ test.describe("v2 services", () => {
       title: "Look after it. Connect it. Protect it. Improve it.",
       intro:
         "Most old systems share the same four problems: something breaks, something won't talk, something went unsafe and nobody has time. Those are the four fronts we cover.",
-      rows: [
-        ["Care for what is already live", "Technologies", 4],
-        ["Integrations that stop breaking", "Technologies", 4],
-        ["Security as routine", "In practice", 3],
-        ["Cover for the only developer", "In practice", 3],
-        ["Improvement without a rewrite", "In practice", 3],
-        ["Shipping without holding your breath", "Technologies", 3],
-      ],
+      leads: ["Care for what is already live.", "Connect it without breaking it.", "Protect it before the incident.", "Cover the person who cannot stop."],
     },
   ] as const;
 
   for (const c of cases) {
-    test(`v2 services on /${c.locale}: label, title, intro, six rows with tags`, async ({ page }) => {
+    test(`v2 services on /${c.locale}: label, slogan, intro, flowing prose, no tags`, async ({ page }) => {
       await page.goto(`/${c.locale}`);
       const services = page.locator("#services");
-      await expect(services.getByText("§02", { exact: true })).toBeVisible();
       await expect(services.getByText(c.label, { exact: true })).toBeVisible();
       await expect(services.getByRole("heading", { level: 2 })).toHaveText(c.title);
       await expect(services.getByText(c.intro, { exact: true })).toBeVisible();
 
-      const rows = services.locator(".service-row");
-      await expect(rows).toHaveCount(6);
-      await expect(services.getByRole("heading", { level: 3 })).toHaveText(c.rows.map(([title]) => title));
-      await expect(services.locator('.service-row > [aria-hidden="true"]')).toHaveText(
-        ["01", "02", "03", "04", "05", "06"],
-      );
-      for (const [index, [, tagsLabel, count]] of c.rows.entries()) {
-        const tags = rows.nth(index).getByRole("list", { name: tagsLabel });
-        await expect(tags.getByRole("listitem")).toHaveCount(count);
-      }
-
-      const row = rows.nth(2);
-      await expect(row).not.toHaveCSS("background-color", "rgb(255, 255, 255)");
-      await row.hover();
-      await expect(row).toHaveCSS("background-color", "rgb(255, 255, 255)");
+      const paragraphs = services.locator(".prose__paragraph");
+      await expect(paragraphs).toHaveCount(4);
+      await expect(services.locator(".prose__lead")).toHaveText(c.leads);
+      await expect(services.locator(".tag-list")).toHaveCount(0);
+      await expect(services.getByRole("listitem")).toHaveCount(0);
     });
   }
 });
@@ -810,11 +756,7 @@ test.describe("v2 security", () => {
       title: "Depois não é plano.",
       intro:
         "Falha crítica não espera a sprint. Acompanhamos os avisos de PHP, Node e das bibliotecas do projeto, conferimos o que é fato e corrigimos com teste antes de publicar.",
-      rows: [
-        ["Conferir antes de assustar", "Na prática", 3],
-        ["Corrigir e provar", "Na prática", 3],
-        ["Ferramenta ajuda. Gente responde.", "Na prática", 3],
-      ],
+      leads: ["Conferir antes de assustar.", "Corrigir e provar.", "Ferramenta ajuda. Gente responde."],
       toolsLabel: "Ferramentas que publicamos",
     },
     {
@@ -823,11 +765,7 @@ test.describe("v2 security", () => {
       title: "Later is not a plan.",
       intro:
         "A critical flaw does not wait for the next sprint. We follow PHP, Node and library advisories, check what is fact and patch with tests before anything ships.",
-      rows: [
-        ["Check before alarming anyone", "In practice", 3],
-        ["Patch it, then prove it", "In practice", 3],
-        ["Tools help. People answer for it.", "In practice", 3],
-      ],
+      leads: ["Check before alarming anyone.", "Patch it, then prove it.", "Tools help. People answer for it."],
       toolsLabel: "Tools we publish",
     },
   ] as const;
@@ -838,29 +776,25 @@ test.describe("v2 security", () => {
   ] as const;
 
   for (const c of cases) {
-    test(`v2 security on /${c.locale}: label, title, three practices and the open tools`, async ({ page }) => {
+    test(`v2 security on /${c.locale}: label, slogan, prose and the open tools`, async ({ page }) => {
       await page.goto(`/${c.locale}`);
       const security = page.locator("#security");
-      await expect(security.getByText("§05", { exact: true })).toBeVisible();
       await expect(security.getByText(c.label, { exact: true })).toBeVisible();
       await expect(security.getByRole("heading", { level: 2 })).toHaveText(c.title);
       await expect(security.getByText(c.intro, { exact: true })).toBeVisible();
 
-      const rows = security.locator(".service-row");
-      await expect(rows).toHaveCount(3);
-      await expect(security.getByRole("heading", { level: 3 })).toHaveText(c.rows.map(([title]) => title));
-      for (const [index, [, tagsLabel, count]] of c.rows.entries()) {
-        await expect(rows.nth(index).getByRole("list", { name: tagsLabel }).getByRole("listitem")).toHaveCount(count);
-      }
+      await expect(security.locator(".prose__paragraph")).toHaveCount(3);
+      await expect(security.locator(".prose__lead")).toHaveText(c.leads);
+      await expect(security.locator(".tag-list")).toHaveCount(0);
 
       await expect(security.getByText(c.toolsLabel, { exact: true })).toBeVisible();
-      const cards = security.locator(".security-tools li > a");
+      const cards = security.locator(".proof a");
       await expect(cards).toHaveCount(2);
       for (const [index, [name, href]] of tools.entries()) {
         const card = cards.nth(index);
         await expect(card).toHaveAttribute("href", href);
         await expect(card).toHaveAttribute("rel", /noopener/);
-        await expect(card.getByText(name, { exact: true })).toBeVisible();
+        await expect(card).toHaveText(name);
       }
     });
   }
@@ -875,19 +809,9 @@ test.describe("v2 products and process", () => {
       tagline: "Um agente de IA que acompanha pendências por você.",
       text: "Remarcar uma consulta, cobrar um orçamento, pedir um documento. O Relent conversa com a outra parte, insiste com educação ao longo dos dias e te chama quando resolve — ou quando precisa de uma decisão sua.",
       cta: "Conhecer o Relent",
-      steps: [
-        ["Você descreve", "O que precisa e com quem, em linguagem natural."],
-        ["Você confirma", "Vira uma tarefa com objetivo claro. Só começa com o seu ok."],
-        ["Ele conversa e insiste", "Lê cada resposta e retoma no intervalo certo."],
-        ["Ele conclui ou te chama", "Para quando resolve. Te avisa se precisar de você."],
-      ],
-      processTitle: "Conversa direta, proposta por escrito, entrega em etapas.",
-      stage: "ETAPA",
-      process: [
-        ["Conversa direta", "Você fala com quem escreve o código. Sem gerente de conta no meio."],
-        ["Proposta por escrito", "Escopo e preço combinados antes de começar. Sem surpresa."],
-        ["Entrega em etapas", "Entregas parciais com relatório do que foi feito em cada uma."],
-      ],
+      flow: /Você descreve o que precisa/,
+      processTitle: "Conversa direta. Papel assinado. Entrega em partes.",
+      processLeads: ["Você fala com quem faz.", "Entrega que dá para conferir."],
     },
     {
       locale: "en",
@@ -896,19 +820,9 @@ test.describe("v2 products and process", () => {
       tagline: "An AI agent that follows up on pending tasks for you.",
       text: "Reschedule an appointment, chase a quote, request a document. Relent talks to the other party, follows up politely for days and checks back with you when it's resolved, or when it needs your decision.",
       cta: "Discover Relent",
-      steps: [
-        ["You describe it", "What you need and from whom, in plain language."],
-        ["You confirm", "It becomes a task with a clear goal. Nothing starts without your OK."],
-        ["It talks and follows up", "Reads every reply and tries again at the right interval."],
-        ["It finishes or calls you", "Stops when it is resolved. Tells you if it needs you."],
-      ],
-      processTitle: "Direct contact, written scope, staged delivery.",
-      stage: "STEP",
-      process: [
-        ["Direct conversation", "You talk to the engineer who writes the code. No account-manager layer."],
-        ["Written proposal", "Scope and price agreed before we start. No surprises."],
-        ["Staged delivery", "Partial deliveries with a report of what changed in each one."],
-      ],
+      flow: /You describe what you need/,
+      processTitle: "Direct talk. Written deal. Delivered in parts.",
+      processLeads: ["You talk to who does it.", "Work you can check."],
     },
   ];
 
@@ -926,26 +840,14 @@ test.describe("v2 products and process", () => {
       await expect(link).toHaveAttribute("href", `/${c.locale}/relent`);
       await expect(link).toHaveCSS("background-color", SPEC_BLUE);
 
-      const steps = products.getByRole("listitem");
-      await expect(steps).toHaveCount(4);
-      for (const [index, [title, text]] of c.steps.entries()) {
-        const step = steps.nth(index);
-        await expect(step).toContainText(`0${index + 1}`);
-        await expect(step).toContainText(title as string);
-        await expect(step).toContainText(text as string);
-      }
+      await expect(products.getByText(c.flow)).toBeVisible();
+      await expect(products.getByRole("listitem")).toHaveCount(0);
 
       const process = page.locator("#process");
-      await expect(process).toHaveCSS("background-color", "rgb(238, 238, 234)");
+      await expect(process).toHaveCSS("background-color", "rgb(246, 246, 243)");
       await expect(process.getByRole("heading", { level: 2 })).toHaveText(c.processTitle);
-      const items = process.getByRole("listitem");
-      await expect(items).toHaveCount(3);
-      for (const [index, [title, text]] of c.process.entries()) {
-        const item = items.nth(index);
-        await expect(item.getByText(`${c.stage} 0${index + 1}`, { exact: true })).toBeVisible();
-        await expect(item.getByRole("heading", { level: 3 })).toHaveText(title as string);
-        await expect(item.getByText(text as string, { exact: true })).toBeVisible();
-      }
+      await expect(process.locator(".prose__lead")).toHaveText(c.processLeads);
+      await expect(process.getByRole("listitem")).toHaveCount(0);
     });
   }
 });
@@ -968,16 +870,16 @@ test.describe("v2 open source", () => {
       title: "Ferramentas abertas para engenharia com IA.",
       intro:
         "Plugins, skills e CLIs que usamos no dia a dia com Claude Code, Pi e agentes de código — publicados no GitHub.",
-      cards: [
-        ["Skill para agentes de IA que mantém a documentação do projeto viva: constituição, ADRs, PRDs e diagramas Mermaid, sem drift.", ["Agent skill", "Claude Code", "Cursor"]],
-        ["Code mode para o Claude Code: o modelo escreve um único script que chama as ferramentas da sessão — só o resultado volta.", ["Claude Code", "Tokens"]],
-        ["Plugin que renderiza diagramas Mermaid no transcript: cards Unicode coloridos no terminal, SVG nativo no desktop.", ["Claude Code", "Mermaid"]],
-        ["Barra acima do prompt com cache, tokens, custo e limites de 5h/7d com contagem regressiva e previsão.", ["Claude Code", "Observabilidade"]],
-        ["Statusline em Rust: tokens acumulados, cache, custo, MCPs ativos e tokens por segundo.", ["Rust", "Claude Code"]],
-        ["Hooks no formato settings.json do Claude Code rodando no agente Pi, com paridade de comportamento.", ["Pi", "Hooks"]],
-        ["CLI para navegar e ler o Jira Cloud direto do terminal, em um único binário Rust.", ["Rust", "CLI"]],
-        ["CLI multiplataforma para ActiveCollab self-hosted (REST API v1): consulte tarefas direto do terminal.", ["CLI", "ActiveCollab"]],
-        ["Gera ambientes Docker Compose prontos para aplicações PHP em minutos.", ["PHP", "Docker"]],
+      descriptions: [
+        "Skill para agentes de IA que mantém a documentação do projeto viva: constituição, ADRs, PRDs e diagramas Mermaid, sem drift.",
+        "Code mode para o Claude Code: o modelo escreve um único script que chama as ferramentas da sessão — só o resultado volta.",
+        "Plugin que renderiza diagramas Mermaid no transcript: cards Unicode coloridos no terminal, SVG nativo no desktop.",
+        "Barra acima do prompt com cache, tokens, custo e limites de 5h/7d com contagem regressiva e previsão.",
+        "Statusline em Rust: tokens acumulados, cache, custo, MCPs ativos e tokens por segundo.",
+        "Hooks no formato settings.json do Claude Code rodando no agente Pi, com paridade de comportamento.",
+        "CLI para navegar e ler o Jira Cloud direto do terminal, em um único binário Rust.",
+        "CLI multiplataforma para ActiveCollab self-hosted (REST API v1): consulte tarefas direto do terminal.",
+        "Gera ambientes Docker Compose prontos para aplicações PHP em minutos.",
       ],
     },
     {
@@ -985,22 +887,22 @@ test.describe("v2 open source", () => {
       title: "Open tools for AI-assisted engineering.",
       intro:
         "Plugins, skills and CLIs we use every day with Claude Code, Pi and coding agents, published on GitHub.",
-      cards: [
-        ["Agent skill that keeps project documentation alive: constitution, ADRs, PRDs and Mermaid diagrams, with no drift.", ["Agent skill", "Claude Code", "Cursor"]],
-        ["Code mode for Claude Code: the model writes a single script that calls the session's tools, and only the result comes back.", ["Claude Code", "Tokens"]],
-        ["Plugin that renders Mermaid diagrams in the transcript: colored Unicode cards in the terminal, native SVG on desktop.", ["Claude Code", "Mermaid"]],
-        ["Status bar above the prompt: cache, tokens, cost and 5h/7d limits with countdown and forecast.", ["Claude Code", "Observability"]],
-        ["Rust status line: accumulated tokens, cache, cost, active MCPs and tokens per second.", ["Rust", "Claude Code"]],
-        ["Runs hooks written in Claude Code's settings.json format inside the Pi agent, with matching behavior.", ["Pi", "Hooks"]],
-        ["CLI to browse and read Jira Cloud from the terminal, in a single Rust binary.", ["Rust", "CLI"]],
-        ["Cross-platform CLI for self-hosted ActiveCollab (REST API v1): query tasks from the terminal.", ["CLI", "ActiveCollab"]],
-        ["Generates ready-to-use Docker Compose environments for PHP applications in minutes.", ["PHP", "Docker"]],
+      descriptions: [
+        "Agent skill that keeps project documentation alive: constitution, ADRs, PRDs and Mermaid diagrams, with no drift.",
+        "Code mode for Claude Code: the model writes a single script that calls the session's tools, and only the result comes back.",
+        "Plugin that renders Mermaid diagrams in the transcript: colored Unicode cards in the terminal, native SVG on desktop.",
+        "Status bar above the prompt: cache, tokens, cost and 5h/7d limits with countdown and forecast.",
+        "Rust status line: accumulated tokens, cache, cost, active MCPs and tokens per second.",
+        "Runs hooks written in Claude Code's settings.json format inside the Pi agent, with matching behavior.",
+        "CLI to browse and read Jira Cloud from the terminal, in a single Rust binary.",
+        "Cross-platform CLI for self-hosted ActiveCollab (REST API v1): query tasks from the terminal.",
+        "Generates ready-to-use Docker Compose environments for PHP applications in minutes.",
       ],
     },
   ] as const;
 
   for (const c of cases) {
-    test(`v2 open source on /${c.locale}: nine repo cards in order`, async ({ page }) => {
+    test(`v2 open source on /${c.locale}: nine repos in flowing prose, no cards or tags`, async ({ page }) => {
       await page.goto(`/${c.locale}`);
       const section = page.locator("#opensource");
       await expect(section.getByRole("heading", { level: 2 })).toHaveText(c.title);
@@ -1009,21 +911,18 @@ test.describe("v2 open source", () => {
       await expect(profile).toHaveAttribute("href", "https://github.com/ejklock");
       await expect(profile).toHaveText("github.com/ejklock ↗");
 
-      const cards = section.locator("li > a");
-      await expect(cards).toHaveCount(9);
-      const hrefs = await cards.evaluateAll((elements) => elements.map((element) => element.getAttribute("href")));
+      const links = section.locator(".prose a");
+      await expect(links).toHaveCount(9);
+      const hrefs = await links.evaluateAll((elements) => elements.map((element) => element.getAttribute("href")));
       expect(hrefs).toEqual(repos.map((repo) => `https://github.com/ejklock/${repo}`));
+      await expect(section.locator(".tag-list")).toHaveCount(0);
+      await expect(section.getByRole("listitem")).toHaveCount(0);
 
       for (const [index, repo] of repos.entries()) {
-        const card = cards.nth(index);
-        const [description, tags] = c.cards[index] as readonly [string, readonly string[]];
-        await expect(card).toHaveAttribute("rel", /noopener/);
-        await expect(card).toHaveAccessibleName(new RegExp(`^${repo} `));
-        const name = card.getByText(repo, { exact: true });
-        await expect(name).toHaveCSS("font-family", /Geist.?Mono/);
-        await expect(card.getByText(description, { exact: true })).toBeVisible();
-        for (const tag of tags) await expect(card.getByText(tag, { exact: true })).toBeVisible();
-        await expect(card.locator('[aria-hidden="true"]')).toHaveText("↗");
+        const link = links.nth(index);
+        await expect(link).toHaveAttribute("rel", /noopener/);
+        await expect(link).toHaveText(repo);
+        await expect(section.getByText(c.descriptions[index] as string, { exact: false })).toBeVisible();
       }
     });
   }
@@ -1034,8 +933,7 @@ test.describe("v2 about and contact", () => {
     {
       locale: "pt",
       title: "Pequena por escolha. Sênior por necessidade.",
-      text: "A Klock nasceu em 2020, em Cuiabá. Trabalhamos nos bastidores de agências e software houses do Brasil e dos Estados Unidos, cuidando dos sistemas dos clientes delas. Pouca gente, muita responsabilidade e nenhuma vontade de virar uma fábrica de devs.",
-      facts: [["Experiência", "10+ anos"], ["Fundação", "2020"], ["Sede", "Cuiabá, MT"], ["Atuação", "BR · EUA"]],
+      text: /A Klock nasceu em 2020, em Cuiabá, e continua pequena por escolha\./,
       alt: "Evaldo Klock, fundador da Klock Tecnologia",
       label: "Fundador",
       role: "Engenheiro de software sênior",
@@ -1047,8 +945,7 @@ test.describe("v2 about and contact", () => {
     {
       locale: "en",
       title: "Small by choice. Senior by necessity.",
-      text: "Klock started in 2020 in Cuiabá, Brazil. We work behind agencies and software houses in Brazil and the United States, looking after their clients' systems. Few people, heavy responsibility and no ambition to become a developer factory.",
-      facts: [["Experience", "10+ years"], ["Founded", "2020"], ["Based in", "Cuiabá, MT"], ["Serving", "BR · US"]],
+      text: /Klock started in 2020 in Cuiabá, Brazil, and stays small by choice\./,
       alt: "Evaldo Klock, founder of Klock Tecnologia",
       label: "Founder",
       role: "Senior software engineer",
@@ -1065,9 +962,8 @@ test.describe("v2 about and contact", () => {
       await page.goto(`/${c.locale}`);
       const about = page.locator("#about");
       await expect(about.getByRole("heading", { level: 2 })).toHaveText(c.title);
-      await expect(about.getByText(c.text, { exact: true })).toBeVisible();
-      await expect(about.locator("dl dt")).toHaveText(c.facts.map(([key]) => key));
-      await expect(about.locator("dl dd")).toHaveText(c.facts.map(([, value]) => value));
+      await expect(about.getByText(c.text)).toBeVisible();
+      await expect(about.locator("dl")).toHaveCount(0);
 
       const founder = about.locator("#founder");
       const portrait = founder.getByRole("img", { name: c.alt, exact: true });
@@ -1174,16 +1070,16 @@ const relentCases = [
     how: "Como funciona",
     panel: "Pedidos típicos",
     tasks: ["Remarcar uma consulta", "Cobrar um orçamento da oficina", "Pedir um documento ao síndico"],
-    channel: "Canal: Telegram · e-mail em breve",
+    channel: "Hoje pelo Telegram. E-mail em breve.",
     problem: "O problema",
     statementLead: "Esperar resposta de prestador de serviço toma tempo e atenção.",
     statementRest: "Mensagens ficam sem retorno, o acompanhamento é esquecido e a pendência se arrasta por semanas.",
     howTitle: "Você aprova. Ele acompanha até o fim.",
-    steps: ["Você descreve", "Você confirma", "Ele conversa e insiste", "Ele conclui ou te chama"],
+    leads: ["Você descreve e confirma.", "Ele conversa, insiste e conclui."],
     channels: "Canais",
     soon: ["E-mail · em breve", "Outros canais · em breve"],
     principlesTitle: "Insistente, nunca inconveniente.",
-    asAi: "Se apresenta como IA",
+    asAi: "Se apresenta como IA.",
     byokTitle: "Use a sua própria chave.",
     byokText: "Você escolhe o modelo e paga direto ao provedor. Sem intermediário na sua conta de IA.",
     providers: "Provedores compatíveis",
@@ -1208,16 +1104,16 @@ const relentCases = [
       "Chase a quote from the repair shop",
       "Request a document from the building manager",
     ],
-    channel: "Channel: Telegram · email coming soon",
+    channel: "On Telegram today. Email soon.",
     problem: "The problem",
     statementLead: "Waiting on a service provider takes time and attention.",
     statementRest: "Messages go unanswered, follow-ups get forgotten and the task drags on for weeks.",
     howTitle: "You approve. It follows through.",
-    steps: ["You describe it", "You confirm", "It talks and follows up", "It finishes or calls you"],
+    leads: ["You describe it and confirm.", "It talks, follows up and finishes."],
     channels: "Channels",
     soon: ["Email · coming soon", "Other channels · coming soon"],
     principlesTitle: "Persistent, never pushy.",
-    asAi: "Identifies as AI",
+    asAi: "It identifies as AI.",
     byokTitle: "Use your own key.",
     byokText: "You choose the model and pay the provider directly. No middleman on your AI bill.",
     providers: "Supported providers",
@@ -1257,8 +1153,8 @@ test.describe("v2 relent hero", () => {
       await expect(hero.getByRole("link", { name: c.how })).toHaveAttribute("href", /#how$/);
 
       await expect(hero.getByText(c.panel, { exact: true })).toBeVisible();
-      await expect(hero.getByText("relent.tasks", { exact: true })).toBeVisible();
-      for (const task of c.tasks) await expect(hero.getByText(task, { exact: true })).toBeVisible();
+      await expect(hero.getByText("relent.tasks", { exact: true })).toHaveCount(0);
+      for (const task of c.tasks) await expect(hero.getByText(new RegExp(task))).toBeVisible();
       await expect(hero.getByText(c.channel, { exact: true })).toBeVisible();
     });
   }
@@ -1272,36 +1168,35 @@ test.describe("v2 relent body", () => {
       await expect(page.getByRole("heading", { level: 2, name: c.problem })).toBeVisible();
       const statement = page.getByText(c.statementLead);
       await expect(statement).toContainText(c.statementRest);
-      await expect(statement.getByText(c.statementRest)).toHaveCSS("color", "rgb(95, 100, 109)");
+      await expect(statement.getByText(c.statementRest)).toHaveCSS("color", "rgb(195, 207, 238)");
 
       const problem = page.locator("section", { has: page.getByRole("heading", { level: 2, name: c.problem }) });
-      await expect(problem).toHaveCSS("border-bottom", "1px solid rgb(212, 212, 206)");
+      await expect(problem).toHaveCSS("background-color", RELENT_BLUE);
 
       const how = page.locator("#how");
       await expect(how).toHaveCSS("border-top-width", "0px");
       await expect(how).toHaveCSS("border-bottom-width", "0px");
       await expect(how.getByRole("heading", { level: 2 })).toHaveText(c.howTitle);
-      await expect(how.getByRole("heading", { level: 3 })).toHaveText(c.steps);
-      await expect(how.locator("ol > li")).toHaveCount(4);
-      await expect(how.locator("ol > li").first().locator("span").first()).toHaveText("01");
-      await expect(how.locator("ol > li").last().locator("span").first()).toHaveText("04");
-      await expect(how.getByText(c.channels, { exact: true })).toBeVisible();
-      const telegram = how.getByText("Telegram", { exact: true });
-      await expect(telegram.locator("[aria-hidden]")).toHaveCSS("background-color", "rgb(47, 163, 107)");
-      for (const soon of c.soon) await expect(how.getByText(soon, { exact: true })).toBeVisible();
+      await expect(how.locator(".prose__lead")).toHaveText(c.leads);
+      await expect(how.getByRole("listitem")).toHaveCount(0);
+      await expect(how.getByText(new RegExp(`${c.channels}: Telegram`))).toBeVisible();
+      for (const soon of c.soon) await expect(how.getByText(new RegExp(soon.replace(".", "\\.")))).toBeVisible();
 
       const principles = page.locator("section", {
         has: page.getByRole("heading", { level: 2, name: c.principlesTitle }),
       });
-      await expect(principles).toHaveCSS("background-color", "rgb(238, 238, 234)");
-      await expect(principles.getByRole("heading", { level: 3 })).toHaveCount(4);
-      await expect(principles.getByRole("heading", { level: 3, name: c.asAi })).toBeVisible();
+      await expect(principles).toHaveCSS("background-color", RELENT_BLUE);
+      await expect(principles.locator(".prose__paragraph")).toHaveCount(2);
+      await expect(principles.locator(".prose__lead").first()).toHaveText(c.asAi);
 
       const byok = page.locator("section", { has: page.getByRole("heading", { level: 2, name: c.byokTitle }) });
       await expect(byok.getByText(c.byokText, { exact: true })).toBeVisible();
-      const rows = byok.getByRole("list", { name: c.providers }).getByRole("listitem");
-      await expect(rows).toHaveCount(4);
-      await expect(rows).toHaveText(["AnthropicClaude", "OpenAIGPT", "GoogleGemini", `OpenRouter${c.many}`]);
+      await expect(byok.getByRole("listitem")).toHaveCount(0);
+      await expect(
+        byok.getByText(`${c.providers}: Anthropic (Claude), OpenAI (GPT), Google (Gemini), OpenRouter (${c.many}).`, {
+          exact: true,
+        }),
+      ).toBeVisible();
       await expect(
         page.getByText(/Built with Claude|built on Claude|Feito com Claude|construído sobre o Claude/i),
       ).toHaveCount(0);
@@ -1453,7 +1348,7 @@ test.describe("v2 not found", () => {
 test.describe("v2 llms", () => {
   const SITE = "https://www.klocktecnologia.com";
   const description =
-    "Software engineering consultancy in Brazil: web apps, APIs, legacy modernization, AI (MCP, RAG) and dedicated Node.js, Laravel and AWS developers for US teams.";
+    "Senior partner behind agencies: production systems, integrations, security, cover for your only developer, and systems ready for agents.";
   const repos = [
     "living-docs-skill",
     "claude-code-mode",
@@ -1465,14 +1360,6 @@ test.describe("v2 llms", () => {
     "active-collab-cli",
     "docker-php-env-generate",
   ];
-
-  function section(body: string, name: string): string[] {
-    const start = body.indexOf(`## ${name}\n`);
-    expect(start).toBeGreaterThanOrEqual(0);
-    const rest = body.slice(start + name.length + 4);
-    const end = rest.indexOf("\n## ");
-    return (end === -1 ? rest : rest.slice(0, end)).split("\n").filter((line) => line.startsWith("- "));
-  }
 
   test("GET /llms.txt serves the site summary as plain text without redirecting", async ({ playwright, baseURL }) => {
     const request = await playwright.request.newContext({
@@ -1495,30 +1382,31 @@ test.describe("v2 llms", () => {
     expect(body.split("\n")).toContain("Supported providers: Anthropic, OpenAI, Google, OpenRouter");
     expect(body).not.toContain("bring-your-own-key");
 
-    const services = section(body, "Services");
-    expect(services).toHaveLength(8);
-    for (const line of services) {
-      const title = /^- \*\*(.+?)\*\*: /.exec(line)?.[1] ?? "";
-      expect(title).not.toBe("");
-      expect(home).toContain(title);
+    const services = body.slice(body.indexOf("## Services"), body.indexOf("## Ready for agents"));
+    for (const lead of [
+      "Care for what is already live.",
+      "Connect it without breaking it.",
+      "Protect it before the incident.",
+      "Cover the person who cannot stop.",
+    ]) {
+      expect(services).toContain(lead);
+      expect(home).toContain(lead);
     }
+    expect(body).not.toContain("tags:");
+    expect(body).toContain("AI discovers. Code repeats.");
 
-    expect(section(body, "Products").some((line) => line.startsWith(`- [Relent](${SITE}/en/relent): `))).toBe(true);
+    expect(body).toContain(`[Relent](${SITE}/en/relent):`);
 
-    const openSource = section(body, "Open source");
-    expect(openSource).toHaveLength(9);
+    const openSource = body.slice(body.indexOf("## Open source"), body.indexOf("## Pages"));
     for (const repo of repos) {
-      expect(openSource.some((line) => line.startsWith(`- [${repo}](https://github.com/ejklock/${repo}): `))).toBe(
-        true,
-      );
+      expect(openSource).toContain(`[${repo}](https://github.com/ejklock/${repo})`);
     }
 
-    const pages = section(body, "Pages").join("\n");
     for (const url of [`${SITE}/en`, `${SITE}/pt`, `${SITE}/en/relent`, `${SITE}/pt/relent`]) {
-      expect(pages).toContain(`](${url})`);
+      expect(body).toContain(`](${url})`);
     }
 
-    expect(section(body, "Contact").join("\n")).toContain(CONTACT_EMAIL);
+    expect(body).toContain(`Email: ${CONTACT_EMAIL}`);
 
     const links = [...body.matchAll(/\]\(([^)]*)\)/g)].map((match) => match[1] ?? "");
     expect(links.length).toBeGreaterThan(14);

@@ -11,9 +11,8 @@ import { OpenSource } from "../components/home/open-source";
 import { Products } from "../components/home/products";
 import { Security } from "../components/home/security";
 import { Testimonials } from "../components/home/testimonials";
-import { NumberedList } from "../components/numbered-list";
+import { Prose } from "../components/prose";
 import { SectionLabel } from "../components/section-label";
-import { Steps } from "../components/steps";
 import { getDictionary } from "../i18n/get-dictionary";
 import { htmlLang, isLocale } from "../i18n/locales";
 import { localizedMetadata } from "../i18n/metadata";
@@ -43,7 +42,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             <h2 className="section-heading">{t.moat.title}</h2>
             <p className="section-head__intro">{t.moat.intro}</p>
           </div>
-          <NumberedList items={t.moat.items} />
+          <Prose paragraphs={t.moat.paragraphs} />
         </div>
       </section>
 
@@ -54,7 +53,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             <h2 className="section-heading">{t.services.title}</h2>
             <p className="section-head__intro">{t.services.intro}</p>
           </div>
-          <NumberedList items={t.services.items} />
+          <Prose paragraphs={t.services.paragraphs} />
         </div>
       </section>
 
@@ -65,7 +64,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             <h2 className="section-heading">{t.useCases.title}</h2>
             <p className="section-head__intro">{t.useCases.intro}</p>
           </div>
-          <NumberedList items={t.useCases.items} />
+          <Prose paragraphs={t.useCases.paragraphs} />
         </div>
       </section>
 
@@ -80,7 +79,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         <div className="container">
           <SectionLabel index="10">{t.process.label}</SectionLabel>
           <h2 className="section-heading section-heading--spaced">{t.process.title}</h2>
-          <Steps steps={t.process.steps} prefix={t.process.stepPrefix} />
+          <Prose paragraphs={t.process.paragraphs} />
           <Audit copy={t.audit} />
         </div>
       </section>
@@ -91,15 +90,11 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <div className="about">
             <div>
               <h2 className="section-heading">{t.about.title}</h2>
-              <p className="about__text">{t.about.text}</p>
-              <dl className="facts mono">
-                {t.about.facts.map((fact) => (
-                  <div key={fact.key} className="facts__item">
-                    <dt className="facts__key">{fact.key}</dt>
-                    <dd className="facts__value">{fact.value}</dd>
-                  </div>
-                ))}
-              </dl>
+              {t.about.paragraphs.map((paragraph) => (
+                <p key={paragraph} className="about__text">
+                  {paragraph}
+                </p>
+              ))}
             </div>
             <Founder copy={t.founder} />
           </div>
