@@ -1,4 +1,5 @@
 import type { Dictionary } from "../../i18n/dictionaries/pt";
+import { Slogan } from "../motion";
 import { openSourceRepos, repoUrl } from "../../i18n/open-source-repos";
 import { founderLinks } from "../../i18n/site";
 import { SectionLabel } from "../section-label";
@@ -13,7 +14,7 @@ export function OpenSource({ copy }: Props) {
       <div className="container">
         <SectionLabel index="09">{copy.label}</SectionLabel>
         <div className="section-head">
-          <h2 className="section-heading">{copy.title}</h2>
+          <Slogan text={copy.title} className="section-heading" />
           <div className="section-head__aside">
             <p className="section-head__intro">{copy.intro}</p>
             <a href={GITHUB_PROFILE} rel="noopener" className="underlined-link mono">

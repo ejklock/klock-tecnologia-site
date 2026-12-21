@@ -1,5 +1,6 @@
 import type { Dictionary } from "../../i18n/dictionaries/pt";
 import { mailto } from "../../i18n/site";
+import { Slogan } from "../motion";
 import { LiveClocks } from "./live-clocks";
 
 type Props = { copy: Dictionary["hero"]; lang: string };
@@ -20,7 +21,7 @@ export function Hero({ copy, lang }: Props) {
             </span>
           ))}
         </p>
-        <h1 className="display-title page-hero__title">{copy.title}</h1>
+        <Slogan as="h1" text={copy.title} className="display-title page-hero__title" />
         <p className="page-hero__subtitle">{copy.subtitle}</p>
         <div className="page-hero__actions">
           <a href={mailto(copy.primarySubject)} className="btn btn--primary">

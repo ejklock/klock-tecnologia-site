@@ -1414,6 +1414,31 @@ test.describe("v2 llms", () => {
   });
 });
 
+
+test.describe("direction D motion", () => {
+  test("slogan lines, sticky situations and case slider on /pt", async ({ page }) => {
+    await page.goto("/pt");
+    await expect(page.locator("#hero .slogan__line")).toHaveCount(2);
+    await expect(page.getByRole("heading", { level: 1, name: "Código antigo. Cuidado novo." })).toBeVisible();
+
+    const situations = page.locator("#use-cases");
+    await expect(situations.locator(".sticky-situations__line")).toBeVisible();
+    await expect(situations.locator(".prose__paragraph")).toHaveCount(3);
+
+    const slider = page.locator("#experience .case-slider__track");
+    await expect(slider.locator(".case-card")).toHaveCount(3);
+    await expect(page.locator("#experience .case-slider__bar")).toBeVisible();
+    await expect(page.locator(".tag-list")).toHaveCount(0);
+  });
+
+  test("reduced motion keeps content visible", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto("/en");
+    await expect(page.getByRole("heading", { level: 1, name: "Old code, new pair of hands." })).toBeVisible();
+    await expect(page.locator("#services .prose__paragraph").first()).toBeVisible();
+  });
+});
+
 test.describe("mobile menu", () => {
   const BREAKPOINT_PX = 912;
   const SECTION_ANCHORS = ["services", "products", "opensource", "about", "contact"];

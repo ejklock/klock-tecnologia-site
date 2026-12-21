@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "../../components/json-ld";
 import { SectionLabel } from "../../components/section-label";
 import { Prose } from "../../components/prose";
+import { Slogan } from "../../components/motion";
 import { getDictionary } from "../../i18n/get-dictionary";
 import { isLocale } from "../../i18n/locales";
 import { localizedMetadata } from "../../i18n/metadata";
@@ -59,7 +60,7 @@ export default async function RelentPage({ params }: PageProps<"/[locale]/relent
           </div>
           <div className="page-hero__grid">
             <div>
-              <h1 className="display-title page-hero__title page-hero__title--wide">{t.title}</h1>
+              <Slogan as="h1" text={t.title} className="display-title page-hero__title page-hero__title--wide" />
               <p className="page-hero__subtitle">{t.subtitle}</p>
               <div className="page-hero__actions">
                 <a href={waitlistHref} className="btn btn--primary">
@@ -96,7 +97,7 @@ export default async function RelentPage({ params }: PageProps<"/[locale]/relent
       <section id="how" className="band band--alt">
         <div className="container">
           <SectionLabel index="02">{t.how.label}</SectionLabel>
-          <h2 className="section-heading section-heading--spaced">{t.how.title}</h2>
+          <Slogan text={t.how.title} className="section-heading section-heading--spaced" />
           <Prose paragraphs={t.how.paragraphs} />
           <p className="channels-text">
             {t.how.channels.label}: {t.how.channels.telegram}. {t.how.channels.email}. {t.how.channels.other}.
@@ -107,7 +108,7 @@ export default async function RelentPage({ params }: PageProps<"/[locale]/relent
       <section className="band band--alt">
         <div className="container">
           <SectionLabel index="03">{t.principles.label}</SectionLabel>
-          <h2 className="section-heading section-heading--spaced">{t.principles.title}</h2>
+          <Slogan text={t.principles.title} className="section-heading section-heading--spaced" />
           <Prose paragraphs={t.principles.paragraphs} />
         </div>
       </section>
@@ -116,7 +117,7 @@ export default async function RelentPage({ params }: PageProps<"/[locale]/relent
         <div className="container byok">
           <div>
             <SectionLabel index="04">{t.byok.label}</SectionLabel>
-            <h2 className="section-heading">{t.byok.title}</h2>
+            <Slogan text={t.byok.title} className="section-heading" />
             <p className="byok__text">{t.byok.text}</p>
           </div>
           <p className="byok__providers">
@@ -131,7 +132,7 @@ export default async function RelentPage({ params }: PageProps<"/[locale]/relent
           <SectionLabel index="05" onBrand>
             {t.status.label}
           </SectionLabel>
-          <h2 className="display-title status__title">{t.status.title}</h2>
+          <Slogan text={t.status.title} className="display-title status__title" />
           <p className="status__text">{t.status.text}</p>
           <a href={waitlistHref} className="btn btn--primary status__cta">
             {t.waitlist}

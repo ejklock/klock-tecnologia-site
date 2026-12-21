@@ -12,6 +12,8 @@ import { Products } from "../components/home/products";
 import { Security } from "../components/home/security";
 import { Testimonials } from "../components/home/testimonials";
 import { Prose } from "../components/prose";
+import { Slogan } from "../components/motion";
+import { StickySituations } from "../components/home/sticky-situations";
 import { SectionLabel } from "../components/section-label";
 import { getDictionary } from "../i18n/get-dictionary";
 import { htmlLang, isLocale } from "../i18n/locales";
@@ -39,7 +41,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         <div className="container">
           <SectionLabel index="01">{t.moat.label}</SectionLabel>
           <div className="section-head">
-            <h2 className="section-heading">{t.moat.title}</h2>
+            <Slogan text={t.moat.title} className="section-heading" />
             <p className="section-head__intro">{t.moat.intro}</p>
           </div>
           <Prose paragraphs={t.moat.paragraphs} />
@@ -50,23 +52,19 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         <div className="container">
           <SectionLabel index="02">{t.services.label}</SectionLabel>
           <div className="section-head">
-            <h2 className="section-heading">{t.services.title}</h2>
+            <Slogan text={t.services.title} className="section-heading" />
             <p className="section-head__intro">{t.services.intro}</p>
           </div>
           <Prose paragraphs={t.services.paragraphs} />
         </div>
       </section>
 
-      <section id="use-cases" className="band">
-        <div className="container">
-          <SectionLabel index="03">{t.useCases.label}</SectionLabel>
-          <div className="section-head">
-            <h2 className="section-heading">{t.useCases.title}</h2>
-            <p className="section-head__intro">{t.useCases.intro}</p>
-          </div>
-          <Prose paragraphs={t.useCases.paragraphs} />
-        </div>
-      </section>
+      <StickySituations
+        label={t.useCases.label}
+        title={t.useCases.title}
+        intro={t.useCases.intro}
+        paragraphs={t.useCases.paragraphs}
+      />
 
       <Agents copy={t.agents} />
       <Security copy={t.security} />
@@ -78,7 +76,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <section id="process" className="band band--alt">
         <div className="container">
           <SectionLabel index="10">{t.process.label}</SectionLabel>
-          <h2 className="section-heading section-heading--spaced">{t.process.title}</h2>
+          <Slogan text={t.process.title} className="section-heading section-heading--spaced" />
           <Prose paragraphs={t.process.paragraphs} />
           <Audit copy={t.audit} />
         </div>
@@ -89,7 +87,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <SectionLabel index="11">{t.about.label}</SectionLabel>
           <div className="about">
             <div>
-              <h2 className="section-heading">{t.about.title}</h2>
+              <Slogan text={t.about.title} className="section-heading" />
               {t.about.paragraphs.map((paragraph) => (
                 <p key={paragraph} className="about__text">
                   {paragraph}
@@ -106,7 +104,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <SectionLabel index="12" onBrand>
             {t.contact.label}
           </SectionLabel>
-          <h2 className="display-title contact__title">{t.contact.title}</h2>
+          <Slogan text={t.contact.title} className="display-title contact__title" />
           <p className="contact__text">{t.contact.text}</p>
           <a href={mailto()} className="contact__email mono">
             <span>{CONTACT_EMAIL}</span>
