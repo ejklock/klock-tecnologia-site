@@ -573,13 +573,13 @@ test.describe("v2 meta", () => {
       path: "/pt",
       title: "Klock Tecnologia | Código antigo. Cuidado novo.",
       description:
-        "Parceiro sênior nos bastidores de agências: sistema legado em produção, integrações, segurança, cobertura do dev único e contrato que muda com o mês.",
+        "Parceiro sênior nos bastidores de agências: sistema em produção, integrações, segurança, cobertura do dev único e sistema pronto para agentes.",
     },
     {
       path: "/en",
       title: "Klock Tecnologia | Old code, new pair of hands.",
       description:
-        "Senior partner behind agencies: production legacy systems, integrations, security, cover for your only developer, and a contract that flexes monthly.",
+        "Senior partner behind agencies: production systems, integrations, security, cover for your only developer, and systems ready for agents.",
     },
   ];
 

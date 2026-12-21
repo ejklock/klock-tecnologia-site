@@ -2,7 +2,7 @@ export const pt = {
   meta: {
     title: "Klock Tecnologia | Código antigo. Cuidado novo.",
     description:
-      "Parceiro sênior nos bastidores de agências: sistema legado em produção, integrações, segurança, cobertura do dev único e contrato que muda com o mês.",
+      "Parceiro sênior nos bastidores de agências: sistema em produção, integrações, segurança, cobertura do dev único e sistema pronto para agentes.",
   },
   nav: {
     label: "Navegação principal",
@@ -171,7 +171,7 @@ export const pt = {
     label: "Pronto para agentes",
     title: "Seu sistema, pronto para agentes.",
     intro:
-      "Agente de IA não precisa da chave da casa inteira. Preparamos o seu sistema para ser lido e usado por agentes do jeito certo: API limpa, uma CLI quando faz sentido e servidor MCP com permissão, limite e registro de tudo o que foi feito.",
+      "Não precisa ser sistema antigo. Qualquer aplicação em uso — atual, em produção, com gente dependendo dela — pode ficar pronta para agentes. E agente de IA não precisa da chave da casa inteira: API limpa, uma CLI quando faz sentido e servidor MCP com permissão, limite e registro de tudo o que foi feito.",
     items: [
       {
         title: "Consultar sem fuçar o banco",

@@ -4,7 +4,7 @@ export const en: Dictionary = {
   meta: {
     title: "Klock Tecnologia | Old code, new pair of hands.",
     description:
-      "Senior partner behind agencies: production legacy systems, integrations, security, cover for your only developer, and a contract that flexes monthly.",
+      "Senior partner behind agencies: production systems, integrations, security, cover for your only developer, and systems ready for agents.",
   },
   nav: {
     label: "Main navigation",
@@ -173,7 +173,7 @@ export const en: Dictionary = {
     label: "Ready for agents",
     title: "Your system, ready for agents.",
     intro:
-      "An AI agent does not need the keys to the whole house. We prepare your system to be read and used by agents the right way: a clean API, a CLI where it makes sense, and an MCP server with permissions, limits and a record of everything done.",
+      "It does not have to be an old system. Any application in use — current, in production, with people depending on it — can be made ready for agents. And an AI agent does not need the keys to the whole house: a clean API, a CLI where it makes sense, and an MCP server with permissions, limits and a record of everything done.",
     items: [
       {
         title: "Read without digging in the database",
