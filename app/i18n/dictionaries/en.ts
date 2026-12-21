@@ -249,8 +249,18 @@ export const en: Dictionary = {
       },
       {
         quote:
+          "I was always impressed by his ability to solve complex problems with smart solutions. Deep Laravel knowledge, and not limited to that stack.",
+        attribution: "Business unit manager · Brazilian technology company",
+      },
+      {
+        quote:
           "He was able to onboard, get the code base into shape, and help our client deliver on a huge backlog of tasks. Great attitude, great work ethic, and very responsive.",
         attribution: "Software Delivery Manager · US software consultancy",
+      },
+      {
+        quote:
+          "He is the guy when it comes to backend development, like Laravel and NodeJS. I recommend him to anyone looking for someone who raises the level of the game and gets things done.",
+        attribution: "Tech Lead · Brazilian technology company",
       },
       {
         quote:
@@ -259,8 +269,13 @@ export const en: Dictionary = {
       },
       {
         quote:
-          "I was always impressed by his ability to solve complex problems with smart solutions. Deep Laravel knowledge, and not limited to that stack.",
-        attribution: "Business unit manager · Brazilian technology company",
+          "He quickly stood out for his competence and agility. A talented developer whose contribution to any project or team would be very valuable.",
+        attribution: "Product Manager · large Brazilian industrial group",
+      },
+      {
+        quote:
+          "He was always a technical reference on the team, with sharp logical reasoning and the ability to solve complex problems.",
+        attribution: "Tech Lead · Brazilian technology company",
       },
     ],
     linkLabel: "See the recommendations on LinkedIn",

@@ -1441,6 +1441,8 @@ test.describe("direction D motion", () => {
     const testimonials = page.locator("#testimonials .card-slider__track");
     await expect(testimonials.locator(".testimonial-card")).toHaveCount(7);
     await expect(page.locator("#testimonials .card-slider__bar")).toBeVisible();
+    await page.goto("/en");
+    await expect(page.locator("#testimonials .testimonial-card")).toHaveCount(7);
     await expect(page.locator(".tag-list")).toHaveCount(0);
   });
 

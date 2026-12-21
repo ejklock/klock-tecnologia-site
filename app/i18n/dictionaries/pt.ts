@@ -68,7 +68,7 @@ export const pt = {
       },
       {
         lead: "“É na ligação que quebra.”",
-        text: "Quase sempre é. Integração com outro sistema, serviço externo ou programa instalado no cliente: achamos onde a conversa falha e deixamos ela mais confiável. Vale também para o portal institucional que precisa continuar no ar, com ou sem painel de conteúdo: correção, segurança e velocidade sem derrubar o que o público já usa.",
+        text: "Quase sempre é. Integração com outro sistema, serviço externo ou programa instalado no cliente: achamos onde a conversa falha e deixamos ela mais confiável. Vale também para o portal institucional que precisa continuar no ar, com ou sem CMS: correção, segurança e velocidade sem derrubar o que o público já usa.",
       },
     ],
   },
@@ -230,7 +230,7 @@ export const pt = {
       },
       {
         lead: "Portais que precisam ficar no ar.",
-        text: "Também cuidamos de portais institucionais em produção, com ou sem painel de conteúdo. Segurança, velocidade, integrações e a evolução do que o público vê, mês após mês, sem transformar cada ajuste num evento.",
+        text: "Também cuidamos de portais institucionais em produção, com ou sem CMS. Segurança, velocidade, integrações e a evolução do que o público vê, mês após mês, sem transformar cada ajuste num evento.",
       },
     ],
   },
@@ -242,7 +242,7 @@ export const pt = {
     items: [
       {
         quote:
-          "Ele pegou o ritmo quase de imediato. Como aprendeu nossa base de código tão rápido, conseguimos trocar de time de engenharia sem perder o embalo do desenvolvimento.",
+          "Ele pegou o ritmo quase de imediato. Aprendeu o código tão rápido que conseguimos trocar o time de engenharia sem perder o embalo.",
         attribution: "Gerente técnico de produto · empresa nos EUA",
       },
       {
@@ -252,7 +252,7 @@ export const pt = {
       },
       {
         quote:
-          "Ele entrou no projeto, colocou a base de código em ordem e ajudou nosso cliente a entregar uma fila enorme de tarefas. Ótima atitude, ótima ética de trabalho e muito responsivo.",
+          "Ele entrou no projeto, colocou o código em ordem e ajudou nosso cliente a dar conta de um backlog enorme. Ótima atitude, ótima ética de trabalho e responde rápido.",
         attribution: "Gerente de entrega de software · consultoria de software nos EUA",
       },
       {
@@ -262,7 +262,7 @@ export const pt = {
       },
       {
         quote:
-          "Ele entregava código estável e bem testado. Um ótimo engenheiro sênior, com cabeça de desenho de sistemas, e se importava em deixar nossos clientes satisfeitos.",
+          "Ele entregava código estável e bem testado. Um engenheiro sênior de verdade, com visão de arquitetura, e que se importava em deixar nossos clientes satisfeitos.",
         attribution: "Gerente de desenvolvimento · consultoria de software nos EUA",
       },
       {
@@ -281,7 +281,7 @@ export const pt = {
   audit: {
     label: "Comece pequeno",
     title: "Primeiro, uma leitura honesta do sistema.",
-    text: "Olhamos o código, as integrações e os riscos de segurança e devolvemos um relatório curto: o que preocupa, o que pode esperar e por onde começar. Você decide o resto com o papel na mão.",
+    text: "Olhamos o código, as integrações e os riscos de segurança e devolvemos um relatório curto: o que preocupa, o que pode esperar e por onde começar. Você decide o resto com o relatório na mão.",
     cta: "Pedir a leitura do sistema",
     ctaSubject: "Leitura técnica e de segurança",
   },
