@@ -11,7 +11,7 @@ const PAGE_LABELS = {
 } as const;
 
 function buildLlmsTxt(): string {
-  const { products, relent, openSource, services, security, about, contact } = en;
+  const { products, relent, openSource, moat, useCases, services, agents, security, experience, testimonials, about, contact } = en;
   const providers = relent.byok.providers.map((provider) => provider.name).join(", ");
 
   const lines = [
@@ -21,9 +21,27 @@ function buildLlmsTxt(): string {
     "",
     `${about.text} ${contact.text}`,
     "",
+    "## Why Klock",
+    "",
+    moat.intro,
+    "",
+    ...moat.items.map((item) => `- **${item.title}**: ${item.text}`),
+    "",
+    "## When people call us",
+    "",
+    ...useCases.items.map((item) => `- **${item.title}** ${item.text}`),
+    "",
     "## Services",
     "",
     ...services.items.map((item) => `- **${item.title}**: ${item.text}`),
+    "",
+    "## Ready for agents",
+    "",
+    agents.intro,
+    "",
+    ...agents.items.map((item) => `- **${item.title}**: ${item.text}`),
+    "",
+    ...agents.repos.map((repo) => `- [${repo.name}](${founderLinks.github}/${repo.name}): ${repo.text}`),
     "",
     "## Security",
     "",
@@ -34,6 +52,18 @@ function buildLlmsTxt(): string {
     ...security.tools.repos.map(
       (repo) => `- [${repo.name}](${founderLinks.github}/${repo.name}): ${repo.text}`,
     ),
+    "",
+    "## Cases (anonymized)",
+    "",
+    experience.intro,
+    "",
+    ...experience.items.map((item) => `- **${item.title}**: ${item.text}`),
+    "",
+    "## Testimonials",
+    "",
+    testimonials.intro,
+    "",
+    ...testimonials.items.map((item) => `- "${item.quote}" — ${item.attribution}`),
     "",
     "## Products",
     "",

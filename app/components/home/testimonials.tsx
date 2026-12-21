@@ -10,7 +10,7 @@ export function Testimonials({ copy }: Props): ReactElement {
   return (
     <section id="testimonials" className="band">
       <div className="container">
-        <SectionLabel index="04">{copy.label}</SectionLabel>
+        <SectionLabel index="07">{copy.label}</SectionLabel>
         <div className="section-head">
           <h2 className="section-heading">{copy.title}</h2>
           <p className="section-head__intro">{copy.intro}</p>

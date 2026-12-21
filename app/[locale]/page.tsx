@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 
+import { Agents } from "../components/home/agents";
 import { Audit } from "../components/home/audit";
 import { Clients } from "../components/home/clients";
 import { Experience } from "../components/home/experience";
@@ -35,9 +36,20 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <Hero copy={t.hero} lang={lang} />
       <Clients copy={t.clients} />
 
-      <section id="services" className="band">
+      <section id="why-klock" className="band">
         <div className="container">
-          <SectionLabel index="01">{t.services.label}</SectionLabel>
+          <SectionLabel index="01">{t.moat.label}</SectionLabel>
+          <div className="section-head">
+            <h2 className="section-heading">{t.moat.title}</h2>
+            <p className="section-head__intro">{t.moat.intro}</p>
+          </div>
+          <NumberedList items={t.moat.items} />
+        </div>
+      </section>
+
+      <section id="services" className="band band--alt">
+        <div className="container">
+          <SectionLabel index="02">{t.services.label}</SectionLabel>
           <div className="section-head">
             <h2 className="section-heading">{t.services.title}</h2>
             <p className="section-head__intro">{t.services.intro}</p>
@@ -46,6 +58,18 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         </div>
       </section>
 
+      <section id="use-cases" className="band">
+        <div className="container">
+          <SectionLabel index="03">{t.useCases.label}</SectionLabel>
+          <div className="section-head">
+            <h2 className="section-heading">{t.useCases.title}</h2>
+            <p className="section-head__intro">{t.useCases.intro}</p>
+          </div>
+          <NumberedList items={t.useCases.items} />
+        </div>
+      </section>
+
+      <Agents copy={t.agents} />
       <Security copy={t.security} />
       <Experience copy={t.experience} />
       <Testimonials copy={t.testimonials} />
@@ -54,7 +78,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
 
       <section id="process" className="band band--alt">
         <div className="container">
-          <SectionLabel index="07">{t.process.label}</SectionLabel>
+          <SectionLabel index="10">{t.process.label}</SectionLabel>
           <h2 className="section-heading section-heading--spaced">{t.process.title}</h2>
           <Steps steps={t.process.steps} prefix={t.process.stepPrefix} />
           <Audit copy={t.audit} />
@@ -63,7 +87,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
 
       <section id="about" className="band">
         <div className="container">
-          <SectionLabel index="08">{t.about.label}</SectionLabel>
+          <SectionLabel index="11">{t.about.label}</SectionLabel>
           <div className="about">
             <div>
               <h2 className="section-heading">{t.about.title}</h2>
@@ -84,7 +108,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
 
       <section id="contact" className="band band--brand band--closing">
         <div className="container">
-          <SectionLabel index="09" onBrand>
+          <SectionLabel index="12" onBrand>
             {t.contact.label}
           </SectionLabel>
           <h2 className="display-title contact__title">{t.contact.title}</h2>
