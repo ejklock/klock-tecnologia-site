@@ -1422,7 +1422,8 @@ test.describe("direction D motion", () => {
     await expect(page.getByRole("heading", { level: 1, name: "Código antigo. Cuidado novo." })).toBeVisible();
 
     const situations = page.locator("#use-cases");
-    await expect(situations.locator(".sticky-situations__line")).toBeVisible();
+    await expect(situations.locator(".sticky-situations__line")).toHaveCount(3);
+    await expect(situations.locator(".sticky-situations__line.is-active")).toBeVisible();
     await expect(situations.locator(".prose__paragraph")).toHaveCount(3);
 
     const slider = page.locator("#experience .case-slider__track");

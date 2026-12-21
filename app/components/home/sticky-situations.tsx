@@ -21,7 +21,7 @@ export function StickySituations({ label, title, intro, paragraphs }: Props): Re
         for (const entry of entries) {
           if (entry.isIntersecting) {
             const index = itemRefs.current.indexOf(entry.target as HTMLParagraphElement);
-            if (index >= 0) setActive(index);
+            if (index >= 0) setActive((current) => (current === index ? current : index));
           }
         }
       },
@@ -39,9 +39,16 @@ export function StickySituations({ label, title, intro, paragraphs }: Props): Re
             <p className="section-label mono-label">{label}</p>
             <Slogan text={title} className="section-heading" />
             <p className="section-head__intro">{intro}</p>
-            <p key={active} className="sticky-situations__line" aria-hidden="true">
-              {paragraphs[active]?.lead}
-            </p>
+            <div className="sticky-situations__lines" aria-hidden="true">
+              {paragraphs.map((paragraph, index) => (
+                <p
+                  key={paragraph.lead}
+                  className={index === active ? "sticky-situations__line is-active" : "sticky-situations__line"}
+                >
+                  {paragraph.lead}
+                </p>
+              ))}
+            </div>
           </div>
           <div className="sticky-situations__body">
             {paragraphs.map((paragraph, index) => (
