@@ -1435,9 +1435,12 @@ test.describe("direction D motion", () => {
     await expect(situations.locator(".sticky-situations__line.is-active")).toBeVisible();
     await expect(situations.locator(".prose__paragraph")).toHaveCount(3);
 
-    const slider = page.locator("#experience .case-slider__track");
+    const slider = page.locator("#experience .card-slider__track");
     await expect(slider.locator(".case-card")).toHaveCount(3);
-    await expect(page.locator("#experience .case-slider__bar")).toBeVisible();
+    await expect(page.locator("#experience .card-slider__bar")).toBeVisible();
+    const testimonials = page.locator("#testimonials .card-slider__track");
+    await expect(testimonials.locator(".testimonial-card")).toHaveCount(7);
+    await expect(page.locator("#testimonials .card-slider__bar")).toBeVisible();
     await expect(page.locator(".tag-list")).toHaveCount(0);
   });
 

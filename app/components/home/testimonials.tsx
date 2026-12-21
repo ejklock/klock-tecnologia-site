@@ -4,6 +4,7 @@ import { Slogan } from "../motion";
 import type { Dictionary } from "../../i18n/dictionaries/pt";
 import { founderLinks } from "../../i18n/site";
 import { SectionLabel } from "../section-label";
+import { CardSlider } from "./card-slider";
 
 type Props = { copy: Dictionary["testimonials"] };
 
@@ -16,15 +17,15 @@ export function Testimonials({ copy }: Props): ReactElement {
           <Slogan text={copy.title} className="section-heading" />
           <p className="section-head__intro">{copy.intro}</p>
         </div>
-        <div className="testimonial-list">
+        <CardSlider label={copy.label}>
           {copy.items.map((item) => (
-            <figure key={item.attribution} className="testimonial">
-              <blockquote className="testimonial__quote">{item.quote}</blockquote>
-              <figcaption className="testimonial__attribution mono-label">{item.attribution}</figcaption>
+            <figure key={item.attribution} className="testimonial-card">
+              <blockquote className="testimonial-card__quote">{item.quote}</blockquote>
+              <figcaption className="testimonial-card__attribution mono-label">{item.attribution}</figcaption>
             </figure>
           ))}
-        </div>
-        <a href={founderLinks.linkedin} rel="noopener" className="underlined-link">
+        </CardSlider>
+        <a href={founderLinks.linkedin} rel="noopener" className="underlined-link testimonial-link">
           {copy.linkLabel}
         </a>
       </div>
