@@ -1,12 +1,15 @@
 import { notFound } from "next/navigation";
 
+import { Audit } from "../components/home/audit";
 import { Clients } from "../components/home/clients";
+import { Experience } from "../components/home/experience";
 import { Founder } from "../components/home/founder";
 import { Hero } from "../components/home/hero";
 import { LiveClocks } from "../components/home/live-clocks";
 import { OpenSource } from "../components/home/open-source";
 import { Products } from "../components/home/products";
 import { Security } from "../components/home/security";
+import { Testimonials } from "../components/home/testimonials";
 import { NumberedList } from "../components/numbered-list";
 import { SectionLabel } from "../components/section-label";
 import { Steps } from "../components/steps";
@@ -44,20 +47,23 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       </section>
 
       <Security copy={t.security} />
+      <Experience copy={t.experience} />
+      <Testimonials copy={t.testimonials} />
       <Products copy={t.products} locale={locale} />
       <OpenSource copy={t.openSource} />
 
       <section id="process" className="band band--alt">
         <div className="container">
-          <SectionLabel index="05">{t.process.label}</SectionLabel>
+          <SectionLabel index="07">{t.process.label}</SectionLabel>
           <h2 className="section-heading section-heading--spaced">{t.process.title}</h2>
           <Steps steps={t.process.steps} prefix={t.process.stepPrefix} />
+          <Audit copy={t.audit} />
         </div>
       </section>
 
       <section id="about" className="band">
         <div className="container">
-          <SectionLabel index="06">{t.about.label}</SectionLabel>
+          <SectionLabel index="08">{t.about.label}</SectionLabel>
           <div className="about">
             <div>
               <h2 className="section-heading">{t.about.title}</h2>
@@ -78,7 +84,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
 
       <section id="contact" className="band band--brand band--closing">
         <div className="container">
-          <SectionLabel index="07" onBrand>
+          <SectionLabel index="09" onBrand>
             {t.contact.label}
           </SectionLabel>
           <h2 className="display-title contact__title">{t.contact.title}</h2>

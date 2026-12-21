@@ -1401,3 +1401,52 @@ p {
     scroll-behavior: auto;
   }
 }
+
+/* Experience, testimonials and audit (legacy positioning) */
+.testimonial-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 2rem 3rem;
+  margin-bottom: 2.5rem;
+}
+
+.testimonial {
+  border-top: 1px solid var(--text);
+  padding-top: 1.5rem;
+}
+
+.testimonial__quote {
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+.testimonial__attribution {
+  margin-top: 1rem;
+  color: var(--muted);
+}
+
+.audit {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.audit__title {
+  font-size: 1.375rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.audit__text {
+  max-width: 52ch;
+  color: var(--muted);
+}

@@ -1,8 +1,8 @@
 export const pt = {
   meta: {
-    title: "Klock Tecnologia | Desenvolvimento de software sob medida — Node.js, Laravel e AWS",
+    title: "Klock Tecnologia | Manutenção e modernização de sistemas legados Laravel, PHP e React/Next",
     description:
-      "Consultoria de engenharia de software em Cuiabá: aplicações web, APIs, legado, IA (MCP, RAG) e devs dedicados com Node.js, Laravel e AWS para Brasil e EUA.",
+      "Manutenção, modernização, integrações e segurança proativa de sistemas legados Laravel, PHP e React/Next. Parceiro de agências no Brasil e nos EUA.",
   },
   nav: {
     label: "Navegação principal",
@@ -20,22 +20,22 @@ export const pt = {
   },
   hero: {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA"],
-    title: "Software sob medida, com rigor de engenharia.",
+    title: "Seu sistema legado em produção, mantido e modernizado sem travar a operação.",
     subtitle:
-      "Desenvolvemos, mantemos e modernizamos aplicações web, APIs e integrações com Node.js, TypeScript, Laravel e AWS — para empresas no Brasil e nos Estados Unidos. Operamos em UTC−3: horário comercial sobreposto ao seu, reuniões e respostas no mesmo dia.",
-    primary: "Agendar uma conversa",
-    primarySubject: "Novo projeto",
+      "Somos o parceiro de agências, software houses e empresas que precisam de um dev sênior para cuidar de sistemas Laravel, PHP e React/Next com integrações complexas — com discrição total. Seu cliente nunca sabe que existimos. E é assim que deve ser.",
+    primary: "Falar com a gente",
+    primarySubject: "Sistema legado — conversa",
     secondary: "Ver serviços",
     spec: {
       title: "Ficha técnica",
       file: "klock.spec",
       rows: [
-        { key: "Stack", value: "Node.js · NestJS · TypeScript · PHP/Laravel · AWS" },
+        { key: "Stack", value: "Laravel · PHP · React/Next · Node/NestJS · AWS" },
+        { key: "Especialidade", value: "Legado · Integrações de APIs · Segurança proativa" },
+        { key: "Infra", value: "Docker · Pipelines CI/CD · Deploy repetível" },
         { key: "Experiência", value: "10+ anos com PHP/Laravel e TypeScript/JavaScript" },
-        { key: "IA", value: "Engenharia assistida por IA · MCP · RAG · Agentes" },
-        { key: "Entrega", value: "Projetos novos · Manutenção de legado · Times dedicados" },
-        { key: "Idiomas", value: "Português · English" },
-        { key: "Fuso", value: "UTC−3 · sobreposição com o horário comercial dos EUA" },
+        { key: "Prova", value: "13+ recomendações públicas no LinkedIn" },
+        { key: "Atuação", value: "Parceiro de agências · Brasil e EUA · UTC−3" },
         { key: "Resposta", value: "Até 1 dia útil" },
       ],
       now: "Agora",
@@ -44,57 +44,45 @@ export const pt = {
   },
   services: {
     label: "Serviços",
-    title: "Do sistema novo ao legado que não pode parar.",
+    title: "Legado, integrações e segurança — sem travar a operação.",
     intro:
-      "Mais de 10 anos de experiência com PHP/Laravel e TypeScript/JavaScript, hoje com engenharia assistida por IA no dia a dia: mais velocidade sem abrir mão de código claro, revisado e com prazos combinados.",
+      "Sistemas em produção para marcas globais e grandes empresas no Brasil e nos EUA, sempre via parceiros e sempre com discrição. Produto próprio (Relent) e ferramentas open source completam a prova.",
     items: [
       {
-        title: "Aplicações web e APIs",
-        text: "Sistemas internos, plataformas SaaS e APIs REST, integradas ao que a sua empresa já usa.",
+        title: "Manutenção e sustentação de legado",
+        text: "Correções, upgrades de versão e dependências, testes e evolução contínua de sistemas que não podem parar.",
+        tagsLabel: "Áreas",
+        tags: ["Laravel", "PHP / CodeIgniter", "React/Next", "Suporte contínuo"],
+      },
+      {
+        title: "Integrações entre APIs",
+        text: "Lógica complexa entre sistemas, filas e mensageria, GraphQL e REST — sem quebrar o que já funciona.",
         tagsLabel: "Tecnologias",
-        tags: ["Node.js", "NestJS", "TypeScript", "Laravel"],
+        tags: ["APIs REST", "GraphQL", "RabbitMQ", "NestJS"],
       },
       {
-        title: "Manutenção e modernização de legado",
-        text: "Assumimos sistemas que já estão rodando — e que não podem parar. Correções, atualização de versões, cobertura de testes e modernização gradual, sem reescrever tudo do zero.",
+        title: "Segurança proativa",
+        text: "Correção de falhas, relatórios de segurança e validação de vulnerabilidades com ferramentas determinísticas + IA, antes do incidente.",
         tagsLabel: "Áreas",
-        tags: ["PHP / Laravel", "Upgrades", "Refatoração", "Suporte contínuo"],
+        tags: ["Vulnerabilidades", "Patches", "Relatórios", "Hardening"],
       },
       {
-        title: "Aplicações com IA",
-        text: "Agentes, servidores MCP e RAG sobre os dados da sua empresa — com a mesma disciplina de engenharia de qualquer sistema em produção. É o que usamos para construir o Relent.",
-        tagsLabel: "Tecnologias de IA",
-        tags: ["MCP", "RAG", "Agentes de IA", "Claude · OpenAI · Gemini"],
+        title: "Portais institucionais",
+        text: "Manutenção e evolução de portais corporativos, com ou sem CMS: conteúdo, performance, segurança e integrações.",
+        tagsLabel: "Foco",
+        tags: ["CMS", "Performance", "SEO técnico"],
       },
       {
-        title: "Desenvolvedores dedicados",
-        text: "Engenheiros da Klock dentro do seu time, em tempo real no seu horário comercial — como já fazemos para agências no Brasil e nos Estados Unidos.",
-        tagsLabel: "Modelos",
-        tags: ["Outsourcing", "Nearshore", "UTC−3"],
-      },
-      {
-        title: "Arquitetura, cloud e consultoria",
-        text: "Revisão de arquitetura e de código, infraestrutura na AWS e acompanhamento técnico de produtos em produção.",
+        title: "Modernização gradual",
+        text: "Sair do legado sem reescrever tudo do zero e sem parar a operação: etapas pequenas, reversíveis e testadas.",
         tagsLabel: "Áreas",
-        tags: ["AWS", "Sistemas distribuídos", "Code review"],
+        tags: ["Upgrades", "Refatoração", "Testes"],
       },
       {
-        title: "Sites e landing pages",
-        text: "Páginas rápidas, acessíveis e prontas para SEO, pensadas para quem vai usar — e para converter.",
-        tagsLabel: "Foco",
-        tags: ["Performance", "SEO técnico", "Acessibilidade"],
-      },
-      {
-        title: "SEO",
-        text: "Auditoria técnica, otimização de conteúdo e dados estruturados para o seu site ser encontrado — no Google e nas respostas de IA.",
-        tagsLabel: "Foco",
-        tags: ["SEO técnico", "Conteúdo", "Search Console"],
-      },
-      {
-        title: "Social media e edição de vídeo",
-        text: "Planejamento e produção de conteúdo para redes sociais, com edição de vídeo para Reels, Shorts e YouTube.",
-        tagsLabel: "Foco",
-        tags: ["Instagram", "Reels · Shorts", "YouTube"],
+        title: "Docker e pipelines CI/CD",
+        text: "Criação e manutenção de ambientes Docker e pipelines de build, testes e deploy repetível — o caminho do commit à produção, previsível em todos os projetos.",
+        tagsLabel: "Áreas",
+        tags: ["Docker", "CI/CD", "Deploy", "Automação"],
       },
     ],
   },
@@ -200,22 +188,85 @@ export const pt = {
       },
     },
   },
+  experience: {
+    label: "Experiência",
+    title: "Experiência recente, anonimizada por discrição.",
+    intro:
+      "Clientes finais não são nomeados — discrição é parte do serviço. O que dá para mostrar é o tipo de sistema, a stack e o trabalho feito, incluindo Docker e pipelines CI/CD aprimorados em cada um deles.",
+    items: [
+      {
+        title: "Marca esportiva global",
+        text: "Plataforma em produção com manutenção evolutiva, segurança e blocos de conteúdo.",
+        tagsLabel: "Stack",
+        tags: ["Laravel", "Next.js"],
+      },
+      {
+        title: "Empresa americana de self-storage",
+        text: "Takeover de site e CMS com integrações complexas, sem perder momentum na troca de time.",
+        tagsLabel: "Stack",
+        tags: ["Laravel", "React", "Integrações de APIs"],
+      },
+      {
+        title: "Clube de fidelidade de grande grupo brasileiro",
+        text: "Microsserviços e evolução de plataforma de fidelidade em produção.",
+        tagsLabel: "Stack",
+        tags: ["NestJS", "GraphQL + REST", "React", "RabbitMQ"],
+      },
+      {
+        title: "Aplicação legada database-driven",
+        text: "Sistema legado com integrações críticas e modernização da integração com QuickBooks Desktop.",
+        tagsLabel: "Stack",
+        tags: ["PHP", "CodeIgniter", "Integrações"],
+      },
+    ],
+  },
+  testimonials: {
+    label: "Recomendações",
+    title: "Quem trabalhou com a gente, recomenda.",
+    intro:
+      "Trechos de recomendações públicas no LinkedIn, atribuídos só por cargo e tipo de empresa — sem nomear pessoas nem empresas.",
+    items: [
+      {
+        quote:
+          "Sempre me impressionei com a capacidade dele em resolver problemas complexos com soluções inteligentes. Ele tem um conhecimento único em Laravel.",
+        attribution: "Gerente de unidade de negócios, empresa de tecnologia no Brasil",
+      },
+      {
+        quote:
+          "Ele é o cara quando se trata de desenvolvimento backend, como Laravel e NodeJS. Recomendo para quem busca alguém que eleva o nível do jogo.",
+        attribution: "Tech Lead, empresa de tecnologia no Brasil",
+      },
+      {
+        quote:
+          "Evaldo rapidamente se destacou por sua competência e agilidade. Sua contribuição para qualquer projeto ou equipe seria muito valiosa.",
+        attribution: "Product Manager, grande grupo industrial brasileiro",
+      },
+    ],
+    linkLabel: "Ver todas as recomendações no LinkedIn",
+  },
+  audit: {
+    label: "Porta de entrada",
+    title: "Auditoria técnica e de segurança do seu legado.",
+    text: "Relatório enxuto com riscos priorizados, quick wins e plano de evolução. Preço fechado, prazo curto — e você decide os próximos passos com o relatório na mão.",
+    cta: "Pedir uma auditoria",
+    ctaSubject: "Auditoria técnica e de segurança",
+  },
   process: {
     label: "Como trabalhamos",
-    title: "Sem surpresas: tudo combinado por escrito.",
+    title: "Conversa direta, proposta por escrito, entrega em etapas.",
     stepPrefix: "ETAPA",
     steps: [
       {
-        title: "Conversa",
-        text: "Entendemos o problema e o negócio antes de falar em solução.",
+        title: "Conversa direta",
+        text: "Você fala com quem escreve o código. Sem gerente de conta no meio.",
       },
       {
-        title: "Proposta",
-        text: "Escopo, prazo e valor por escrito. Você sabe o que vai receber.",
+        title: "Proposta por escrito",
+        text: "Escopo e preço combinados antes de começar. Sem surpresa.",
       },
       {
-        title: "Desenvolvimento",
-        text: "Entregas em etapas, com contato direto com quem escreve o código.",
+        title: "Entrega em etapas",
+        text: "Entregas parciais com relatório do que foi feito em cada uma.",
       },
     ],
   },
@@ -227,7 +278,7 @@ export const pt = {
   about: {
     label: "Sobre",
     title: "Uma consultoria pequena por escolha.",
-    text: "A Klock foi fundada em 2020, em Cuiabá, MT. Desenvolvemos e mantemos software para empresas no Brasil e nos Estados Unidos — com código claro, prazos combinados e quem decide sempre ao alcance de uma mensagem.",
+    text: "A Klock foi fundada em 2020, em Cuiabá, MT. Atuamos como dev sênior parceiro de agências e software houses no Brasil e nos Estados Unidos, mantendo e modernizando os sistemas dos clientes delas — com código claro, prazos combinados e discrição total.",
     facts: [
       { key: "Experiência", value: "10+ anos" },
       { key: "Fundação", value: "2020" },
@@ -249,14 +300,14 @@ export const pt = {
   },
   contact: {
     label: "Contato",
-    title: "Tem um projeto em mente? Vamos conversar.",
-    text: "Conte o que você precisa. Respondemos em até um dia útil, em português ou inglês.",
+    title: "Conte o que está travando seu sistema.",
+    text: "Respondemos em até 1 dia útil, em português ou inglês.",
     clocks: { saoPaulo: "SÃO PAULO", newYork: "NOVA YORK", portland: "PORTLAND", lisbon: "LISBOA" },
   },
   skipLink: "Pular para o conteúdo",
   footer: {
     label: "Rodapé",
-    tagline: "Desenvolvimento de software sob medida para empresas no Brasil e nos Estados Unidos.",
+    tagline: "Manutenção, modernização e segurança proativa de sistemas legados para agências e empresas no Brasil e nos EUA.",
     navigation: "Navegação",
     social: "Redes",
     rights: "Todos os direitos reservados.",

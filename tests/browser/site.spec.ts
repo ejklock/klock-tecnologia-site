@@ -51,11 +51,11 @@ test.describe("locale routing", () => {
 test.describe("home page", () => {
   test("Portuguese home shows services, Relent, clients, founder and contact", async ({ page }) => {
     await page.goto("/pt");
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Software sob medida, com rigor de engenharia.");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Seu sistema legado em produção, mantido e modernizado sem travar a operação.");
     await expect(
-      page.getByRole("heading", { name: "Do sistema novo ao legado que não pode parar." }),
+      page.getByRole("heading", { name: "Legado, integrações e segurança — sem travar a operação." }),
     ).toBeVisible();
-    await expect(page.locator("#services .service-row")).toHaveCount(8);
+    await expect(page.locator("#services .service-row")).toHaveCount(6);
     await expect(page.getByRole("link", { name: /conhecer o relent/i })).toHaveAttribute("href", "/pt/relent");
     await expect(page.getByRole("region", { name: "Clientes" })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Evaldo Klock" })).toBeVisible();
@@ -67,11 +67,11 @@ test.describe("home page", () => {
 
   test("English home is translated", async ({ page }) => {
     await page.goto("/en");
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Custom software, engineered with rigor.");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Legacy Laravel, PHP & React/Next systems — maintained, modernized and proactively secured.");
     await expect(
-      page.getByRole("heading", { name: "From new builds to legacy systems that can't go down." }),
+      page.getByRole("heading", { name: "Legacy, integrations and security — without downtime drama." }),
     ).toBeVisible();
-    await expect(page.locator("#services .service-row")).toHaveCount(8);
+    await expect(page.locator("#services .service-row")).toHaveCount(6);
     await expect(page.getByRole("link", { name: /discover relent/i })).toHaveAttribute("href", "/en/relent");
     await expect(page.getByRole("heading", { name: "Serviços" })).toHaveCount(0);
   });
@@ -480,7 +480,7 @@ test.describe("v2 footer", () => {
   const cases = [
     {
       path: "/pt",
-      tagline: "Desenvolvimento de software sob medida para empresas no Brasil e nos Estados Unidos.",
+      tagline: "Manutenção, modernização e segurança proativa de sistemas legados para agências e empresas no Brasil e nos EUA.",
       label: "Rodapé",
       links: ["Serviços", "Segurança", "Produtos", "↳ Relent", "Open source", "Sobre", "Contato"],
       relent: "/pt/relent",
@@ -488,7 +488,7 @@ test.describe("v2 footer", () => {
     },
     {
       path: "/en/relent",
-      tagline: "Custom software development for companies in Brazil and the United States.",
+      tagline: "Maintenance, modernization and proactive security for legacy systems, for agencies and companies in Brazil and the US.",
       label: "Footer",
       links: ["Services", "Security", "Products", "↳ Relent", "Open source", "About", "Contact"],
       relent: "/en/relent",
@@ -571,15 +571,15 @@ test.describe("v2 meta", () => {
   const cases = [
     {
       path: "/pt",
-      title: "Klock Tecnologia | Desenvolvimento de software sob medida — Node.js, Laravel e AWS",
+      title: "Klock Tecnologia | Manutenção e modernização de sistemas legados Laravel, PHP e React/Next",
       description:
-        "Consultoria de engenharia de software em Cuiabá: aplicações web, APIs, legado, IA (MCP, RAG) e devs dedicados com Node.js, Laravel e AWS para Brasil e EUA.",
+        "Manutenção, modernização, integrações e segurança proativa de sistemas legados Laravel, PHP e React/Next. Parceiro de agências no Brasil e nos EUA.",
     },
     {
       path: "/en",
-      title: "Klock Tecnologia | Custom software development — Node.js, Laravel and AWS",
+      title: "Klock Tecnologia | Legacy Laravel, PHP & React/Next maintenance and modernization",
       description:
-        "Software engineering consultancy in Brazil: web apps, APIs, legacy modernization, AI (MCP, RAG) and dedicated Node.js, Laravel and AWS developers for US teams.",
+        "White-label partner for agencies: maintenance, modernization, integrations and proactive security for legacy Laravel, PHP and React/Next systems.",
     },
   ];
 
@@ -601,42 +601,42 @@ test.describe("v2 hero", () => {
     {
       locale: "pt",
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA"],
-      title: "Software sob medida, com rigor de engenharia.",
+      title: "Seu sistema legado em produção, mantido e modernizado sem travar a operação.",
       subtitle:
-        "Desenvolvemos, mantemos e modernizamos aplicações web, APIs e integrações com Node.js, TypeScript, Laravel e AWS — para empresas no Brasil e nos Estados Unidos. Operamos em UTC−3: horário comercial sobreposto ao seu, reuniões e respostas no mesmo dia.",
-      primary: "Agendar uma conversa",
-      subject: "Novo%20projeto",
+        "Somos o parceiro de agências, software houses e empresas que precisam de um dev sênior para cuidar de sistemas Laravel, PHP e React/Next com integrações complexas — com discrição total. Seu cliente nunca sabe que existimos. E é assim que deve ser.",
+      primary: "Falar com a gente",
+      subject: "Sistema%20legado%20%E2%80%94%20conversa",
       secondary: "Ver serviços",
       sheet: "Ficha técnica",
-      keys: ["Stack", "Experiência", "IA", "Entrega", "Idiomas", "Fuso", "Resposta", "Agora"],
+      keys: ["Stack", "Especialidade", "Infra", "Experiência", "Prova", "Atuação", "Resposta", "Agora"],
       values: [
-        "Node.js · NestJS · TypeScript · PHP/Laravel · AWS",
+        "Laravel · PHP · React/Next · Node/NestJS · AWS",
+        "Legado · Integrações de APIs · Segurança proativa",
+        "Docker · Pipelines CI/CD · Deploy repetível",
         "10+ anos com PHP/Laravel e TypeScript/JavaScript",
-        "Engenharia assistida por IA · MCP · RAG · Agentes",
-        "Projetos novos · Manutenção de legado · Times dedicados",
-        "Português · English",
-        "UTC−3 · sobreposição com o horário comercial dos EUA",
+        "13+ recomendações públicas no LinkedIn",
+        "Parceiro de agências · Brasil e EUA · UTC−3",
         "Até 1 dia útil",
       ],
     },
     {
       locale: "en",
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA"],
-      title: "Custom software, engineered with rigor.",
+      title: "Legacy Laravel, PHP & React/Next systems — maintained, modernized and proactively secured.",
       subtitle:
-        "We build, maintain and modernize web applications, APIs and integrations with Node.js, TypeScript, Laravel and AWS for companies in Brazil and the United States. We work in UTC−3, so our hours overlap with yours: same-day meetings and replies.",
+        "We are the white-label senior partner agencies and software consultancies call when a client production system can't go down and can't stand still. Complex API integrations, institutional portals, security hardening — invisible to your clients, in your time zone.",
       primary: "Book a call",
-      subject: "New%20project",
+      subject: "Legacy%20system%20%E2%80%94%20intro%20call",
       secondary: "See services",
       sheet: "Spec sheet",
-      keys: ["Stack", "Experience", "AI", "Delivery", "Languages", "Time zone", "Response", "Now"],
+      keys: ["Stack", "Specialty", "Infra", "Experience", "Proof", "Model", "Response", "Now"],
       values: [
-        "Node.js · NestJS · TypeScript · PHP/Laravel · AWS",
+        "Laravel · PHP · React/Next · Node/NestJS · AWS",
+        "Legacy · API integrations · Proactive security",
+        "Docker · CI/CD pipelines · Repeatable deploys",
         "10+ years with PHP/Laravel and TypeScript/JavaScript",
-        "AI-assisted engineering · MCP · RAG · Agents",
-        "New builds · Legacy maintenance · Dedicated teams",
-        "Portuguese · English",
-        "UTC−3 · overlaps US business hours",
+        "13+ public LinkedIn recommendations",
+        "White-label agency partner · UTC−3, US overlap",
         "Within 1 business day",
       ],
     },
@@ -745,41 +745,37 @@ test.describe("v2 services", () => {
     {
       locale: "pt",
       label: "Serviços",
-      title: "Do sistema novo ao legado que não pode parar.",
+      title: "Legado, integrações e segurança — sem travar a operação.",
       intro:
-        "Mais de 10 anos de experiência com PHP/Laravel e TypeScript/JavaScript, hoje com engenharia assistida por IA no dia a dia: mais velocidade sem abrir mão de código claro, revisado e com prazos combinados.",
+        "Sistemas em produção para marcas globais e grandes empresas no Brasil e nos EUA, sempre via parceiros e sempre com discrição. Produto próprio (Relent) e ferramentas open source completam a prova.",
       rows: [
-        ["Aplicações web e APIs", "Tecnologias", 4],
-        ["Manutenção e modernização de legado", "Áreas", 4],
-        ["Aplicações com IA", "Tecnologias de IA", 4],
-        ["Desenvolvedores dedicados", "Modelos", 3],
-        ["Arquitetura, cloud e consultoria", "Áreas", 3],
-        ["Sites e landing pages", "Foco", 3],
-        ["SEO", "Foco", 3],
-        ["Social media e edição de vídeo", "Foco", 3],
+        ["Manutenção e sustentação de legado", "Áreas", 4],
+        ["Integrações entre APIs", "Tecnologias", 4],
+        ["Segurança proativa", "Áreas", 4],
+        ["Portais institucionais", "Foco", 3],
+        ["Modernização gradual", "Áreas", 3],
+        ["Docker e pipelines CI/CD", "Áreas", 4],
       ],
     },
     {
       locale: "en",
       label: "Services",
-      title: "From new builds to legacy systems that can't go down.",
+      title: "Legacy, integrations and security — without downtime drama.",
       intro:
-        "10+ years of experience with PHP/Laravel and TypeScript/JavaScript, now with AI-assisted engineering every day: more speed without giving up clear, reviewed code and agreed deadlines.",
+        "Production systems for global brands and large companies in the US and Brazil, always through partners and always discreet. Our own product (Relent) and open-source tools round out the proof.",
       rows: [
-        ["Web applications and APIs", "Technologies", 4],
-        ["Legacy maintenance and modernization", "Areas", 4],
-        ["AI applications", "AI technologies", 4],
-        ["Dedicated developers", "Models", 3],
-        ["Architecture, cloud and consulting", "Areas", 3],
-        ["Websites and landing pages", "Focus", 3],
-        ["SEO", "Focus", 3],
-        ["Social media and video editing", "Focus", 3],
+        ["Legacy maintenance & support", "Areas", 4],
+        ["API integrations", "Technologies", 4],
+        ["Proactive security", "Areas", 4],
+        ["Institutional portals", "Focus", 3],
+        ["Gradual modernization", "Areas", 3],
+        ["Docker & CI/CD pipelines", "Areas", 4],
       ],
     },
   ] as const;
 
   for (const c of cases) {
-    test(`v2 services on /${c.locale}: label, title, intro, eight rows with tags`, async ({ page }) => {
+    test(`v2 services on /${c.locale}: label, title, intro, six rows with tags`, async ({ page }) => {
       await page.goto(`/${c.locale}`);
       const services = page.locator("#services");
       await expect(services.getByText("§01", { exact: true })).toBeVisible();
@@ -788,10 +784,10 @@ test.describe("v2 services", () => {
       await expect(services.getByText(c.intro, { exact: true })).toBeVisible();
 
       const rows = services.locator(".service-row");
-      await expect(rows).toHaveCount(8);
+      await expect(rows).toHaveCount(6);
       await expect(services.getByRole("heading", { level: 3 })).toHaveText(c.rows.map(([title]) => title));
       await expect(services.locator('.service-row > [aria-hidden="true"]')).toHaveText(
-        ["01", "02", "03", "04", "05", "06", "07", "08"],
+        ["01", "02", "03", "04", "05", "06"],
       );
       for (const [index, [, tagsLabel, count]] of c.rows.entries()) {
         const tags = rows.nth(index).getByRole("list", { name: tagsLabel });
@@ -885,12 +881,12 @@ test.describe("v2 products and process", () => {
         ["Ele conversa e insiste", "Lê cada resposta e retoma no intervalo certo."],
         ["Ele conclui ou te chama", "Para quando resolve. Te avisa se precisar de você."],
       ],
-      processTitle: "Sem surpresas: tudo combinado por escrito.",
+      processTitle: "Conversa direta, proposta por escrito, entrega em etapas.",
       stage: "ETAPA",
       process: [
-        ["Conversa", "Entendemos o problema e o negócio antes de falar em solução."],
-        ["Proposta", "Escopo, prazo e valor por escrito. Você sabe o que vai receber."],
-        ["Desenvolvimento", "Entregas em etapas, com contato direto com quem escreve o código."],
+        ["Conversa direta", "Você fala com quem escreve o código. Sem gerente de conta no meio."],
+        ["Proposta por escrito", "Escopo e preço combinados antes de começar. Sem surpresa."],
+        ["Entrega em etapas", "Entregas parciais com relatório do que foi feito em cada uma."],
       ],
     },
     {
@@ -906,12 +902,12 @@ test.describe("v2 products and process", () => {
         ["It talks and follows up", "Reads every reply and tries again at the right interval."],
         ["It finishes or calls you", "Stops when it is resolved. Tells you if it needs you."],
       ],
-      processTitle: "No surprises: everything agreed in writing.",
+      processTitle: "Direct contact, written scope, staged delivery.",
       stage: "STEP",
       process: [
-        ["Conversation", "We understand the problem and the business before we talk about solutions."],
-        ["Proposal", "Scope, timeline and price in writing. You know what you will receive."],
-        ["Development", "Delivery in stages, with direct contact with the people who write the code."],
+        ["Direct conversation", "You talk to the engineer who writes the code. No account-manager layer."],
+        ["Written proposal", "Scope and price agreed before we start. No surprises."],
+        ["Staged delivery", "Partial deliveries with a report of what changed in each one."],
       ],
     },
   ];
@@ -1038,28 +1034,28 @@ test.describe("v2 about and contact", () => {
     {
       locale: "pt",
       title: "Uma consultoria pequena por escolha.",
-      text: "A Klock foi fundada em 2020, em Cuiabá, MT. Desenvolvemos e mantemos software para empresas no Brasil e nos Estados Unidos — com código claro, prazos combinados e quem decide sempre ao alcance de uma mensagem.",
+      text: "A Klock foi fundada em 2020, em Cuiabá, MT. Atuamos como dev sênior parceiro de agências e software houses no Brasil e nos Estados Unidos, mantendo e modernizando os sistemas dos clientes delas — com código claro, prazos combinados e discrição total.",
       facts: [["Experiência", "10+ anos"], ["Fundação", "2020"], ["Sede", "Cuiabá, MT"], ["Atuação", "BR · EUA"]],
       alt: "Evaldo Klock, fundador da Klock Tecnologia",
       label: "Fundador",
       role: "Engenheiro de software sênior",
       bio: /^Mais de 10 anos em plataformas web e sistemas distribuídos/,
       email: "E-mail",
-      contactTitle: "Tem um projeto em mente? Vamos conversar.",
-      contactText: "Conte o que você precisa. Respondemos em até um dia útil, em português ou inglês.",
+      contactTitle: "Conte o que está travando seu sistema.",
+      contactText: "Respondemos em até 1 dia útil, em português ou inglês.",
     },
     {
       locale: "en",
       title: "A small consultancy, by choice.",
-      text: "Klock was founded in 2020 in Cuiabá, Brazil. We build and maintain software for companies in Brazil and the United States, with clear code, agreed deadlines and decision-makers always a message away.",
+      text: "Klock was founded in 2020 in Cuiabá, Brazil. We act as a senior white-label partner for agencies and software consultancies in Brazil and the United States, maintaining and modernizing their clients' systems — clear code, agreed deadlines, total discretion.",
       facts: [["Experience", "10+ years"], ["Founded", "2020"], ["Based in", "Cuiabá, MT"], ["Serving", "BR · US"]],
       alt: "Evaldo Klock, founder of Klock Tecnologia",
       label: "Founder",
       role: "Senior software engineer",
       bio: /^10\+ years building web platforms and distributed systems/,
       email: "Email",
-      contactTitle: "Have a project in mind? Let's talk.",
-      contactText: "Tell us what you need. We reply within one business day, in English or Portuguese.",
+      contactTitle: "Tell us what's slowing your client's system down.",
+      contactText: "We reply within one business day, in English or Portuguese.",
     },
   ] as const;
 

@@ -2,9 +2,9 @@ import type { Dictionary } from "./pt";
 
 export const en: Dictionary = {
   meta: {
-    title: "Klock Tecnologia | Custom software development — Node.js, Laravel and AWS",
+    title: "Klock Tecnologia | Legacy Laravel, PHP & React/Next maintenance and modernization",
     description:
-      "Software engineering consultancy in Brazil: web apps, APIs, legacy modernization, AI (MCP, RAG) and dedicated Node.js, Laravel and AWS developers for US teams.",
+      "White-label partner for agencies: maintenance, modernization, integrations and proactive security for legacy Laravel, PHP and React/Next systems.",
   },
   nav: {
     label: "Main navigation",
@@ -22,22 +22,22 @@ export const en: Dictionary = {
   },
   hero: {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA"],
-    title: "Custom software, engineered with rigor.",
+    title: "Legacy Laravel, PHP & React/Next systems — maintained, modernized and proactively secured.",
     subtitle:
-      "We build, maintain and modernize web applications, APIs and integrations with Node.js, TypeScript, Laravel and AWS for companies in Brazil and the United States. We work in UTC−3, so our hours overlap with yours: same-day meetings and replies.",
+      "We are the white-label senior partner agencies and software consultancies call when a client production system can't go down and can't stand still. Complex API integrations, institutional portals, security hardening — invisible to your clients, in your time zone.",
     primary: "Book a call",
-    primarySubject: "New project",
+    primarySubject: "Legacy system — intro call",
     secondary: "See services",
     spec: {
       title: "Spec sheet",
       file: "klock.spec",
       rows: [
-        { key: "Stack", value: "Node.js · NestJS · TypeScript · PHP/Laravel · AWS" },
+        { key: "Stack", value: "Laravel · PHP · React/Next · Node/NestJS · AWS" },
+        { key: "Specialty", value: "Legacy · API integrations · Proactive security" },
+        { key: "Infra", value: "Docker · CI/CD pipelines · Repeatable deploys" },
         { key: "Experience", value: "10+ years with PHP/Laravel and TypeScript/JavaScript" },
-        { key: "AI", value: "AI-assisted engineering · MCP · RAG · Agents" },
-        { key: "Delivery", value: "New builds · Legacy maintenance · Dedicated teams" },
-        { key: "Languages", value: "Portuguese · English" },
-        { key: "Time zone", value: "UTC−3 · overlaps US business hours" },
+        { key: "Proof", value: "13+ public LinkedIn recommendations" },
+        { key: "Model", value: "White-label agency partner · UTC−3, US overlap" },
         { key: "Response", value: "Within 1 business day" },
       ],
       now: "Now",
@@ -46,57 +46,45 @@ export const en: Dictionary = {
   },
   services: {
     label: "Services",
-    title: "From new builds to legacy systems that can't go down.",
+    title: "Legacy, integrations and security — without downtime drama.",
     intro:
-      "10+ years of experience with PHP/Laravel and TypeScript/JavaScript, now with AI-assisted engineering every day: more speed without giving up clear, reviewed code and agreed deadlines.",
+      "Production systems for global brands and large companies in the US and Brazil, always through partners and always discreet. Our own product (Relent) and open-source tools round out the proof.",
     items: [
       {
-        title: "Web applications and APIs",
-        text: "Internal systems, SaaS platforms and REST APIs, integrated with the tools your company already uses.",
+        title: "Legacy maintenance & support",
+        text: "Fixes, version and dependency upgrades, tests and continuous evolution for systems that can't go down.",
+        tagsLabel: "Areas",
+        tags: ["Laravel", "PHP / CodeIgniter", "React/Next", "Ongoing support"],
+      },
+      {
+        title: "API integrations",
+        text: "Complex logic between systems, queues and messaging, GraphQL and REST — without breaking what works.",
         tagsLabel: "Technologies",
-        tags: ["Node.js", "NestJS", "TypeScript", "Laravel"],
+        tags: ["REST APIs", "GraphQL", "RabbitMQ", "NestJS"],
       },
       {
-        title: "Legacy maintenance and modernization",
-        text: "We take over systems that are already running and can't go down. Fixes, version upgrades, test coverage and gradual modernization, without rewriting everything from scratch.",
+        title: "Proactive security",
+        text: "Vulnerability fixes, security reports and validation with deterministic tools + AI, before the incident.",
         tagsLabel: "Areas",
-        tags: ["PHP / Laravel", "Upgrades", "Refactoring", "Ongoing support"],
+        tags: ["Vulnerabilities", "Patches", "Reports", "Hardening"],
       },
       {
-        title: "AI applications",
-        text: "Agents, MCP servers and RAG over your company's data, with the same engineering discipline as any production system. It's how we build Relent.",
-        tagsLabel: "AI technologies",
-        tags: ["MCP", "RAG", "AI agents", "Claude · OpenAI · Gemini"],
+        title: "Institutional portals",
+        text: "Maintenance and evolution of corporate portals, with or without a CMS: content, performance, security and integrations.",
+        tagsLabel: "Focus",
+        tags: ["CMS", "Performance", "Technical SEO"],
       },
       {
-        title: "Dedicated developers",
-        text: "Klock engineers inside your team, working in real time during your business hours, as we already do for agencies in Brazil and the United States.",
-        tagsLabel: "Models",
-        tags: ["Outsourcing", "Nearshore", "UTC−3"],
-      },
-      {
-        title: "Architecture, cloud and consulting",
-        text: "Architecture and code reviews, AWS infrastructure and technical guidance for products in production.",
+        title: "Gradual modernization",
+        text: "Out of legacy without a risky rewrite and without downtime: small, reversible, tested steps.",
         tagsLabel: "Areas",
-        tags: ["AWS", "Distributed systems", "Code review"],
+        tags: ["Upgrades", "Refactoring", "Tests"],
       },
       {
-        title: "Websites and landing pages",
-        text: "Fast, accessible, SEO-ready pages, built for the people who use them and to convert.",
-        tagsLabel: "Focus",
-        tags: ["Performance", "Technical SEO", "Accessibility"],
-      },
-      {
-        title: "SEO",
-        text: "Technical audits, content optimization and structured data so your site gets found, on Google and in AI answers.",
-        tagsLabel: "Focus",
-        tags: ["Technical SEO", "Content", "Search Console"],
-      },
-      {
-        title: "Social media and video editing",
-        text: "Planning and production of social media content, with video editing for Reels, Shorts and YouTube.",
-        tagsLabel: "Focus",
-        tags: ["Instagram", "Reels · Shorts", "YouTube"],
+        title: "Docker & CI/CD pipelines",
+        text: "We create and maintain Docker environments and build, test and deploy pipelines — a predictable, repeatable path from commit to production on every project.",
+        tagsLabel: "Areas",
+        tags: ["Docker", "CI/CD", "Deploys", "Automation"],
       },
     ],
   },
@@ -202,22 +190,85 @@ export const en: Dictionary = {
       },
     },
   },
+  experience: {
+    label: "Experience",
+    title: "Recent experience, anonymized by design.",
+    intro:
+      "End clients are never named — discretion is part of the service. What we can show is the kind of system, the stack and the work done, including Docker and CI/CD pipelines improved on each one.",
+    items: [
+      {
+        title: "Global athletic brand",
+        text: "Production platform with evolutionary maintenance, security and content blocks.",
+        tagsLabel: "Stack",
+        tags: ["Laravel", "Next.js"],
+      },
+      {
+        title: "US self-storage company",
+        text: "Website and CMS takeover with complex integrations, switching engineering teams without losing momentum.",
+        tagsLabel: "Stack",
+        tags: ["Laravel", "React", "API integrations"],
+      },
+      {
+        title: "Loyalty club for a large Brazilian industrial group",
+        text: "Microservices and evolution of a production loyalty platform.",
+        tagsLabel: "Stack",
+        tags: ["NestJS", "GraphQL + REST", "React", "RabbitMQ"],
+      },
+      {
+        title: "Database-driven legacy application",
+        text: "Legacy system with critical integrations and a modernized QuickBooks Desktop integration.",
+        tagsLabel: "Stack",
+        tags: ["PHP", "CodeIgniter", "Integrations"],
+      },
+    ],
+  },
+  testimonials: {
+    label: "Recommendations",
+    title: "Recommended by the people who hired us.",
+    intro:
+      "Excerpts from public LinkedIn recommendations, attributed by role and company type only — no people or companies named.",
+    items: [
+      {
+        quote:
+          "Evaldo got up to speed almost immediately. We were able to switch engineering teams without losing any development momentum.",
+        attribution: "Technical Product Manager, US self-storage company",
+      },
+      {
+        quote:
+          "He was able to onboard, get the code base into shape, and help our client deliver on a huge backlog of tasks.",
+        attribution: "Software Delivery Manager, US software consultancy",
+      },
+      {
+        quote:
+          "He shipped stable, well-tested code. Evaldo is a great senior-level engineer with a systems-design mindset.",
+        attribution: "Development manager, US software consultancy",
+      },
+    ],
+    linkLabel: "See all recommendations on LinkedIn",
+  },
+  audit: {
+    label: "Start small",
+    title: "Legacy technical & security audit.",
+    text: "A lean report with prioritized risks, quick wins and an evolution plan. Fixed price, short timeline — and you decide the next steps with the report in hand.",
+    cta: "Request an audit",
+    ctaSubject: "Legacy technical & security audit",
+  },
   process: {
     label: "How we work",
-    title: "No surprises: everything agreed in writing.",
+    title: "Direct contact, written scope, staged delivery.",
     stepPrefix: "STEP",
     steps: [
       {
-        title: "Conversation",
-        text: "We understand the problem and the business before we talk about solutions.",
+        title: "Direct conversation",
+        text: "You talk to the engineer who writes the code. No account-manager layer.",
       },
       {
-        title: "Proposal",
-        text: "Scope, timeline and price in writing. You know what you will receive.",
+        title: "Written proposal",
+        text: "Scope and price agreed before we start. No surprises.",
       },
       {
-        title: "Development",
-        text: "Delivery in stages, with direct contact with the people who write the code.",
+        title: "Staged delivery",
+        text: "Partial deliveries with a report of what changed in each one.",
       },
     ],
   },
@@ -229,7 +280,7 @@ export const en: Dictionary = {
   about: {
     label: "About",
     title: "A small consultancy, by choice.",
-    text: "Klock was founded in 2020 in Cuiabá, Brazil. We build and maintain software for companies in Brazil and the United States, with clear code, agreed deadlines and decision-makers always a message away.",
+    text: "Klock was founded in 2020 in Cuiabá, Brazil. We act as a senior white-label partner for agencies and software consultancies in Brazil and the United States, maintaining and modernizing their clients' systems — clear code, agreed deadlines, total discretion.",
     facts: [
       { key: "Experience", value: "10+ years" },
       { key: "Founded", value: "2020" },
@@ -251,14 +302,14 @@ export const en: Dictionary = {
   },
   contact: {
     label: "Contact",
-    title: "Have a project in mind? Let's talk.",
-    text: "Tell us what you need. We reply within one business day, in English or Portuguese.",
+    title: "Tell us what's slowing your client's system down.",
+    text: "We reply within one business day, in English or Portuguese.",
     clocks: { saoPaulo: "SÃO PAULO", newYork: "NEW YORK", portland: "PORTLAND", lisbon: "LISBON" },
   },
   skipLink: "Skip to content",
   footer: {
     label: "Footer",
-    tagline: "Custom software development for companies in Brazil and the United States.",
+    tagline: "Maintenance, modernization and proactive security for legacy systems, for agencies and companies in Brazil and the US.",
     navigation: "Navigation",
     social: "Social",
     rights: "All rights reserved.",
