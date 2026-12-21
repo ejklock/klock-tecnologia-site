@@ -1,4 +1,5 @@
 import type { Dictionary } from "../../i18n/dictionaries/pt";
+import { Slogan } from "../motion";
 import { openSourceRepos, repoUrl } from "../../i18n/open-source-repos";
 import { founderLinks } from "../../i18n/site";
 import { SectionLabel } from "../section-label";
@@ -9,11 +10,11 @@ type Props = { copy: Dictionary["openSource"] };
 
 export function OpenSource({ copy }: Props) {
   return (
-    <section id="opensource" className="band band--flush-top">
+    <section id="opensource" className="band">
       <div className="container">
-        <SectionLabel index="04">{copy.label}</SectionLabel>
+        <SectionLabel index="09">{copy.label}</SectionLabel>
         <div className="section-head">
-          <h2 className="section-heading">{copy.title}</h2>
+          <Slogan text={copy.title} className="section-heading" />
           <div className="section-head__aside">
             <p className="section-head__intro">{copy.intro}</p>
             <a href={GITHUB_PROFILE} rel="noopener" className="underlined-link mono">
@@ -21,28 +22,16 @@ export function OpenSource({ copy }: Props) {
             </a>
           </div>
         </div>
-        <ul className="repo-grid">
+        <div className="prose prose--columns">
           {openSourceRepos.map((name) => (
-            <li key={name} className="repo-grid__item">
-              <a href={repoUrl(name)} rel="noopener" className="repo-card">
-                <span className="repo-card__head">
-                  <span className="repo-card__name mono">{name}</span>
-                  <span aria-hidden="true" className="repo-card__arrow">
-                    ↗
-                  </span>
-                </span>
-                <span className="repo-card__text">{copy.repos[name].description}</span>
-                <span className="tag-list tag-list--small mono">
-                  {copy.repos[name].tags.map((tag) => (
-                    <span key={tag} className="tag-list__item">
-                      {tag}
-                    </span>
-                  ))}
-                </span>
-              </a>
-            </li>
+            <p key={name} className="prose__paragraph">
+              <a href={repoUrl(name)} rel="noopener" className="proof__link mono">
+                {name}
+              </a>{" "}
+              : {copy.repos[name].description}
+            </p>
           ))}
-        </ul>
+        </div>
       </div>
     </section>
   );

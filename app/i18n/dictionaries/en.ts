@@ -2,14 +2,14 @@ import type { Dictionary } from "./pt";
 
 export const en: Dictionary = {
   meta: {
-    title: "Klock Tecnologia | Custom software development — Node.js, Laravel and AWS",
+    title: "Klock Tecnologia | Old code, new pair of hands.",
     description:
-      "Software engineering consultancy in Brazil: web apps, APIs, legacy modernization, AI (MCP, RAG) and dedicated Node.js, Laravel and AWS developers for US teams.",
+      "Senior partner behind agencies: production systems, integrations, security, cover for your only developer, and systems ready for agents.",
   },
   nav: {
     label: "Main navigation",
     menu: "Menu",
-    services: "Services",
+    services: "What we do",
     security: "Security",
     products: "Products",
     openSource: "Open source",
@@ -18,124 +18,152 @@ export const en: Dictionary = {
     contact: "Contact",
     cta: "Talk to us",
     language: "Language",
-    home: "Klock Tecnologia — home",
+    home: "Klock Tecnologia: home",
   },
   hero: {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA"],
-    title: "Custom software, engineered with rigor.",
+    title: "Old code, new pair of hands.",
     subtitle:
-      "We build, maintain and modernize web applications, APIs and integrations with Node.js, TypeScript, Laravel and AWS for companies in Brazil and the United States. We work in UTC−3, so our hours overlap with yours: same-day meetings and replies.",
-    primary: "Book a call",
-    primarySubject: "New project",
-    secondary: "See services",
-    spec: {
-      title: "Spec sheet",
-      file: "klock.spec",
-      rows: [
-        { key: "Stack", value: "Node.js · NestJS · TypeScript · PHP/Laravel · AWS" },
-        { key: "Experience", value: "10+ years with PHP/Laravel and TypeScript/JavaScript" },
-        { key: "AI", value: "AI-assisted engineering · MCP · RAG · Agents" },
-        { key: "Delivery", value: "New builds · Legacy maintenance · Dedicated teams" },
-        { key: "Languages", value: "Portuguese · English" },
-        { key: "Time zone", value: "UTC−3 · overlaps US business hours" },
-        { key: "Response", value: "Within 1 business day" },
-      ],
-      now: "Now",
-      clocks: { saoPaulo: "SAO", newYork: "NYC", portland: "PDX", lisbon: "LIS" },
-    },
+      "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control, behind the scenes, with your name out front.",
+    primary: "Call Klock",
+    primarySubject: "Production system: intro",
+    secondary: "See how we help",
+    now: "Now",
+    clocks: { saoPaulo: "SAO", newYork: "NYC", portland: "PDX", lisbon: "LIS" },
+  },
+  moat: {
+    label: "Why Klock",
+    title: "Not just another developer.",
+    intro:
+      "Good developers are not rare. Rare is someone who walks into an old system, gets it quickly, watches the security side, never exposes your client and is still there when the month gets busy. That is the job.",
+    paragraphs: [
+      {
+        lead: "Your name out front.",
+        text: "We work behind your agency or software house, in Brazil or the United States. To the end client, you delivered it. Discretion here is not a favour or a pitch promise. It is part of the service, from the first login to the last report.",
+      },
+      {
+        lead: "Old system, no drama.",
+        text: "We start from the code that exists, be it PHP, Laravel, CodeIgniter, Node or React/Next. We learn what it does and improve it in small steps, with tests and a way back. No proposal to rewrite everything just because it would look nicer. Security comes before the scare, too: we follow critical PHP and Node fixes, check the facts, patch and prove it. When an old version no longer gets an official fix, we treat the risk case by case instead of pretending it went away.",
+      },
+      {
+        lead: "AI helps. Humans decide.",
+        text: "AI helps us read unfamiliar code, hunt for problems and test more than hands alone would manage. That makes maintenance faster and more consistent. The call, though, stays with a named senior human who answers for what reaches production. Faster, yes. On autopilot, no.",
+      },
+      {
+        lead: "The contract flexes with the month.",
+        text: "Start small, scale up when it gets busy, scale down when it calms down. No full-time hire to survive one hard month, and no disappearing act the month after. Not full-time. Not gone either.",
+      },
+    ],
+  },
+  useCases: {
+    label: "When people call us",
+    title: "Real situations. No waffle.",
+    intro: "If one of these sounds familiar, we can probably help.",
+    paragraphs: [
+      {
+        lead: "“Our only developer is going on holiday.”",
+        text: "We cover the absence so they can actually rest: urgent fixes, client questions and the system still live, without turning holiday into disguised on-call. Leave and overload get the same cover. And when the problem is just a heavy month with no room to hire, senior help arrives sized to that month, and the contract shrinks when things calm down.",
+      },
+      {
+        lead: "“A critical flaw just dropped. Now what?”",
+        text: "We check whether your system is really exposed, patch it, test it and write down what changed. PHP, Node and the project libraries in the same routine, no alarmism and no leaving it for later. The same care applies when you inherit a system you do not know: we read the code, map what matters and start with what hurts. Changing teams should not mean changing one problem for another.",
+      },
+      {
+        lead: "“It breaks where systems meet.”",
+        text: "It usually does. Another system, an outside service or software installed at the client: we find where the conversation fails and make it hold. The same goes for the institutional portal that has to stay up, with or without a content panel: fixes, security and speed without taking down what the public already uses.",
+      },
+    ],
   },
   services: {
-    label: "Services",
-    title: "From new builds to legacy systems that can't go down.",
+    label: "What we do",
+    title: "Look after it. Connect it. Protect it. Improve it.",
     intro:
-      "10+ years of experience with PHP/Laravel and TypeScript/JavaScript, now with AI-assisted engineering every day: more speed without giving up clear, reviewed code and agreed deadlines.",
-    items: [
+      "Most old systems share the same four problems: something breaks, something won't talk, something went unsafe and nobody has time. Those are the four fronts we cover.",
+    paragraphs: [
       {
-        title: "Web applications and APIs",
-        text: "Internal systems, SaaS platforms and REST APIs, integrated with the tools your company already uses.",
-        tagsLabel: "Technologies",
-        tags: ["Node.js", "NestJS", "TypeScript", "Laravel"],
+        lead: "Care for what is already live.",
+        text: "Bug fixes, version and library updates, tests and small improvements across Laravel, PHP and CodeIgniter, Node and NestJS, React and Next. The system keeps working while it gets better, and it improves in parts: a full rewrite only when it truly makes sense, with the reason explained in plain English. Shipping is part of the care. Docker and automated publishing properly kept, the same path from code to live, every time. Less manual ritual, fewer Friday surprises.",
       },
       {
-        title: "Legacy maintenance and modernization",
-        text: "We take over systems that are already running and can't go down. Fixes, version upgrades, test coverage and gradual modernization, without rewriting everything from scratch.",
-        tagsLabel: "Areas",
-        tags: ["PHP / Laravel", "Upgrades", "Refactoring", "Ongoing support"],
+        lead: "Connect it without breaking it.",
+        text: "Integrations between systems, APIs, GraphQL, message queues such as RabbitMQ and desktop software installed at the client. Risk usually lives in the conversation between the parts, not inside each one. That is where we look first, and where we leave a record, a limit and a way back.",
       },
       {
-        title: "AI applications",
-        text: "Agents, MCP servers and RAG over your company's data, with the same engineering discipline as any production system. It's how we build Relent.",
-        tagsLabel: "AI technologies",
-        tags: ["MCP", "RAG", "AI agents", "Claude · OpenAI · Gemini"],
+        lead: "Protect it before the incident.",
+        text: "Flaws fixed, risk read honestly and a clear report of what was found and what was done. Before the bill, not after it. Security here is not a project with an end date. It is routine, for as long as the system is live.",
       },
       {
-        title: "Dedicated developers",
-        text: "Klock engineers inside your team, working in real time during your business hours, as we already do for agencies in Brazil and the United States.",
-        tagsLabel: "Models",
-        tags: ["Outsourcing", "Nearshore", "UTC−3"],
+        lead: "Cover the person who cannot stop.",
+        text: "Holiday, leave or overload for the only developer: we step in, look after the house and hand it back tidy, with everything written down. We are the backup, not the replacement. They rest. The system doesn't.",
+      },
+    ],
+  },
+  agents: {
+    label: "Ready for agents",
+    title: "Your system, ready for agents.",
+    intro:
+      "It does not have to be an old system. Any application in use, current, in production, with people depending on it, can be made ready for agents. And an AI agent does not need the keys to the whole house: a clean API, a CLI where it makes sense, and an MCP server with permissions, limits and a record of everything done.",
+    paragraphs: [
+      {
+        lead: "An agent without the keys to the whole house.",
+        text: "The agent reads orders, tasks and status through a door built for it, without digging in the database or using a shared password from a forgotten file. When it needs to act, such as opening a ticket, updating a task or logging time, it acts inside the agreed limit, and every action is recorded for you to check later. The repetitive part it prepares; the part that matters, a person approves first. The documentation keeps up, too: alive, in a shape agents can read without guessing, saying what the system does, where to touch and what to leave alone.",
       },
       {
-        title: "Architecture, cloud and consulting",
-        text: "Architecture and code reviews, AWS infrastructure and technical guidance for products in production.",
-        tagsLabel: "Areas",
-        tags: ["AWS", "Distributed systems", "Code review"],
+        lead: "AI discovers. Code repeats.",
+        text: "Not everything needs to run on AI. Sometimes the process that today depends on a provider, and locks you to it, can move out and become code in your own system. AI helps discover the pattern; your code repeats it, deterministically: cheaper, faster, testable and auditable. AI stays where it is good, interpreting and proposing. The rule stays under your control.",
+      },
+    ],
+    proofLabel: "Public proof",
+    proofText: "Not theory: open tools, published and used in our own day-to-day work.",
+    repos: [
+      {
+        name: "active-collab-cli",
+        text: "CLI, terminal UI and MCP server for ActiveCollab: tasks and time entries open to coding agents.",
       },
       {
-        title: "Websites and landing pages",
-        text: "Fast, accessible, SEO-ready pages, built for the people who use them and to convert.",
-        tagsLabel: "Focus",
-        tags: ["Performance", "Technical SEO", "Accessibility"],
+        name: "jira-cli",
+        text: "CLI, terminal UI and MCP server for Jira Cloud, from the terminal or from the agent.",
       },
       {
-        title: "SEO",
-        text: "Technical audits, content optimization and structured data so your site gets found, on Google and in AI answers.",
-        tagsLabel: "Focus",
-        tags: ["Technical SEO", "Content", "Search Console"],
+        name: "claude-code-mode",
+        text: "A bridge that lets the agent call session tools with a single script and get only the result back.",
       },
       {
-        title: "Social media and video editing",
-        text: "Planning and production of social media content, with video editing for Reels, Shorts and YouTube.",
-        tagsLabel: "Focus",
-        tags: ["Instagram", "Reels · Shorts", "YouTube"],
+        name: "living-docs-skill",
+        text: "A skill that keeps project documentation alive and readable for agents, instead of going stale.",
       },
     ],
   },
   security: {
     label: "Security",
-    title: "Security built into engineering, not bolted on.",
+    title: "Later is not a plan.",
     intro:
-      "Secure code review, vulnerability identification and remediation, and patch validation — across the products we build and the client systems we maintain under contract.",
-    items: [
+      "A critical flaw does not wait for the next sprint. We follow PHP, Node and library advisories, check what is fact and patch with tests before anything ships.",
+    paragraphs: [
       {
-        title: "Secure development",
-        text: "Secure defaults from the first commit: code review, dependency management and continuous checks for known vulnerabilities in the pipeline.",
-        tagsLabel: "Practices",
-        tags: ["Code review", "Dependencies", "CI"],
+        lead: "Check before alarming anyone.",
+        text: "Not every advisory is an emergency, and not every emergency arrives as an advisory. We read the official source, see whether your system is actually exposed, and only then touch it. Facts checked first; alarm only when it is earned.",
       },
       {
-        title: "Vulnerability identification and remediation",
-        text: "Dependency and code scanning, triage by severity and fixes with patch validation and tests before shipping.",
-        tagsLabel: "Areas",
-        tags: ["OSV / CVE", "Triage", "Patch validation"],
+        lead: "Patch it, then prove it.",
+        text: "Fix applied, tests passing, change written down. If an old version has no official fix, we explain the risk and the possible path, with no magic promised. Later is not a plan, but hurry without proof is not one either.",
       },
       {
-        title: "Hardening and response",
-        text: "Configuration hardening, secrets management and response to security alerts, with a dedicated point of contact.",
-        tagsLabel: "Areas",
-        tags: ["Hardening", "Secrets", "LGPD"],
+        lead: "Tools help. People answer for it.",
+        text: "Open tools and AI help us hunt faster and test more. What reaches production is still decided by a senior human, not an optimistic robot.",
       },
     ],
     tools: {
-      label: "Open security tooling",
-      text: "We publish what we use every day:",
+      label: "Tools we publish",
+      text: "Part of what we use is open for anyone to read:",
       repos: [
         {
           name: "deep-health",
-          text: "OSV/CVE scanning with safe dependency updates and test-backed validation.",
+          text: "Finds known flaws in project libraries and helps update them with tests.",
         },
         {
           name: "claude-secret-mask",
-          text: "Masks secrets before they reach the model.",
+          text: "Hides passwords and keys before any text reaches an AI model.",
         },
       ],
     },
@@ -148,12 +176,7 @@ export const en: Dictionary = {
     tagline: "An AI agent that follows up on pending tasks for you.",
     text: "Reschedule an appointment, chase a quote, request a document. Relent talks to the other party, follows up politely for days and checks back with you when it's resolved, or when it needs your decision.",
     cta: "Discover Relent",
-    steps: [
-      { title: "You describe it", text: "What you need and from whom, in plain language." },
-      { title: "You confirm", text: "It becomes a task with a clear goal. Nothing starts without your OK." },
-      { title: "It talks and follows up", text: "Reads every reply and tries again at the right interval." },
-      { title: "It finishes or calls you", text: "Stops when it is resolved. Tells you if it needs you." },
-    ],
+    flow: "You describe what you need in plain language and confirm before anything starts. Relent talks to the other party, reads every reply and follows up at the right interval, for days if needed. When it is resolved, it stops and tells you. When a refusal shows up, or a decision only you can make, it calls you in. Persistent, never pushy.",
   },
   openSource: {
     label: "Open source",
@@ -164,77 +187,131 @@ export const en: Dictionary = {
       "living-docs-skill": {
         description:
           "Agent skill that keeps project documentation alive: constitution, ADRs, PRDs and Mermaid diagrams, with no drift.",
-        tags: ["Agent skill", "Claude Code", "Cursor"],
       },
       "claude-code-mode": {
         description:
           "Code mode for Claude Code: the model writes a single script that calls the session's tools, and only the result comes back.",
-        tags: ["Claude Code", "Tokens"],
       },
       "claude-mermaid-render": {
         description:
           "Plugin that renders Mermaid diagrams in the transcript: colored Unicode cards in the terminal, native SVG on desktop.",
-        tags: ["Claude Code", "Mermaid"],
       },
       "claude-usage-mod": {
         description: "Status bar above the prompt: cache, tokens, cost and 5h/7d limits with countdown and forecast.",
-        tags: ["Claude Code", "Observability"],
       },
       "claude-cache-statusline": {
         description: "Rust status line: accumulated tokens, cache, cost, active MCPs and tokens per second.",
-        tags: ["Rust", "Claude Code"],
       },
       "pi-claude-hooks": {
         description: "Runs hooks written in Claude Code's settings.json format inside the Pi agent, with matching behavior.",
-        tags: ["Pi", "Hooks"],
       },
       "jira-cli": {
         description: "CLI to browse and read Jira Cloud from the terminal, in a single Rust binary.",
-        tags: ["Rust", "CLI"],
       },
       "active-collab-cli": {
         description: "Cross-platform CLI for self-hosted ActiveCollab (REST API v1): query tasks from the terminal.",
-        tags: ["CLI", "ActiveCollab"],
       },
       "docker-php-env-generate": {
         description: "Generates ready-to-use Docker Compose environments for PHP applications in minutes.",
-        tags: ["PHP", "Docker"],
       },
     },
   },
+  experience: {
+    label: "Cases",
+    title: "Real work. Names kept.",
+    intro:
+      "End clients do not appear here because the work happened behind partners. What we can show is the kind of system, the problem and the work done. The rest is discretion, and that, too, is proof.",
+    paragraphs: [
+      {
+        lead: "A global athletic brand and US self-storage.",
+        text: "For a global athletic brand platform, served through a US consultancy, we maintain a live Laravel and Next.js system: libraries updated, security flaws fixed and content blocks improving without taking the platform down. For a US self-storage company, we took over the Laravel and React website and content panel in the middle of a team change, complex rules and several integrations included. Operations held. Delivery kept its pace.",
+      },
+      {
+        lead: "A loyalty club and an old system tied to the desktop.",
+        text: "For a loyalty club belonging to a large Brazilian group, we improve a production platform of NestJS services talking over GraphQL, REST and a RabbitMQ queue, with React out front. Elsewhere, an old PHP system in CodeIgniter leans hard on its database and on critical integrations; we improved its link to the QuickBooks Desktop installed at the client and keep looking after the whole thing.",
+      },
+      {
+        lead: "Portals that have to stay up.",
+        text: "We also look after institutional portals in production, with or without a content panel. Security, speed, integrations and steady improvement of what the public sees, month after month, without turning every adjustment into an event.",
+      },
+    ],
+  },
+  testimonials: {
+    label: "Testimonials",
+    title: "The people who hired us recommend us.",
+    intro:
+      "Excerpts from public LinkedIn recommendations. No names, no companies. Just the role of the person who saw the work up close.",
+    items: [
+      {
+        quote:
+          "He got up to speed almost immediately. Because he learned our codebase so quickly, we were able to switch engineering teams without losing any development momentum.",
+        attribution: "Technical Product Manager · US company",
+      },
+      {
+        quote:
+          "I was always impressed by his ability to solve complex problems with smart solutions. Deep Laravel knowledge, and not limited to that stack.",
+        attribution: "Business unit manager · Brazilian technology company",
+      },
+      {
+        quote:
+          "He was able to onboard, get the code base into shape, and help our client deliver on a huge backlog of tasks. Great attitude, great work ethic, and very responsive.",
+        attribution: "Software Delivery Manager · US software consultancy",
+      },
+      {
+        quote:
+          "He is the guy when it comes to backend development, like Laravel and NodeJS. I recommend him to anyone looking for someone who raises the level of the game and gets things done.",
+        attribution: "Tech Lead · Brazilian technology company",
+      },
+      {
+        quote:
+          "He shipped stable, well-tested code. A great senior-level engineer with a systems-design mindset, and he cared about making sure our clients were happy.",
+        attribution: "Development manager · US software consultancy",
+      },
+      {
+        quote:
+          "He quickly stood out for his competence and agility. A talented developer whose contribution to any project or team would be very valuable.",
+        attribution: "Product Manager · large Brazilian industrial group",
+      },
+      {
+        quote:
+          "He was always a technical reference on the team, with sharp logical reasoning and the ability to solve complex problems.",
+        attribution: "Tech Lead · Brazilian technology company",
+      },
+    ],
+    linkLabel: "See the recommendations on LinkedIn",
+  },
+  audit: {
+    label: "Start small",
+    title: "First, an honest read of the system.",
+    text: "We look at the code, the integrations and the security risks, then hand back a short report: what worries us, what can wait and where to start. You decide the rest with the paper in hand.",
+    cta: "Ask for the system read",
+    ctaSubject: "Technical and security read",
+  },
   process: {
     label: "How we work",
-    title: "No surprises: everything agreed in writing.",
-    stepPrefix: "STEP",
-    steps: [
+    title: "Direct talk. Written deal. Delivered in parts.",
+    paragraphs: [
       {
-        title: "Conversation",
-        text: "We understand the problem and the business before we talk about solutions.",
+        lead: "You talk to who does it.",
+        text: "No account layer in between: whoever hears the problem is who opens the code. The deal goes in writing before anything starts: scope, size of the month and price. If the month changes, the contract changes with it, also in writing, no fine print.",
       },
       {
-        title: "Proposal",
-        text: "Scope, timeline and price in writing. You know what you will receive.",
-      },
-      {
-        title: "Development",
-        text: "Delivery in stages, with direct contact with the people who write the code.",
+        lead: "Work you can check.",
+        text: "We deliver in small parts, with tests and a written record of what changed in each one. You know what went in, why it went in and how to go back if you need to. No black box at month end.",
       },
     ],
   },
   clients: {
     label: "Clients",
-    strip: "Clients served directly or through embedded teams",
+    strip: "Partners and clients served in Brazil and the USA",
     regions: "BR · US",
   },
   about: {
     label: "About",
-    title: "A small consultancy, by choice.",
-    text: "Klock was founded in 2020 in Cuiabá, Brazil. We build and maintain software for companies in Brazil and the United States, with clear code, agreed deadlines and decision-makers always a message away.",
-    facts: [
-      { key: "Experience", value: "10+ years" },
-      { key: "Founded", value: "2020" },
-      { key: "Based in", value: "Cuiabá, MT" },
-      { key: "Serving", value: "BR · US" },
+    title: "Small by choice. Senior by necessity.",
+    paragraphs: [
+      "Klock started in 2020 in Cuiabá, Brazil, and stays small by choice. We work behind agencies and software houses in Brazil and the United States, looking after their clients' systems: old systems that cannot stop, and current ones that need to keep moving.",
+      "More than ten years of experience with web platforms and distributed systems, few people and heavy responsibility. No ambition to become a developer factory. Senior by necessity, discreet on principle.",
     ],
   },
   founder: {
@@ -251,14 +328,14 @@ export const en: Dictionary = {
   },
   contact: {
     label: "Contact",
-    title: "Have a project in mind? Let's talk.",
-    text: "Tell us what you need. We reply within one business day, in English or Portuguese.",
+    title: "Tell us where it hurts.",
+    text: "We reply within one business day, in English or Portuguese.",
     clocks: { saoPaulo: "SÃO PAULO", newYork: "NEW YORK", portland: "PORTLAND", lisbon: "LISBON" },
   },
   skipLink: "Skip to content",
   footer: {
     label: "Footer",
-    tagline: "Custom software development for companies in Brazil and the United States.",
+    tagline: "Old code, new pair of hands. Partner behind agencies and software houses in Brazil and the USA.",
     navigation: "Navigation",
     social: "Social",
     rights: "All rights reserved.",
@@ -284,13 +361,8 @@ export const en: Dictionary = {
     waitlistSubject: "Relent waitlist",
     panel: {
       title: "Typical requests",
-      file: "relent.tasks",
-      tasks: [
-        "Reschedule an appointment",
-        "Chase a quote from the repair shop",
-        "Request a document from the building manager",
-      ],
-      channel: "Channel: Telegram · email coming soon",
+      text: "Reschedule an appointment. Chase a quote from the repair shop. Request a document from the building manager. Small, annoying, easy to forget. That is exactly the kind of pending task Relent follows through to the end.",
+      channel: "On Telegram today. Email soon.",
     },
     problem: {
       label: "The problem",
@@ -306,41 +378,28 @@ export const en: Dictionary = {
         email: "Email · coming soon",
         other: "Other channels · coming soon",
       },
-      steps: [
-        { title: "You describe it", text: "In plain language: what you need and from whom." },
+      paragraphs: [
         {
-          title: "You confirm",
-          text: "The request becomes a task with a goal and a completion criterion. It starts only after you approve.",
+          lead: "You describe it and confirm.",
+          text: "In plain language: what you need and from whom. The request becomes a task with a goal and a completion criterion, and it starts only after you approve. Nothing goes out in your name without your OK.",
         },
         {
-          title: "It talks and follows up",
-          text: "It talks to the other party, reads every reply and sends new messages at the right interval, over days if needed.",
-        },
-        {
-          title: "It finishes or calls you",
-          text: "When the goal is met, it stops. On a refusal or anything only you can decide, it lets you know.",
+          lead: "It talks, follows up and finishes.",
+          text: "Relent talks to the other party, reads every reply and tries again at the right interval, over days if needed. When the goal is met, it stops. On a refusal, or anything only you can decide, it lets you know and waits.",
         },
       ],
     },
     principles: {
       label: "Principles",
       title: "Persistent, never pushy.",
-      items: [
+      paragraphs: [
         {
-          title: "Identifies as AI",
-          text: "It always says it is an AI agent acting for someone.",
+          lead: "It identifies as AI.",
+          text: "Always. Relent says it is an agent acting for someone, and no means no: it does not haggle or pressure, it hands the decision back to you.",
         },
         {
-          title: "No means no",
-          text: "It does not haggle or pressure. The decision goes back to you.",
-        },
-        {
-          title: "You stay in control",
-          text: "Follow every conversation and pause, cancel or take over whenever you want.",
-        },
-        {
-          title: "Privacy",
-          text: "It uses only the personal data each task needs, in line with Brazil's LGPD.",
+          lead: "You stay in control.",
+          text: "Follow every conversation and pause, cancel or take over whenever you want. It uses only the personal data each task needs, in line with Brazil's LGPD.",
         },
       ],
     },

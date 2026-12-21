@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Slogan } from "../motion";
 
 import type { Locale } from "../../i18n/locales";
 import type { Dictionary } from "../../i18n/dictionaries/pt";
@@ -8,11 +9,11 @@ type Props = { copy: Dictionary["products"]; locale: Locale };
 
 export function Products({ copy, locale }: Props) {
   return (
-    <section id="products" className="band band--flush-top">
+    <section id="products" className="band band--alt">
       <div className="container">
-        <SectionLabel index="03">{copy.label}</SectionLabel>
+        <SectionLabel index="08">{copy.label}</SectionLabel>
         <div className="section-head">
-          <h2 className="section-heading">{copy.title}</h2>
+          <Slogan text={copy.title} className="section-heading" />
           <p className="section-head__intro">{copy.intro}</p>
         </div>
         <div className="product-card">
@@ -31,17 +32,9 @@ export function Products({ copy, locale }: Props) {
               </span>
             </Link>
           </div>
-          <ol className="product-card__steps">
-            {copy.steps.map((step, index) => (
-              <li key={step.title} className="product-card__step">
-                <span className="product-card__step-number mono">{String(index + 1).padStart(2, "0")}</span>
-                <div>
-                  <strong className="product-card__step-title">{step.title}</strong>
-                  <p className="product-card__step-text">{step.text}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
+          <div className="product-card__flow">
+            <p className="product-card__flow-text">{copy.flow}</p>
+          </div>
         </div>
       </div>
     </section>

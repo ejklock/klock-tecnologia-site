@@ -10,8 +10,14 @@ const PAGE_LABELS = {
   pt: { home: "Home (Portuguese)", relent: "Relent (Portuguese)" },
 } as const;
 
+type Paragraph = { lead: string; text: string };
+
+function prose(paragraphs: readonly Paragraph[]): string[] {
+  return paragraphs.flatMap((paragraph) => [`${paragraph.lead} ${paragraph.text}`, ""]);
+}
+
 function buildLlmsTxt(): string {
-  const { products, relent, openSource, services, security, about, contact } = en;
+  const { products, relent, openSource, moat, useCases, services, agents, security, experience, testimonials, about, contact } = en;
   const providers = relent.byok.providers.map((provider) => provider.name).join(", ");
 
   const lines = [
@@ -19,25 +25,54 @@ function buildLlmsTxt(): string {
     "",
     `> ${en.meta.description}`,
     "",
-    `${about.text} ${contact.text}`,
+    ...about.paragraphs.flatMap((paragraph) => [paragraph, ""]),
+    contact.text,
     "",
+    "## Why Klock",
+    "",
+    moat.intro,
+    "",
+    ...prose(moat.paragraphs),
+    "## When people call us",
+    "",
+    useCases.intro,
+    "",
+    ...prose(useCases.paragraphs),
     "## Services",
     "",
-    ...services.items.map((item) => `- **${item.title}**: ${item.text}`),
+    services.intro,
     "",
+    ...prose(services.paragraphs),
+    "## Ready for agents",
+    "",
+    agents.intro,
+    "",
+    ...prose(agents.paragraphs),
+    agents.proofText,
+    "",
+    ...agents.repos.flatMap((repo) => [`[${repo.name}](${founderLinks.github}/${repo.name}): ${repo.text}`, ""]),
     "## Security",
     "",
     security.intro,
     "",
-    ...security.items.map((item) => `- **${item.title}**: ${item.text}`),
+    ...prose(security.paragraphs),
+    ...security.tools.repos.flatMap((repo) => [
+      `[${repo.name}](${founderLinks.github}/${repo.name}): ${repo.text}`,
+      "",
+    ]),
+    "## Cases (anonymized)",
     "",
-    ...security.tools.repos.map(
-      (repo) => `- [${repo.name}](${founderLinks.github}/${repo.name}): ${repo.text}`,
-    ),
+    experience.intro,
     "",
+    ...prose(experience.paragraphs),
+    "## Testimonials",
+    "",
+    testimonials.intro,
+    "",
+    ...testimonials.items.flatMap((item) => [`"${item.quote}" (${item.attribution})`, ""]),
     "## Products",
     "",
-    `- [Relent](${SITE_URL}/en/relent): ${products.tagline}`,
+    `[Relent](${SITE_URL}/en/relent): ${products.tagline} ${products.flow}`,
     "",
     `${relent.byok.title} ${relent.byok.text}`,
     "",
@@ -45,19 +80,22 @@ function buildLlmsTxt(): string {
     "",
     "## Open source",
     "",
-    ...openSourceRepos.map((name) => `- [${name}](${repoUrl(name)}): ${openSource.repos[name].description}`),
+    openSource.intro,
     "",
+    ...openSourceRepos.flatMap((name) => [`[${name}](${repoUrl(name)}): ${openSource.repos[name].description}`, ""]),
     "## Pages",
     "",
     ...locales.flatMap((locale) => [
-      `- [${PAGE_LABELS[locale].home}](${SITE_URL}/${locale})`,
-      `- [${PAGE_LABELS[locale].relent}](${SITE_URL}/${locale}/relent)`,
+      `[${PAGE_LABELS[locale].home}](${SITE_URL}/${locale})`,
+      "",
+      `[${PAGE_LABELS[locale].relent}](${SITE_URL}/${locale}/relent)`,
+      "",
     ]),
-    "",
     "## Contact",
     "",
-    `- Email: ${CONTACT_EMAIL}`,
-    `- GitHub: [${openSource.profile}](${founderLinks.github})`,
+    `Email: ${CONTACT_EMAIL}`,
+    "",
+    `GitHub: [${openSource.profile}](${founderLinks.github})`,
     "",
   ];
   return lines.join("\n");
