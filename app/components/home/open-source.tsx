@@ -28,7 +28,7 @@ export function OpenSource({ copy }: Props) {
               <a href={repoUrl(name)} rel="noopener" className="proof__link mono">
                 {name}
               </a>{" "}
-              — {copy.repos[name].description}
+              : {copy.repos[name].description}
             </p>
           ))}
         </div>

@@ -603,7 +603,7 @@ test.describe("v2 hero", () => {
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA"],
       title: "Código antigo. Cuidado novo.",
       subtitle:
-        "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses — manutenção, segurança e agentes com controle, nos bastidores, com seu nome na frente.",
+        "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses: manutenção, segurança e agentes com controle, nos bastidores, com seu nome na frente.",
       primary: "Chama a Klock",
       subject: "Sistema%20em%20produ%C3%A7%C3%A3o%20%E2%80%94%20conversa",
       secondary: "Ver como ajudamos",
@@ -613,7 +613,7 @@ test.describe("v2 hero", () => {
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA"],
       title: "Old code, new pair of hands.",
       subtitle:
-        "They rest. The system doesn't. Senior cover for agencies and software houses — maintenance, security and agents under control, behind the scenes, with your name out front.",
+        "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control, behind the scenes, with your name out front.",
       primary: "Call Klock",
       subject: "Production%20system%20%E2%80%94%20intro",
       secondary: "See how we help",
@@ -807,7 +807,7 @@ test.describe("v2 products and process", () => {
       title: "Produtos que construímos e mantemos.",
       pill: "Em desenvolvimento",
       tagline: "Um agente de IA que acompanha pendências por você.",
-      text: "Remarcar uma consulta, cobrar um orçamento, pedir um documento. O Relent conversa com a outra parte, insiste com educação ao longo dos dias e te chama quando resolve — ou quando precisa de uma decisão sua.",
+      text: "Remarcar uma consulta, cobrar um orçamento, pedir um documento. O Relent conversa com a outra parte, insiste com educação ao longo dos dias e te chama quando resolve, ou quando precisa de uma decisão sua.",
       cta: "Conhecer o Relent",
       flow: /Você descreve o que precisa/,
       processTitle: "Conversa direta. Papel assinado. Entrega em partes.",
@@ -869,10 +869,10 @@ test.describe("v2 open source", () => {
       locale: "pt",
       title: "Ferramentas abertas para engenharia com IA.",
       intro:
-        "Plugins, skills e CLIs que usamos no dia a dia com Claude Code, Pi e agentes de código — publicados no GitHub.",
+        "Plugins, skills e CLIs que usamos no dia a dia com Claude Code, Pi e agentes de código, publicados no GitHub.",
       descriptions: [
         "Skill para agentes de IA que mantém a documentação do projeto viva: constituição, ADRs, PRDs e diagramas Mermaid, sem drift.",
-        "Code mode para o Claude Code: o modelo escreve um único script que chama as ferramentas da sessão — só o resultado volta.",
+        "Code mode para o Claude Code: o modelo escreve um único script que chama as ferramentas da sessão. Só o resultado volta.",
         "Plugin que renderiza diagramas Mermaid no transcript: cards Unicode coloridos no terminal, SVG nativo no desktop.",
         "Barra acima do prompt com cache, tokens, custo e limites de 5h/7d com contagem regressiva e previsão.",
         "Statusline em Rust: tokens acumulados, cache, custo, MCPs ativos e tokens por segundo.",
@@ -1064,7 +1064,7 @@ const relentCases = [
     pill: "Em desenvolvimento",
     title: "Um agente de IA que acompanha pendências por você.",
     subtitle:
-      "Você diz o que precisa. O Relent conversa com a outra parte e insiste com educação até resolver — ou até precisar de você.",
+      "Você diz o que precisa. O Relent conversa com a outra parte e insiste com educação até resolver, ou até precisar de você.",
     waitlist: "Entrar na lista de espera",
     subject: "Lista%20de%20espera%20do%20Relent",
     how: "Como funciona",
@@ -1419,11 +1419,11 @@ test.describe("direction D motion", () => {
   test("slogan lines, sticky situations and case slider on /pt", async ({ page }) => {
     await page.goto("/pt");
     await expect(page.locator("#hero .slogan__line")).toHaveCount(2);
-    // "Linhas que aceleram": gaps between lines shrink (800, 650, 500...).
+    // "Linhas que aceleram": gaps between lines shrink (1050, 850, 660...).
     const delays = await page
       .locator("#hero .slogan__inner")
       .evaluateAll((els) => els.map((el) => (el as HTMLElement).style.transitionDelay));
-    expect(delays).toEqual(["0ms", "800ms"]);
+    expect(delays).toEqual(["0ms", "1050ms"]);
     const family = await page
       .locator("#hero .slogan")
       .evaluate((el) => getComputedStyle(el).fontFamily);

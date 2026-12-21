@@ -18,15 +18,15 @@ export const en: Dictionary = {
     contact: "Contact",
     cta: "Talk to us",
     language: "Language",
-    home: "Klock Tecnologia — home",
+    home: "Klock Tecnologia: home",
   },
   hero: {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA"],
     title: "Old code, new pair of hands.",
     subtitle:
-      "They rest. The system doesn't. Senior cover for agencies and software houses — maintenance, security and agents under control, behind the scenes, with your name out front.",
+      "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control, behind the scenes, with your name out front.",
     primary: "Call Klock",
-    primarySubject: "Production system — intro",
+    primarySubject: "Production system: intro",
     secondary: "See how we help",
     now: "Now",
     clocks: { saoPaulo: "SAO", newYork: "NYC", portland: "PDX", lisbon: "LIS" },
@@ -43,7 +43,7 @@ export const en: Dictionary = {
       },
       {
         lead: "Old system, no drama.",
-        text: "We start from the code that exists — PHP, Laravel, CodeIgniter, Node, React/Next — learn what it does and improve it in small steps, with tests and a way back. No proposal to rewrite everything just because it would look nicer. Security comes before the scare, too: we follow critical PHP and Node fixes, check the facts, patch and prove it. When an old version no longer gets an official fix, we treat the risk case by case instead of pretending it went away.",
+        text: "We start from the code that exists, be it PHP, Laravel, CodeIgniter, Node or React/Next. We learn what it does and improve it in small steps, with tests and a way back. No proposal to rewrite everything just because it would look nicer. Security comes before the scare, too: we follow critical PHP and Node fixes, check the facts, patch and prove it. When an old version no longer gets an official fix, we treat the risk case by case instead of pretending it went away.",
       },
       {
         lead: "AI helps. Humans decide.",
@@ -66,11 +66,11 @@ export const en: Dictionary = {
       },
       {
         lead: "“A critical flaw just dropped. Now what?”",
-        text: "We check whether your system is really exposed, patch it, test it and write down what changed — PHP, Node and the project libraries in the same routine, no alarmism and no leaving it for later. The same care applies when you inherit a system you do not know: we read the code, map what matters and start with what hurts. Changing teams should not mean changing one problem for another.",
+        text: "We check whether your system is really exposed, patch it, test it and write down what changed. PHP, Node and the project libraries in the same routine, no alarmism and no leaving it for later. The same care applies when you inherit a system you do not know: we read the code, map what matters and start with what hurts. Changing teams should not mean changing one problem for another.",
       },
       {
         lead: "“It breaks where systems meet.”",
-        text: "It usually does. Another system, an outside service or software installed at the client: we find where the conversation fails and make it hold. The same goes for the institutional portal that has to stay up, with or without a content panel — fixes, security and speed without taking down what the public already uses.",
+        text: "It usually does. Another system, an outside service or software installed at the client: we find where the conversation fails and make it hold. The same goes for the institutional portal that has to stay up, with or without a content panel: fixes, security and speed without taking down what the public already uses.",
       },
     ],
   },
@@ -82,7 +82,7 @@ export const en: Dictionary = {
     paragraphs: [
       {
         lead: "Care for what is already live.",
-        text: "Bug fixes, version and library updates, tests and small improvements across Laravel, PHP and CodeIgniter, Node and NestJS, React and Next. The system keeps working while it gets better, and it improves in parts: a full rewrite only when it truly makes sense, with the reason explained in plain English. Shipping is part of the care — Docker and automated publishing properly kept, the same path from code to live, every time. Less manual ritual, fewer Friday surprises.",
+        text: "Bug fixes, version and library updates, tests and small improvements across Laravel, PHP and CodeIgniter, Node and NestJS, React and Next. The system keeps working while it gets better, and it improves in parts: a full rewrite only when it truly makes sense, with the reason explained in plain English. Shipping is part of the care. Docker and automated publishing properly kept, the same path from code to live, every time. Less manual ritual, fewer Friday surprises.",
       },
       {
         lead: "Connect it without breaking it.",
@@ -102,15 +102,15 @@ export const en: Dictionary = {
     label: "Ready for agents",
     title: "Your system, ready for agents.",
     intro:
-      "It does not have to be an old system. Any application in use — current, in production, with people depending on it — can be made ready for agents. And an AI agent does not need the keys to the whole house: a clean API, a CLI where it makes sense, and an MCP server with permissions, limits and a record of everything done.",
+      "It does not have to be an old system. Any application in use, current, in production, with people depending on it, can be made ready for agents. And an AI agent does not need the keys to the whole house: a clean API, a CLI where it makes sense, and an MCP server with permissions, limits and a record of everything done.",
     paragraphs: [
       {
         lead: "An agent without the keys to the whole house.",
-        text: "The agent reads orders, tasks and status through a door built for it, without digging in the database or using a shared password from a forgotten file. When it needs to act — open a ticket, update a task, log time — it acts inside the agreed limit, and every action is recorded for you to check later. The repetitive part it prepares; the part that matters, a person approves first. The documentation keeps up, too: alive, in a shape agents can read without guessing, saying what the system does, where to touch and what to leave alone.",
+        text: "The agent reads orders, tasks and status through a door built for it, without digging in the database or using a shared password from a forgotten file. When it needs to act, such as opening a ticket, updating a task or logging time, it acts inside the agreed limit, and every action is recorded for you to check later. The repetitive part it prepares; the part that matters, a person approves first. The documentation keeps up, too: alive, in a shape agents can read without guessing, saying what the system does, where to touch and what to leave alone.",
       },
       {
         lead: "AI discovers. Code repeats.",
-        text: "Not everything needs to run on AI. Sometimes the process that today depends on a provider, and locks you to it, can move out and become code in your own system. AI helps discover the pattern; your code repeats it, deterministically — cheaper, faster, testable and auditable. AI stays where it is good, interpreting and proposing. The rule stays under your control.",
+        text: "Not everything needs to run on AI. Sometimes the process that today depends on a provider, and locks you to it, can move out and become code in your own system. AI helps discover the pattern; your code repeats it, deterministically: cheaper, faster, testable and auditable. AI stays where it is good, interpreting and proposing. The rule stays under your control.",
       },
     ],
     proofLabel: "Public proof",
@@ -126,7 +126,7 @@ export const en: Dictionary = {
       },
       {
         name: "claude-code-mode",
-        text: "A bridge that lets the agent call session tools with a single script — and get only the result back.",
+        text: "A bridge that lets the agent call session tools with a single script and get only the result back.",
       },
       {
         name: "living-docs-skill",
@@ -146,7 +146,7 @@ export const en: Dictionary = {
       },
       {
         lead: "Patch it, then prove it.",
-        text: "Fix applied, tests passing, change written down. If an old version has no official fix, we explain the risk and the possible path, with no magic promised. Later is not a plan — but hurry without proof is not one either.",
+        text: "Fix applied, tests passing, change written down. If an old version has no official fix, we explain the risk and the possible path, with no magic promised. Later is not a plan, but hurry without proof is not one either.",
       },
       {
         lead: "Tools help. People answer for it.",
@@ -220,7 +220,7 @@ export const en: Dictionary = {
     label: "Cases",
     title: "Real work. Names kept.",
     intro:
-      "End clients do not appear here because the work happened behind partners. What we can show is the kind of system, the problem and the work done. The rest is discretion — and that, too, is proof.",
+      "End clients do not appear here because the work happened behind partners. What we can show is the kind of system, the problem and the work done. The rest is discretion, and that, too, is proof.",
     paragraphs: [
       {
         lead: "A global athletic brand and US self-storage.",
@@ -240,7 +240,7 @@ export const en: Dictionary = {
     label: "Testimonials",
     title: "The people who hired us recommend us.",
     intro:
-      "Excerpts from public LinkedIn recommendations. No names, no companies — just the role of the person who saw the work up close.",
+      "Excerpts from public LinkedIn recommendations. No names, no companies. Just the role of the person who saw the work up close.",
     items: [
       {
         quote:
@@ -278,7 +278,7 @@ export const en: Dictionary = {
     paragraphs: [
       {
         lead: "You talk to who does it.",
-        text: "No account layer in between: whoever hears the problem is who opens the code. The deal goes in writing before anything starts — scope, size of the month and price. If the month changes, the contract changes with it, also in writing, no fine print.",
+        text: "No account layer in between: whoever hears the problem is who opens the code. The deal goes in writing before anything starts: scope, size of the month and price. If the month changes, the contract changes with it, also in writing, no fine print.",
       },
       {
         lead: "Work you can check.",
@@ -295,7 +295,7 @@ export const en: Dictionary = {
     label: "About",
     title: "Small by choice. Senior by necessity.",
     paragraphs: [
-      "Klock started in 2020 in Cuiabá, Brazil, and stays small by choice. We work behind agencies and software houses in Brazil and the United States, looking after their clients' systems — old systems that cannot stop, and current ones that need to keep moving.",
+      "Klock started in 2020 in Cuiabá, Brazil, and stays small by choice. We work behind agencies and software houses in Brazil and the United States, looking after their clients' systems: old systems that cannot stop, and current ones that need to keep moving.",
       "More than ten years of experience with web platforms and distributed systems, few people and heavy responsibility. No ambition to become a developer factory. Senior by necessity, discreet on principle.",
     ],
   },
@@ -346,7 +346,7 @@ export const en: Dictionary = {
     waitlistSubject: "Relent waitlist",
     panel: {
       title: "Typical requests",
-      text: "Reschedule an appointment. Chase a quote from the repair shop. Request a document from the building manager. Small, annoying, easy to forget — exactly the kind of pending task Relent follows through to the end.",
+      text: "Reschedule an appointment. Chase a quote from the repair shop. Request a document from the building manager. Small, annoying, easy to forget. That is exactly the kind of pending task Relent follows through to the end.",
       channel: "On Telegram today. Email soon.",
     },
     problem: {

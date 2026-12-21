@@ -36,7 +36,7 @@ function observe(element: HTMLElement) {
       }
     },
     // Fire as soon as the block starts entering, not after a quarter of
-    // it is already on screen — late triggers read as stutter.
+    // it is already on screen, since late triggers read as stutter.
     { threshold: 0.01, rootMargin: "0px 0px -6% 0px" },
   );
   sharedObserver.observe(element);

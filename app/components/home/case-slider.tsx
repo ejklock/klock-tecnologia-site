@@ -7,7 +7,7 @@ type Props = { label: string; paragraphs: readonly Paragraph[] };
 
 /**
  * Big phrase cards in a horizontal, draggable, scroll-snapping slider.
- * Progress is written straight to the bar inside requestAnimationFrame —
+ * Progress is written straight to the bar inside requestAnimationFrame,
  * no React state per scroll event, no layout reads per frame.
  */
 export function CaseSlider({ label, paragraphs }: Props): ReactElement {

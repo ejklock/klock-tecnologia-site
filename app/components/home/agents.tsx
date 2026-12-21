@@ -28,7 +28,7 @@ export function Agents({ copy }: Props): ReactElement {
                 <a href={`${founderLinks.github}/${repo.name}`} rel="noopener" className="proof__link mono">
                   {repo.name}
                 </a>{" "}
-                — {repo.text}
+                : {repo.text}
               </span>
             ))}
           </p>

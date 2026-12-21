@@ -16,15 +16,15 @@ export const pt = {
     contact: "Contato",
     cta: "Falar com a gente",
     language: "Idioma",
-    home: "Klock Tecnologia — início",
+    home: "Klock Tecnologia: início",
   },
   hero: {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA"],
     title: "Código antigo. Cuidado novo.",
     subtitle:
-      "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses — manutenção, segurança e agentes com controle, nos bastidores, com seu nome na frente.",
+      "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses: manutenção, segurança e agentes com controle, nos bastidores, com seu nome na frente.",
     primary: "Chama a Klock",
-    primarySubject: "Sistema em produção — conversa",
+    primarySubject: "Sistema em produção: conversa",
     secondary: "Ver como ajudamos",
     now: "Agora",
     clocks: { saoPaulo: "SAO", newYork: "NYC", portland: "PDX", lisbon: "LIS" },
@@ -41,7 +41,7 @@ export const pt = {
       },
       {
         lead: "Sistema antigo, sem drama.",
-        text: "Entramos no código que já existe — PHP, Laravel, CodeIgniter, Node, React/Next — entendemos o que ele faz e melhoramos em passos pequenos, com teste e caminho de volta. Sem propor reescrever tudo só porque ficaria mais bonito. E a segurança vem antes do susto: acompanhamos as correções críticas de PHP e Node, conferimos o fato, corrigimos e provamos. Quando uma versão antiga fica sem correção oficial, tratamos o risco caso a caso. Não fingimos que ele sumiu.",
+        text: "Entramos no código que já existe, seja PHP, Laravel, CodeIgniter, Node ou React/Next. Entendemos o que ele faz e melhoramos em passos pequenos, com teste e caminho de volta. Sem propor reescrever tudo só porque ficaria mais bonito. E a segurança vem antes do susto: acompanhamos as correções críticas de PHP e Node, conferimos o fato, corrigimos e provamos. Quando uma versão antiga fica sem correção oficial, tratamos o risco caso a caso. Não fingimos que ele sumiu.",
       },
       {
         lead: "IA ajuda. Quem decide é gente.",
@@ -64,11 +64,11 @@ export const pt = {
       },
       {
         lead: "“Saiu uma falha crítica. E agora?”",
-        text: "Conferimos se o seu sistema está mesmo exposto, corrigimos, testamos e deixamos registrado o que foi feito — PHP, Node e as bibliotecas do projeto na mesma rotina, sem alarmismo e sem deixar para depois. Também é assim quando vocês assumem um sistema que não conhecem: lemos o código, mapeamos o que importa e começamos pelo que dói. Trocar de time não precisa significar trocar de problema.",
+        text: "Conferimos se o seu sistema está mesmo exposto, corrigimos, testamos e deixamos registrado o que foi feito. PHP, Node e as bibliotecas do projeto na mesma rotina, sem alarmismo e sem deixar para depois. Também é assim quando vocês assumem um sistema que não conhecem: lemos o código, mapeamos o que importa e começamos pelo que dói. Trocar de time não precisa significar trocar de problema.",
       },
       {
         lead: "“É na ligação que quebra.”",
-        text: "Quase sempre é. Integração com outro sistema, serviço externo ou programa instalado no cliente: achamos onde a conversa falha e deixamos ela mais confiável. Vale também para o portal institucional que precisa continuar no ar, com ou sem painel de conteúdo — correção, segurança e velocidade sem derrubar o que o público já usa.",
+        text: "Quase sempre é. Integração com outro sistema, serviço externo ou programa instalado no cliente: achamos onde a conversa falha e deixamos ela mais confiável. Vale também para o portal institucional que precisa continuar no ar, com ou sem painel de conteúdo: correção, segurança e velocidade sem derrubar o que o público já usa.",
       },
     ],
   },
@@ -80,7 +80,7 @@ export const pt = {
     paragraphs: [
       {
         lead: "Cuidar do que já está no ar.",
-        text: "Correção de erro, atualização de versão e de bibliotecas, testes e melhorias pequenas, em Laravel, PHP e CodeIgniter, Node e NestJS, React e Next. O sistema continua trabalhando enquanto melhora, e evolui por partes: reescrever do zero só quando fizer sentido, com o motivo explicado em português claro. Publicar também faz parte do cuidado — Docker e publicação automática bem mantidos, o mesmo caminho do código ao ar, toda vez. Menos ritual manual, menos surpresa na sexta-feira.",
+        text: "Correção de erro, atualização de versão e de bibliotecas, testes e melhorias pequenas, em Laravel, PHP e CodeIgniter, Node e NestJS, React e Next. O sistema continua trabalhando enquanto melhora, e evolui por partes: reescrever do zero só quando fizer sentido, com o motivo explicado em português claro. Publicar também faz parte do cuidado. Docker e publicação automática bem mantidos, o mesmo caminho do código ao ar, toda vez. Menos ritual manual, menos surpresa na sexta-feira.",
       },
       {
         lead: "Ligar sem quebrar.",
@@ -100,15 +100,15 @@ export const pt = {
     label: "Pronto para agentes",
     title: "Seu sistema, pronto para agentes.",
     intro:
-      "Não precisa ser sistema antigo. Qualquer aplicação em uso — atual, em produção, com gente dependendo dela — pode ficar pronta para agentes. E agente de IA não precisa da chave da casa inteira: API limpa, uma CLI quando faz sentido e servidor MCP com permissão, limite e registro de tudo o que foi feito.",
+      "Não precisa ser sistema antigo. Qualquer aplicação em uso, atual, em produção, com gente dependendo dela, pode ficar pronta para agentes. E agente de IA não precisa da chave da casa inteira: API limpa, uma CLI quando faz sentido e servidor MCP com permissão, limite e registro de tudo o que foi feito.",
     paragraphs: [
       {
         lead: "Agente sem a chave da casa inteira.",
-        text: "O agente consulta pedidos, tarefas e status por uma porta feita para isso, sem fuçar o banco e sem senha compartilhada em arquivo esquecido. Quando precisa agir — abrir um chamado, atualizar uma tarefa, lançar uma hora — age dentro do limite combinado, e cada ação fica registrada para você conferir depois. O repetitivo ele prepara; o que importa, uma pessoa aprova antes. E a documentação acompanha: viva, no formato que o agente lê sem adivinhar, dizendo o que o sistema faz, onde mexer e o que não tocar.",
+        text: "O agente consulta pedidos, tarefas e status por uma porta feita para isso, sem fuçar o banco e sem senha compartilhada em arquivo esquecido. Quando precisa agir, como abrir um chamado, atualizar uma tarefa ou lançar uma hora, age dentro do limite combinado, e cada ação fica registrada para você conferir depois. O repetitivo ele prepara; o que importa, uma pessoa aprova antes. E a documentação acompanha: viva, no formato que o agente lê sem adivinhar, dizendo o que o sistema faz, onde mexer e o que não tocar.",
       },
       {
         lead: "IA descobre. Código repete.",
-        text: "Nem tudo precisa rodar na IA. Às vezes o processo que hoje depende de um provider, e prende você a ele, pode sair de lá e virar código no seu próprio sistema. A IA ajuda a descobrir o padrão; o seu código repete, de forma determinística — mais barato, mais rápido, testável e auditável. A IA fica onde ela é boa, interpretando e propondo. A regra fica sob o seu controle.",
+        text: "Nem tudo precisa rodar na IA. Às vezes o processo que hoje depende de um provider, e prende você a ele, pode sair de lá e virar código no seu próprio sistema. A IA ajuda a descobrir o padrão; o seu código repete, de forma determinística: mais barato, mais rápido, testável e auditável. A IA fica onde ela é boa, interpretando e propondo. A regra fica sob o seu controle.",
       },
     ],
     proofLabel: "Prova pública",
@@ -124,7 +124,7 @@ export const pt = {
       },
       {
         name: "claude-code-mode",
-        text: "Ponte para o agente chamar as ferramentas da sessão com um script só — e receber só o resultado.",
+        text: "Ponte para o agente chamar as ferramentas da sessão com um script só e receber só o resultado.",
       },
       {
         name: "living-docs-skill",
@@ -144,7 +144,7 @@ export const pt = {
       },
       {
         lead: "Corrigir e provar.",
-        text: "Correção aplicada, teste rodando e registro do que mudou. Se a versão antiga não tem correção oficial, explicamos o risco e o caminho possível, sem promessa mágica. Depois não é plano — mas pressa sem prova também não.",
+        text: "Correção aplicada, teste rodando e registro do que mudou. Se a versão antiga não tem correção oficial, explicamos o risco e o caminho possível, sem promessa mágica. Depois não é plano, mas pressa sem prova também não.",
       },
       {
         lead: "Ferramenta ajuda. Gente responde.",
@@ -169,17 +169,17 @@ export const pt = {
   products: {
     label: "Produtos",
     title: "Produtos que construímos e mantemos.",
-    intro: "Além dos projetos para clientes, desenvolvemos produtos próprios — o mesmo rigor, aplicado aos nossos problemas.",
+    intro: "Além dos projetos para clientes, desenvolvemos produtos próprios, com o mesmo rigor, aplicado aos nossos problemas.",
     status: "Em desenvolvimento",
     tagline: "Um agente de IA que acompanha pendências por você.",
-    text: "Remarcar uma consulta, cobrar um orçamento, pedir um documento. O Relent conversa com a outra parte, insiste com educação ao longo dos dias e te chama quando resolve — ou quando precisa de uma decisão sua.",
+    text: "Remarcar uma consulta, cobrar um orçamento, pedir um documento. O Relent conversa com a outra parte, insiste com educação ao longo dos dias e te chama quando resolve, ou quando precisa de uma decisão sua.",
     cta: "Conhecer o Relent",
     flow: "Você descreve o que precisa, em linguagem natural, e confirma antes de qualquer coisa começar. O Relent conversa com a outra parte, lê cada resposta e insiste no intervalo certo, por dias se for preciso. Quando resolve, para e te avisa. Quando aparece uma recusa, ou uma decisão que só você pode tomar, ele te chama. Insistente, nunca inconveniente.",
   },
   openSource: {
     label: "Open source",
     title: "Ferramentas abertas para engenharia com IA.",
-    intro: "Plugins, skills e CLIs que usamos no dia a dia com Claude Code, Pi e agentes de código — publicados no GitHub.",
+    intro: "Plugins, skills e CLIs que usamos no dia a dia com Claude Code, Pi e agentes de código, publicados no GitHub.",
     profile: "github.com/ejklock",
     repos: {
       "living-docs-skill": {
@@ -188,7 +188,7 @@ export const pt = {
       },
       "claude-code-mode": {
         description:
-          "Code mode para o Claude Code: o modelo escreve um único script que chama as ferramentas da sessão — só o resultado volta.",
+          "Code mode para o Claude Code: o modelo escreve um único script que chama as ferramentas da sessão. Só o resultado volta.",
       },
       "claude-mermaid-render": {
         description:
@@ -218,7 +218,7 @@ export const pt = {
     label: "Cases",
     title: "Trabalho real. Nome guardado.",
     intro:
-      "Os clientes finais não aparecem aqui porque o trabalho foi feito nos bastidores de parceiros. Dá para mostrar o tipo de sistema, o problema e o que foi feito. O resto é discrição — e ela também é prova.",
+      "Os clientes finais não aparecem aqui porque o trabalho foi feito nos bastidores de parceiros. Dá para mostrar o tipo de sistema, o problema e o que foi feito. O resto é discrição, e ela também é prova.",
     paragraphs: [
       {
         lead: "Marca esportiva global e self-storage americano.",
@@ -238,7 +238,7 @@ export const pt = {
     label: "Depoimentos",
     title: "Quem contratou, recomenda.",
     intro:
-      "Trechos de recomendações públicas no LinkedIn. Sem nome de pessoa e sem nome de empresa — só o cargo de quem viu o trabalho de perto.",
+      "Trechos de recomendações públicas no LinkedIn. Sem nome de pessoa e sem nome de empresa. Só o cargo de quem viu o trabalho de perto.",
     items: [
       {
         quote:
@@ -276,7 +276,7 @@ export const pt = {
     paragraphs: [
       {
         lead: "Você fala com quem faz.",
-        text: "Sem camada de atendimento no meio: quem ouve o problema é quem abre o código. O combinado vai por escrito antes de começar — escopo, tamanho do mês e preço. Se o mês mudar, o contrato muda junto, também por escrito, sem letra miúda.",
+        text: "Sem camada de atendimento no meio: quem ouve o problema é quem abre o código. O combinado vai por escrito antes de começar: escopo, tamanho do mês e preço. Se o mês mudar, o contrato muda junto, também por escrito, sem letra miúda.",
       },
       {
         lead: "Entrega que dá para conferir.",
@@ -293,7 +293,7 @@ export const pt = {
     label: "Sobre",
     title: "Pequena por escolha. Sênior por necessidade.",
     paragraphs: [
-      "A Klock nasceu em 2020, em Cuiabá, e continua pequena por escolha. Trabalhamos nos bastidores de agências e software houses do Brasil e dos Estados Unidos, cuidando dos sistemas dos clientes delas — sistemas antigos que não podem parar e sistemas atuais que precisam continuar evoluindo.",
+      "A Klock nasceu em 2020, em Cuiabá, e continua pequena por escolha. Trabalhamos nos bastidores de agências e software houses do Brasil e dos Estados Unidos, cuidando dos sistemas dos clientes delas: sistemas antigos que não podem parar e sistemas atuais que precisam continuar evoluindo.",
       "São mais de dez anos de experiência em plataformas web e sistemas distribuídos, com pouca gente e muita responsabilidade. Nenhuma vontade de virar uma fábrica de devs. Sênior por necessidade, discreto por princípio.",
     ],
   },
@@ -339,12 +339,12 @@ export const pt = {
     breadcrumb: "Trilha de navegação",
     title: "Um agente de IA que acompanha pendências por você.",
     subtitle:
-      "Você diz o que precisa. O Relent conversa com a outra parte e insiste com educação até resolver — ou até precisar de você.",
+      "Você diz o que precisa. O Relent conversa com a outra parte e insiste com educação até resolver, ou até precisar de você.",
     waitlist: "Entrar na lista de espera",
     waitlistSubject: "Lista de espera do Relent",
     panel: {
       title: "Pedidos típicos",
-      text: "Remarcar uma consulta. Cobrar um orçamento da oficina. Pedir um documento ao síndico. Coisas pequenas, chatas e fáceis de esquecer — exatamente o tipo de pendência que o Relent acompanha até o fim.",
+      text: "Remarcar uma consulta. Cobrar um orçamento da oficina. Pedir um documento ao síndico. Coisas pequenas, chatas e fáceis de esquecer. É exatamente o tipo de pendência que o Relent acompanha até o fim.",
       channel: "Hoje pelo Telegram. E-mail em breve.",
     },
     problem: {
