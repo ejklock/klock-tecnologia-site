@@ -573,7 +573,7 @@ test.describe("v2 meta", () => {
       path: "/pt",
       title: "Klock Tecnologia | Código antigo. Cuidado novo.",
       description:
-        "Parceiro sênior nos bastidores de agências: sistema em produção, integrações, segurança, cobertura do dev único e sistema pronto para agentes.",
+        "Parceiro sênior de agências: sistema em produção, integrações, segurança, cobertura do dev único e sistema pronto para agentes. Atendemos você ou o seu cliente, conforme o contrato.",
     },
     {
       path: "/en",
@@ -603,7 +603,7 @@ test.describe("v2 hero", () => {
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA"],
       title: "Código antigo. Cuidado novo.",
       subtitle:
-        "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses: manutenção, segurança e agentes com controle, nos bastidores, com seu nome na frente.",
+        "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses: manutenção, segurança e agentes com controle. Atendemos você ou o seu cliente, conforme o contrato.",
       primary: "Chama a Klock",
       subject: "Sistema%20em%20produ%C3%A7%C3%A3o%20%E2%80%94%20conversa",
       secondary: "Ver como ajudamos",
@@ -613,7 +613,7 @@ test.describe("v2 hero", () => {
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA"],
       title: "Old code, new pair of hands.",
       subtitle:
-        "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control, behind the scenes, with your name out front.",
+        "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control. We work with you or your client, as the contract sets out.",
       primary: "Call Klock",
       subject: "Production%20system%20%E2%80%94%20intro",
       secondary: "See how we help",

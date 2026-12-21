@@ -2,7 +2,7 @@ export const pt = {
   meta: {
     title: "Klock Tecnologia | Código antigo. Cuidado novo.",
     description:
-      "Parceiro sênior nos bastidores de agências: sistema em produção, integrações, segurança, cobertura do dev único e sistema pronto para agentes.",
+      "Parceiro sênior de agências: sistema em produção, integrações, segurança, cobertura do dev único e sistema pronto para agentes. Atendemos você ou o seu cliente, conforme o contrato.",
   },
   nav: {
     label: "Navegação principal",
@@ -22,7 +22,7 @@ export const pt = {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA"],
     title: "Código antigo. Cuidado novo.",
     subtitle:
-      "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses: manutenção, segurança e agentes com controle, nos bastidores, com seu nome na frente.",
+      "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses: manutenção, segurança e agentes com controle. Atendemos você ou o seu cliente, conforme o contrato.",
     primary: "Chama a Klock",
     primarySubject: "Sistema em produção: conversa",
     secondary: "Ver como ajudamos",
@@ -33,11 +33,11 @@ export const pt = {
     label: "Por que a Klock",
     title: "Não é só mais um dev.",
     intro:
-      "Dev bom tem bastante. O difícil é achar quem entra num sistema antigo, entende rápido, cuida da segurança, não expõe seu cliente e continua por perto quando o mês aperta. É esse o trabalho.",
+      "Dev bom tem bastante. O difícil é achar quem entra num sistema antigo, entende rápido, cuida da segurança e continua por perto quando o mês aperta. É esse o trabalho.",
     paragraphs: [
       {
-        lead: "Seu nome na frente.",
-        text: "Trabalhamos nos bastidores da sua agência ou software house, no Brasil ou nos Estados Unidos. Para o cliente final, quem entregou foi você. Discrição aqui não é favor nem promessa de apresentação: é parte do serviço, do primeiro acesso ao último relatório.",
+        lead: "Você ou o seu cliente.",
+        text: "Trabalhamos com agências e software houses no Brasil e nos Estados Unidos. Podemos atender você direto ou falar com o seu cliente, do jeito que o contrato estabelecer. Sem surpresa para nenhum dos lados.",
       },
       {
         lead: "Sistema antigo, sem drama.",
@@ -216,9 +216,9 @@ export const pt = {
   },
   experience: {
     label: "Cases",
-    title: "Trabalho real. Nome guardado.",
+    title: "Trabalho real.",
     intro:
-      "Os clientes finais não aparecem aqui porque o trabalho foi feito nos bastidores de parceiros. Dá para mostrar o tipo de sistema, o problema e o que foi feito. O resto é discrição, e ela também é prova.",
+      "Alguns trabalhos recentes, descritos pelo tipo de sistema, pelo problema e pelo que foi feito. Já diz bastante.",
     paragraphs: [
       {
         lead: "Marca esportiva global e self-storage americano.",
@@ -238,7 +238,7 @@ export const pt = {
     label: "Depoimentos",
     title: "Quem contratou, recomenda.",
     intro:
-      "Trechos de recomendações públicas no LinkedIn. Sem nome de pessoa e sem nome de empresa. Só o cargo de quem viu o trabalho de perto.",
+      "Trechos de recomendações públicas no LinkedIn, de quem viu o trabalho de perto.",
     items: [
       {
         quote:
@@ -308,8 +308,8 @@ export const pt = {
     label: "Sobre",
     title: "Pequena por escolha. Sênior por necessidade.",
     paragraphs: [
-      "A Klock nasceu em 2020, em Cuiabá, e continua pequena por escolha. Trabalhamos nos bastidores de agências e software houses do Brasil e dos Estados Unidos, cuidando dos sistemas dos clientes delas: sistemas antigos que não podem parar e sistemas atuais que precisam continuar evoluindo.",
-      "São mais de dez anos de experiência em plataformas web e sistemas distribuídos, com pouca gente e muita responsabilidade. Nenhuma vontade de virar uma fábrica de devs. Sênior por necessidade, discreto por princípio.",
+      "A Klock nasceu em 2020, em Cuiabá, e continua pequena por escolha. Trabalhamos com agências e software houses do Brasil e dos Estados Unidos, atendendo a empresa ou o cliente dela, conforme o contrato, cuidando de sistemas antigos que não podem parar e sistemas atuais que precisam continuar evoluindo.",
+      "São mais de dez anos de experiência em plataformas web e sistemas distribuídos, com pouca gente e muita responsabilidade. Nenhuma vontade de virar uma fábrica de devs. Sênior por necessidade, direto no trato.",
     ],
   },
   founder: {
@@ -333,7 +333,7 @@ export const pt = {
   skipLink: "Pular para o conteúdo",
   footer: {
     label: "Rodapé",
-    tagline: "Código antigo. Cuidado novo. Parceiro nos bastidores de agências e software houses no Brasil e nos EUA.",
+    tagline: "Código antigo. Cuidado novo. Parceiro de agências e software houses no Brasil e nos EUA.",
     navigation: "Navegação",
     social: "Redes",
     rights: "Todos os direitos reservados.",

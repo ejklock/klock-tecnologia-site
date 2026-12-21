@@ -4,7 +4,7 @@ export const en: Dictionary = {
   meta: {
     title: "Klock Tecnologia | Old code, new pair of hands.",
     description:
-      "Senior partner behind agencies: production systems, integrations, security, cover for your only developer, and systems ready for agents.",
+      "Senior partner for agencies: production systems, integrations, security, cover for your only developer, and systems ready for agents. We work with you or your client, as the contract sets out.",
   },
   nav: {
     label: "Main navigation",
@@ -24,7 +24,7 @@ export const en: Dictionary = {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA"],
     title: "Old code, new pair of hands.",
     subtitle:
-      "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control, behind the scenes, with your name out front.",
+      "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control. We work with you or your client, as the contract sets out.",
     primary: "Call Klock",
     primarySubject: "Production system: intro",
     secondary: "See how we help",
@@ -35,11 +35,11 @@ export const en: Dictionary = {
     label: "Why Klock",
     title: "Not just another developer.",
     intro:
-      "Good developers are not rare. Rare is someone who walks into an old system, gets it quickly, watches the security side, never exposes your client and is still there when the month gets busy. That is the job.",
+      "Good developers are not rare. Rare is someone who walks into an old system, gets it quickly, watches the security side and is still there when the month gets busy. That is the job.",
     paragraphs: [
       {
-        lead: "Your name out front.",
-        text: "We work behind your agency or software house, in Brazil or the United States. To the end client, you delivered it. Discretion here is not a favour or a pitch promise. It is part of the service, from the first login to the last report.",
+        lead: "You or your client.",
+        text: "We work with agencies and software houses in Brazil and the United States. We can deal with you directly or talk to your client, whichever way the contract sets out. No surprises on either side.",
       },
       {
         lead: "Old system, no drama.",
@@ -218,9 +218,9 @@ export const en: Dictionary = {
   },
   experience: {
     label: "Cases",
-    title: "Real work. Names kept.",
+    title: "Real work.",
     intro:
-      "End clients do not appear here because the work happened behind partners. What we can show is the kind of system, the problem and the work done. The rest is discretion, and that, too, is proof.",
+      "Recent work, described by the kind of system, the problem and what was done. It says enough on its own.",
     paragraphs: [
       {
         lead: "A global athletic brand and US self-storage.",
@@ -240,7 +240,7 @@ export const en: Dictionary = {
     label: "Testimonials",
     title: "The people who hired us recommend us.",
     intro:
-      "Excerpts from public LinkedIn recommendations. No names, no companies. Just the role of the person who saw the work up close.",
+      "Excerpts from public LinkedIn recommendations, from people who saw the work up close.",
     items: [
       {
         quote:
@@ -310,8 +310,8 @@ export const en: Dictionary = {
     label: "About",
     title: "Small by choice. Senior by necessity.",
     paragraphs: [
-      "Klock started in 2020 in Cuiabá, Brazil, and stays small by choice. We work behind agencies and software houses in Brazil and the United States, looking after their clients' systems: old systems that cannot stop, and current ones that need to keep moving.",
-      "More than ten years of experience with web platforms and distributed systems, few people and heavy responsibility. No ambition to become a developer factory. Senior by necessity, discreet on principle.",
+      "Klock started in 2020 in Cuiabá, Brazil, and stays small by choice. We work with agencies and software houses in Brazil and the United States, serving the company or its client as the contract sets out, looking after old systems that cannot stop, and current ones that need to keep moving.",
+      "More than ten years of experience with web platforms and distributed systems, few people and heavy responsibility. No ambition to become a developer factory. Senior by necessity, straight in how we deal.",
     ],
   },
   founder: {
@@ -335,7 +335,7 @@ export const en: Dictionary = {
   skipLink: "Skip to content",
   footer: {
     label: "Footer",
-    tagline: "Old code, new pair of hands. Partner behind agencies and software houses in Brazil and the USA.",
+    tagline: "Old code, new pair of hands. Partner to agencies and software houses in Brazil and the USA.",
     navigation: "Navigation",
     social: "Social",
     rights: "All rights reserved.",
