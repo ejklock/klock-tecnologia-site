@@ -60,7 +60,7 @@ function buildLlmsTxt(): string {
       `[${repo.name}](${founderLinks.github}/${repo.name}): ${repo.text}`,
       "",
     ]),
-    "## Cases (anonymized)",
+    "## Cases",
     "",
     experience.intro,
     "",
