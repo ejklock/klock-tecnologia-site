@@ -242,13 +242,28 @@ export const pt = {
     items: [
       {
         quote:
+          "Ele pegou o ritmo quase de imediato. Como aprendeu nossa base de código tão rápido, conseguimos trocar de time de engenharia sem perder o embalo do desenvolvimento.",
+        attribution: "Gerente técnico de produto · empresa nos EUA",
+      },
+      {
+        quote:
           "Sempre me impressionei com a capacidade dele em resolver problemas complexos com soluções inteligentes. Ele tem um conhecimento único em Laravel e não se limita a apenas essa stack.",
         attribution: "Gerente de unidade de negócios · empresa de tecnologia no Brasil",
       },
       {
         quote:
+          "Ele entrou no projeto, colocou a base de código em ordem e ajudou nosso cliente a entregar uma fila enorme de tarefas. Ótima atitude, ótima ética de trabalho e muito responsivo.",
+        attribution: "Gerente de entrega de software · consultoria de software nos EUA",
+      },
+      {
+        quote:
           "Ele é o cara quando se trata de desenvolvimento backend, como Laravel e NodeJS. Recomendo para quem busca alguém que eleva o nível do jogo e faz acontecer.",
         attribution: "Tech Lead · empresa de tecnologia no Brasil",
+      },
+      {
+        quote:
+          "Ele entregava código estável e bem testado. Um ótimo engenheiro sênior, com cabeça de desenho de sistemas, e se importava em deixar nossos clientes satisfeitos.",
+        attribution: "Gerente de desenvolvimento · consultoria de software nos EUA",
       },
       {
         quote:
