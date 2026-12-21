@@ -197,6 +197,12 @@ export const pt = {
         tagsLabel: "Na prática",
         tags: ["Documentação viva", "Contexto claro", "Menos chute"],
       },
+      {
+        title: "IA descobre. Código repete.",
+        text: "Nem tudo precisa rodar na IA. Às vezes o processo que hoje depende de um provider pode sair de lá e virar código no seu sistema: a IA ajuda a descobrir o padrão, e o seu código repete — mais barato, rápido, testável e auditável. A IA fica onde ela é boa, interpretando e propondo. A regra fica com você.",
+        tagsLabel: "Na prática",
+        tags: ["Sem prender ao provider", "Determinístico", "Sob seu controle"],
+      },
     ],
     proofLabel: "Prova pública",
     proofText: "Não é teoria: são ferramentas abertas, publicadas e usadas no nosso dia a dia.",

@@ -199,6 +199,12 @@ export const en: Dictionary = {
         tagsLabel: "In practice",
         tags: ["Living docs", "Clear context", "Less guessing"],
       },
+      {
+        title: "AI discovers. Code repeats.",
+        text: "Not everything needs to run on AI. Sometimes the process that today depends on a provider can move out and become code in your own system: AI helps discover the pattern, and your code repeats it — cheaper, faster, testable and auditable. AI stays where it is good, interpreting and proposing. The rule stays with you.",
+        tagsLabel: "In practice",
+        tags: ["No provider lock-in", "Deterministic", "Under your control"],
+      },
     ],
     proofLabel: "Public proof",
     proofText: "Not theory: open tools, published and used in our own day-to-day work.",
