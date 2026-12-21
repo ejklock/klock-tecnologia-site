@@ -1,6 +1,7 @@
 import type { Dictionary } from "../../i18n/dictionaries/pt";
 import { mailto } from "../../i18n/site";
-import { Slogan } from "../motion";
+import { Reveal, Slogan } from "../motion";
+import { sloganSettledMs } from "../slogan-lines";
 import { LiveClocks } from "./live-clocks";
 
 type Props = { copy: Dictionary["hero"]; lang: string };
@@ -22,15 +23,19 @@ export function Hero({ copy, lang }: Props) {
           ))}
         </p>
         <Slogan as="h1" text={copy.title} className="display-title page-hero__title" />
-        <p className="page-hero__subtitle">{copy.subtitle}</p>
-        <div className="page-hero__actions">
-          <a href={mailto(copy.primarySubject)} className="btn btn--primary">
-            {copy.primary}
-          </a>
-          <a href="#services" className="btn btn--secondary">
-            {copy.secondary}
-          </a>
-        </div>
+        <Reveal delay={sloganSettledMs(copy.title)}>
+          <p className="page-hero__subtitle">{copy.subtitle}</p>
+        </Reveal>
+        <Reveal delay={sloganSettledMs(copy.title) + 150}>
+          <div className="page-hero__actions">
+            <a href={mailto(copy.primarySubject)} className="btn btn--primary">
+              {copy.primary}
+            </a>
+            <a href="#services" className="btn btn--secondary">
+              {copy.secondary}
+            </a>
+          </div>
+        </Reveal>
         <p className="page-hero__now mono">
           <span>{copy.now}</span>
           <LiveClocks lang={lang} labels={copy.clocks} variant="hero" />

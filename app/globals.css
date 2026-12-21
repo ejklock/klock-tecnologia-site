@@ -1447,32 +1447,42 @@ body {
 
   .slogan__line {
     display: block;
-    overflow: hidden;
   }
 
+  /* Short fade+rise per line; the accelerating rhythm comes from the
+     decreasing transition delays set inline (800/650/500/370/280/200ms). */
   .slogan__inner {
     display: block;
-    transform: translateY(110%);
-    transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+    opacity: 0;
+    transform: translateY(0.45em);
+    transition:
+      opacity 380ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .slogan.is-visible .slogan__inner {
+    opacity: 1;
     transform: none;
+  }
+
+  /* The short green rule draws in after the last line lands. */
+  .slogan::after {
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--slogan-rule-delay, 0ms);
+  }
+
+  .slogan.is-visible::after {
+    transform: scaleX(1);
   }
 }
 
-/* Giant slogans in Archivo variable: letters breathe in width and weight.
-   Static values below are the resting (and reduced-motion) state; JS lerps
-   --wdth/--wght per word while the slogan is on screen. */
+/* Giant slogans in Inter Tight, heavy and clean. */
 .slogan {
-  font-family: var(--font-archivo), var(--font-sans);
-}
-
-.slogan__word {
-  display: inline-block;
-  font-variation-settings:
-    "wdth" var(--wdth, 100),
-    "wght" var(--wght, 650);
+  font-family: var(--font-slogan), var(--font-sans);
+  font-weight: 780;
+  letter-spacing: -0.02em;
 }
 
 .sticky-situations {
@@ -1640,6 +1650,14 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .reveal,
   .slogan__inner,
+  .slogan::after {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    transition-delay: 0ms;
+  }
+
+  .reveal,
   .sticky-situations__body .prose__paragraph,
   .case-slider__bar {
     transition: none;

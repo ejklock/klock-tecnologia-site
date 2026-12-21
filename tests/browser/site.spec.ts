@@ -1419,6 +1419,15 @@ test.describe("direction D motion", () => {
   test("slogan lines, sticky situations and case slider on /pt", async ({ page }) => {
     await page.goto("/pt");
     await expect(page.locator("#hero .slogan__line")).toHaveCount(2);
+    // "Linhas que aceleram": gaps between lines shrink (800, 650, 500...).
+    const delays = await page
+      .locator("#hero .slogan__inner")
+      .evaluateAll((els) => els.map((el) => (el as HTMLElement).style.transitionDelay));
+    expect(delays).toEqual(["0ms", "800ms"]);
+    const family = await page
+      .locator("#hero .slogan")
+      .evaluate((el) => getComputedStyle(el).fontFamily);
+    expect(family).toContain("Inter Tight");
     await expect(page.getByRole("heading", { level: 1, name: "Código antigo. Cuidado novo." })).toBeVisible();
 
     const situations = page.locator("#use-cases");
