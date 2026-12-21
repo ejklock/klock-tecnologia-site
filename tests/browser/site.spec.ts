@@ -1416,7 +1416,7 @@ test.describe("v2 llms", () => {
 
 
 test.describe("direction D motion", () => {
-  test("slogan lines, sticky situations and case slider on /pt", async ({ page }) => {
+  test("slogan lines, situation slider and case slider on /pt", async ({ page }) => {
     await page.goto("/pt");
     await expect(page.locator("#hero .slogan__line")).toHaveCount(2);
     // "Linhas que aceleram": gaps between lines shrink (1050, 850, 660...).
@@ -1431,19 +1431,33 @@ test.describe("direction D motion", () => {
     await expect(page.getByRole("heading", { level: 1, name: "Código antigo. Cuidado novo." })).toBeVisible();
 
     const situations = page.locator("#use-cases");
-    await expect(situations.locator(".sticky-situations__line")).toHaveCount(3);
-    await expect(situations.locator(".sticky-situations__line.is-active")).toBeVisible();
-    await expect(situations.locator(".prose__paragraph")).toHaveCount(3);
+    // 3 situation cards plus the aria-hidden loop copy for the drift.
+    await expect(situations.locator(".situation-card")).toHaveCount(6);
+    await expect(situations.locator('.situation-card[aria-hidden="true"]')).toHaveCount(3);
+    await expect(situations.locator(".card-slider__bar")).toBeVisible();
 
     const slider = page.locator("#experience .card-slider__track");
     await expect(slider.locator(".case-card")).toHaveCount(3);
     await expect(page.locator("#experience .card-slider__bar")).toBeVisible();
     const testimonials = page.locator("#testimonials .card-slider__track");
-    await expect(testimonials.locator(".testimonial-card")).toHaveCount(7);
+    await expect(testimonials.locator(".testimonial-card")).toHaveCount(14);
     await expect(page.locator("#testimonials .card-slider__bar")).toBeVisible();
     await page.goto("/en");
-    await expect(page.locator("#testimonials .testimonial-card")).toHaveCount(7);
+    await expect(page.locator("#testimonials .testimonial-card")).toHaveCount(14);
     await expect(page.locator(".tag-list")).toHaveCount(0);
+  });
+
+  test("testimonial and situation queues drift on their own", async ({ page }) => {
+    await page.goto("/pt");
+    for (const selector of ["#testimonials .card-slider__track", "#use-cases .card-slider__track"]) {
+      const track = page.locator(selector);
+      await track.scrollIntoViewIfNeeded();
+      await page.mouse.move(0, 0);
+      const before = await track.evaluate((el) => el.scrollLeft);
+      await page.waitForTimeout(1600);
+      const after = await track.evaluate((el) => el.scrollLeft);
+      expect(after).toBeGreaterThan(before);
+    }
   });
 
   test("reduced motion keeps content visible", async ({ page }) => {
@@ -1451,6 +1465,11 @@ test.describe("direction D motion", () => {
     await page.goto("/en");
     await expect(page.getByRole("heading", { level: 1, name: "Old code, new pair of hands." })).toBeVisible();
     await expect(page.locator("#services .prose__paragraph").first()).toBeVisible();
+    const track = page.locator("#testimonials .card-slider__track");
+    await track.scrollIntoViewIfNeeded();
+    const before = await track.evaluate((el) => el.scrollLeft);
+    await page.waitForTimeout(1200);
+    expect(await track.evaluate((el) => el.scrollLeft)).toBe(before);
   });
 });
 

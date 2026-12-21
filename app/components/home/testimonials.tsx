@@ -17,7 +17,7 @@ export function Testimonials({ copy }: Props): ReactElement {
           <Slogan text={copy.title} className="section-heading" />
           <p className="section-head__intro">{copy.intro}</p>
         </div>
-        <CardSlider label={copy.label}>
+        <CardSlider label={copy.label} autoScroll>
           {copy.items.map((item) => (
             <figure key={item.attribution} className="testimonial-card">
               <blockquote className="testimonial-card__quote">{item.quote}</blockquote>

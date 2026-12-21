@@ -13,7 +13,7 @@ import { Security } from "../components/home/security";
 import { Testimonials } from "../components/home/testimonials";
 import { Prose } from "../components/prose";
 import { Slogan } from "../components/motion";
-import { StickySituations } from "../components/home/sticky-situations";
+import { Situations } from "../components/home/situations";
 import { SectionLabel } from "../components/section-label";
 import { getDictionary } from "../i18n/get-dictionary";
 import { htmlLang, isLocale } from "../i18n/locales";
@@ -59,7 +59,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         </div>
       </section>
 
-      <StickySituations
+      <Situations
         label={t.useCases.label}
         title={t.useCases.title}
         intro={t.useCases.intro}
