@@ -10,7 +10,7 @@ import { LiveClocks } from "../components/home/live-clocks";
 import { OpenSource } from "../components/home/open-source";
 import { Products } from "../components/home/products";
 import { Security } from "../components/home/security";
-import { ContractCurve } from "../components/home/section-visuals";
+import { ContractCurve, VerbGlyphs } from "../components/home/section-visuals";
 import { Testimonials } from "../components/home/testimonials";
 import { Prose } from "../components/prose";
 import { Slogan } from "../components/motion";
@@ -55,9 +55,12 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <section id="services" className="band band--alt">
         <div className="container">
           <SectionLabel index="02">{t.services.label}</SectionLabel>
-          <div className="section-head">
-            <Slogan text={t.services.title} className="section-heading" />
-            <p className="section-head__intro">{t.services.intro}</p>
+          <div className="section-head section-head--visual">
+            <div>
+              <Slogan text={t.services.title} className="section-heading" />
+              <p className="section-head__intro">{t.services.intro}</p>
+            </div>
+            <VerbGlyphs visual={t.services.visual} />
           </div>
           <Prose paragraphs={t.services.paragraphs} />
         </div>
@@ -111,6 +114,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           </SectionLabel>
           <Slogan text={t.contact.title} className="display-title contact__title" />
           <p className="contact__text">{t.contact.text}</p>
+          <p className="contact__signature">{t.contact.signature}</p>
           <a href={mailto()} className="contact__email mono">
             <span>{CONTACT_EMAIL}</span>
             <span aria-hidden="true">→</span>

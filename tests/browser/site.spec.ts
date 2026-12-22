@@ -69,7 +69,7 @@ test.describe("home page", () => {
     await page.goto("/en");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("A system in production needs an owner.");
     await expect(
-      page.getByRole("heading", { name: "Look after it. Connect it. Protect it. Improve it." }),
+      page.getByRole("heading", { name: "Look after it. Connect it. Protect it. Keep it moving." }),
     ).toBeVisible();
     await expect(page.locator("#services .prose__paragraph")).toHaveCount(4);
     await expect(page.getByRole("link", { name: /discover relent/i })).toHaveAttribute("href", "/en/relent");
@@ -656,7 +656,7 @@ test.describe("v2 hero", () => {
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA · Europa"],
       title: "Sistema em produção precisa de dono.",
       subtitle:
-        "Manutenção, modernização gradual e segurança para agências e software houses, no Brasil, nos Estados Unidos e na Europa. Cobertura do dev único e contrato fracional, sem parar a operação. Atendemos você ou o seu cliente, conforme o contrato.",
+        "Manutenção, modernização aos poucos e segurança para agências e software houses no Brasil, nos Estados Unidos e na Europa. A gente cobre o dev único nas férias e entra na medida do mês, sem travar o sistema. Atendemos você ou o seu cliente, do jeito que ficar combinado em contrato.",
       mapLabel:
         "Presença da Klock: base em Cuiabá, Brasil, atendendo Estados Unidos, Portugal, Reino Unido e Holanda.",
       mapNames: ["Estados Unidos", "Portugal", "Reino Unido", "Holanda", "Cuiabá, Brasil"],
@@ -669,11 +669,11 @@ test.describe("v2 hero", () => {
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA · Europe"],
       title: "A system in production needs an owner.",
       subtitle:
-        "Maintenance, gradual modernization and security for agencies and software houses, in Brazil, the United States and Europe. Cover for the lone developer and a fractional contract that flexes with the month, without stopping the operation. We work with you or your client, as the contract sets out.",
+        "Maintenance, gradual modernization and security for agencies and software houses in Brazil, the United States and Europe. Backup when your only developer is away, senior help sized to the month, and the system keeps running. We work with you or your client, on the terms agreed in the contract.",
       mapLabel:
         "Klock presence: based in Cuiabá, Brazil, serving the United States, Portugal, the United Kingdom and the Netherlands.",
       mapNames: ["United States", "Portugal", "United Kingdom", "Netherlands", "Cuiabá, Brazil"],
-      primary: "Call Klock",
+      primary: "Talk to Klock",
       subject: "Production%20system%3A%20intro",
       secondary: "See how we help",
     },
@@ -780,16 +780,16 @@ test.describe("v2 services", () => {
       label: "O que fazemos",
       title: "Cuidar, ligar, proteger, evoluir.",
       intro:
-        "Quase todo sistema em produção tem o mesmo conjunto de problemas: algo quebra, algo não conversa, algo ficou inseguro e ninguém tem tempo. A gente cuida dessas quatro frentes.",
-      leads: ["Cuidar do que já está no ar.", "Ligar sem quebrar.", "Proteger antes do incidente.", "Cobrir quem não pode parar."],
+        "Sistema que já está rodando costuma dar os mesmos problemas: quebra, não conversa com o resto, abre brecha de segurança. E ninguém tem tempo sobrando. É disso que a gente cuida.",
+      leads: ["Cuidar do que já roda.", "Ligar sem derrubar o resto.", "Proteger antes do susto.", "Cobrir quem não pode parar."],
     },
     {
       locale: "en",
       label: "What we do",
-      title: "Look after it. Connect it. Protect it. Improve it.",
+      title: "Look after it. Connect it. Protect it. Keep it moving.",
       intro:
-        "Most systems in production share the same four problems: something breaks, something won't talk, something went unsafe and nobody has time. Those are the four fronts we cover.",
-      leads: ["Care for what is already live.", "Connect it without breaking it.", "Protect it before the incident.", "Cover the person who cannot stop."],
+        "Most live systems run into the same trouble: something breaks, something won't talk to the rest, something's exposed, and nobody has time. That's the work we take on.",
+      leads: ["Look after what is already running.", "Connect it without taking the rest down.", "Protect it before it hurts.", "Cover the person who cannot stop."],
     },
   ] as const;
 
@@ -1000,8 +1000,8 @@ test.describe("v2 about and contact", () => {
       role: "Engenheiro de software sênior",
       bio: /^Mais de 10 anos em plataformas web e sistemas distribuídos/,
       email: "E-mail",
-      contactTitle: "Conte onde está doendo.",
-      contactText: "Respondemos em até 1 dia útil, em português ou inglês.",
+      contactTitle: "Conta pra gente onde dói.",
+      contactText: "A gente responde em até um dia útil, em português ou em inglês.",
     },
     {
       locale: "en",
@@ -1442,11 +1442,11 @@ test.describe("v2 llms", () => {
     expect(body.split("\n")).toContain("Supported providers: Anthropic, OpenAI, Google, OpenRouter");
     expect(body).not.toContain("bring-your-own-key");
 
-    const services = body.slice(body.indexOf("## Services"), body.indexOf("## Ready for agents"));
+    const services = body.slice(body.indexOf("## Services"), body.indexOf("## Agents, under control"));
     for (const lead of [
-      "Care for what is already live.",
-      "Connect it without breaking it.",
-      "Protect it before the incident.",
+      "Look after what is already running.",
+      "Connect it without taking the rest down.",
+      "Protect it before it hurts.",
       "Cover the person who cannot stop.",
     ]) {
       expect(services).toContain(lead);

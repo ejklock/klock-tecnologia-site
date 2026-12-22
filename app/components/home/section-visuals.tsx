@@ -113,3 +113,95 @@ export function SecurityPulse({ visual }: { visual: Dictionary["security"]["visu
     </Reveal>
   );
 }
+
+const verbGlyphs = [
+  <path key="care" className="section-visual__draw verb-glyph__line" d="M6 14 A42 42 0 0 0 86 14" pathLength={1} />,
+  <line key="connect" className="section-visual__draw verb-glyph__line" x1={8} y1={28} x2={84} y2={28} pathLength={1} />,
+  <path
+    key="protect"
+    className="section-visual__draw verb-glyph__line verb-glyph__line--green"
+    d="M46 3 L80 13 V30 C80 42 64 50 46 54 C28 50 12 42 12 30 V13 Z"
+    pathLength={1}
+  />,
+  <path key="evolve" className="section-visual__draw verb-glyph__line" d="M4 50 H32 V36 H58 V22 H86" pathLength={1} />,
+];
+
+const verbPoints = [
+  <circle key="care" className="verb-glyph__point" cx={46} cy={26} r={5} />,
+  <g key="connect">
+    <circle className="verb-glyph__point verb-glyph__point--ink" cx={8} cy={28} r={6} />
+    <circle className="verb-glyph__point" cx={46} cy={28} r={6} />
+    <circle className="verb-glyph__point verb-glyph__point--ink" cx={84} cy={28} r={6} />
+  </g>,
+  <circle key="protect" className="verb-glyph__point" cx={46} cy={27} r={5} />,
+  <circle key="evolve" className="verb-glyph__point" cx={86} cy={10} r={5} />,
+];
+
+export function VerbGlyphs({ visual }: { visual: Dictionary["services"]["visual"] }): ReactElement {
+  return (
+    <Reveal className="section-head__visual">
+      <ul className="verb-list" aria-label={visual.label}>
+        {visual.verbs.map((verb, index) => (
+          <li key={verb.word} className="verb-list__item">
+            <strong className={index === 2 ? "verb-list__word verb-list__word--green" : "verb-list__word"}>
+              {verb.word}
+            </strong>
+            <span className="verb-list__support">{verb.support}</span>
+            <svg className="verb-glyph" viewBox="0 0 92 56" aria-hidden="true" focusable="false">
+              {verbGlyphs[index]}
+              {verbPoints[index]}
+            </svg>
+          </li>
+        ))}
+      </ul>
+    </Reveal>
+  );
+}
+
+export function SectorType({ visual }: { visual: Dictionary["experience"]["visual"] }): ReactElement {
+  return (
+    <Reveal className="section-head__visual">
+      <ul className="sector-list" aria-label={visual.label}>
+        {visual.sectors.map((sector) => (
+          <li key={sector.name} className="sector-list__item">
+            <strong className="sector-list__name">{sector.name}</strong>
+            <span className="sector-list__support">{sector.support}</span>
+          </li>
+        ))}
+      </ul>
+    </Reveal>
+  );
+}
+
+export function AgentDoors({ visual }: { visual: Dictionary["agents"]["visual"] }): ReactElement {
+  return (
+    <Reveal className="section-head__visual">
+      <div className="agent-doors" role="img" aria-label={visual.label}>
+        <div className="agent-doors__row" aria-hidden="true">
+          {visual.doors.map((door) => (
+            <div key={door} className="agent-doors__door">
+              <strong className="agent-doors__name">{door}</strong>
+              <svg className="agent-doors__arch" viewBox="0 0 124 300" focusable="false">
+                <path
+                  className="section-visual__draw agent-doors__line"
+                  d="M6 300 V64 A56 56 0 0 1 118 64 V300"
+                  pathLength={1}
+                />
+                <circle className="verb-glyph__point" cx={62} cy={292} r={7} />
+              </svg>
+            </div>
+          ))}
+        </div>
+        <p className="agent-doors__base" aria-hidden="true">
+          {visual.base}
+        </p>
+        <p className="agent-doors__closing" aria-hidden="true">
+          {visual.closing}
+        </p>
+        <p className="agent-doors__note" aria-hidden="true">
+          {visual.note}
+        </p>
+      </div>
+    </Reveal>
+  );
+}
