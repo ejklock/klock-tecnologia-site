@@ -1,8 +1,8 @@
 export const pt = {
   meta: {
-    title: "Klock Tecnologia | Código antigo. Cuidado novo.",
+    title: "Klock Tecnologia | Sistema em produção precisa de dono.",
     description:
-      "Parceiro sênior de agências: sistema em produção, integrações, segurança, cobertura do dev único e sistema pronto para agentes. Atendemos você ou o seu cliente, conforme o contrato.",
+      "Parceiro sênior de agências no Brasil, nos EUA e na Europa: sistema em produção, integrações, segurança e agentes com controle, conforme o contrato.",
   },
   nav: {
     label: "Navegação principal",
@@ -19,8 +19,8 @@ export const pt = {
     home: "Klock Tecnologia: início",
   },
   hero: {
-    strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA"],
-    title: "Código antigo. Cuidado novo.",
+    strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA · Europa"],
+    title: "Sistema em produção precisa de dono.",
     subtitle:
       "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses: manutenção, segurança e agentes com controle. Atendemos você ou o seu cliente, conforme o contrato.",
     primary: "Chama a Klock",
@@ -37,7 +37,7 @@ export const pt = {
     paragraphs: [
       {
         lead: "Você ou o seu cliente.",
-        text: "Trabalhamos com agências e software houses no Brasil e nos Estados Unidos. Podemos atender você direto ou falar com o seu cliente, do jeito que o contrato estabelecer. Sem surpresa para nenhum dos lados.",
+        text: "Trabalhamos com agências e software houses no Brasil, nos Estados Unidos e na Europa, começando por Portugal, Reino Unido e Holanda. Podemos atender você direto ou falar com o seu cliente, do jeito que o contrato estabelecer. Sem surpresa para nenhum dos lados.",
       },
       {
         lead: "Sistema antigo, sem drama.",
@@ -301,14 +301,14 @@ export const pt = {
   },
   clients: {
     label: "Clientes",
-    strip: "Parceiros e clientes atendidos no Brasil e nos EUA",
-    regions: "BR · US",
+    strip: "Agências e software houses atendidas no Brasil, nos EUA e na Europa",
+    regions: "BR · US · PT · UK · NL",
   },
   about: {
     label: "Sobre",
     title: "Pequena por escolha. Sênior por necessidade.",
     paragraphs: [
-      "A Klock nasceu em 2020, em Cuiabá, e continua pequena por escolha. Trabalhamos com agências e software houses do Brasil e dos Estados Unidos, atendendo a empresa ou o cliente dela, conforme o contrato, cuidando de sistemas antigos que não podem parar e sistemas atuais que precisam continuar evoluindo.",
+      "A Klock nasceu em 2020, em Cuiabá, e continua pequena por escolha. Trabalhamos com agências e software houses do Brasil, dos Estados Unidos e da Europa, começando por Portugal, Reino Unido e Holanda, atendendo a empresa ou o cliente dela, conforme o contrato, cuidando de sistemas em produção que não podem parar e sistemas atuais que precisam continuar evoluindo.",
       "São mais de dez anos de experiência em plataformas web e sistemas distribuídos, com pouca gente e muita responsabilidade. Nenhuma vontade de virar uma fábrica de devs. Sênior por necessidade, direto no trato.",
     ],
   },
@@ -317,7 +317,7 @@ export const pt = {
     name: "Evaldo Klock",
     alt: "Evaldo Klock, fundador da Klock Tecnologia",
     role: "Engenheiro de software sênior",
-    bio: "Mais de 10 anos em plataformas web e sistemas distribuídos com Node.js, NestJS, TypeScript, PHP/Laravel e AWS. Atende clientes no Brasil e nos Estados Unidos e lidera o desenvolvimento do Relent.",
+    bio: "Mais de 10 anos em plataformas web e sistemas distribuídos com Node.js, NestJS, TypeScript, PHP/Laravel e AWS. Atende clientes no Brasil, nos Estados Unidos e na Europa e lidera o desenvolvimento do Relent.",
     links: {
       github: "GitHub",
       linkedin: "LinkedIn",
@@ -333,7 +333,7 @@ export const pt = {
   skipLink: "Pular para o conteúdo",
   footer: {
     label: "Rodapé",
-    tagline: "Código antigo. Cuidado novo. Parceiro de agências e software houses no Brasil e nos EUA.",
+    tagline: "Sistema em produção precisa de dono. Parceiro de agências e software houses no Brasil, nos EUA e na Europa.",
     navigation: "Navegação",
     social: "Redes",
     rights: "Todos os direitos reservados.",

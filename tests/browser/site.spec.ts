@@ -51,7 +51,7 @@ test.describe("locale routing", () => {
 test.describe("home page", () => {
   test("Portuguese home shows services, Relent, clients, founder and contact", async ({ page }) => {
     await page.goto("/pt");
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Código antigo. Cuidado novo.");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Sistema em produção precisa de dono.");
     await expect(
       page.getByRole("heading", { name: "Cuidar, ligar, proteger, evoluir." }),
     ).toBeVisible();
@@ -67,7 +67,7 @@ test.describe("home page", () => {
 
   test("English home is translated", async ({ page }) => {
     await page.goto("/en");
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Old code, new pair of hands.");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("A system in production needs an owner.");
     await expect(
       page.getByRole("heading", { name: "Look after it. Connect it. Protect it. Improve it." }),
     ).toBeVisible();
@@ -480,7 +480,7 @@ test.describe("v2 footer", () => {
   const cases = [
     {
       path: "/pt",
-      tagline: "Manutenção, modernização e segurança proativa de sistemas legados para agências e empresas no Brasil e nos EUA.",
+      tagline: "Sistema em produção precisa de dono. Parceiro de agências e software houses no Brasil, nos EUA e na Europa.",
       label: "Rodapé",
       links: ["Serviços", "Segurança", "Produtos", "↳ Relent", "Open source", "Sobre", "Contato"],
       relent: "/pt/relent",
@@ -488,7 +488,7 @@ test.describe("v2 footer", () => {
     },
     {
       path: "/en/relent",
-      tagline: "Maintenance, modernization and proactive security for legacy systems, for agencies and companies in Brazil and the US.",
+      tagline: "A system in production needs an owner. Partner to agencies and software houses in Brazil, the USA and Europe.",
       label: "Footer",
       links: ["Services", "Security", "Products", "↳ Relent", "Open source", "About", "Contact"],
       relent: "/en/relent",
@@ -536,7 +536,7 @@ test.describe("v2 json-ld", () => {
     email: CONTACT_EMAIL,
     foundingDate: "2020",
     address: { "@type": "PostalAddress", addressLocality: "Cuiabá", addressRegion: "MT", addressCountry: "BR" },
-    areaServed: ["BR", "US"],
+    areaServed: ["BR", "US", "PT", "GB", "NL"],
     knowsAbout: [
       "Node.js",
       "NestJS",
@@ -571,15 +571,15 @@ test.describe("v2 meta", () => {
   const cases = [
     {
       path: "/pt",
-      title: "Klock Tecnologia | Código antigo. Cuidado novo.",
+      title: "Klock Tecnologia | Sistema em produção precisa de dono.",
       description:
-        "Parceiro sênior de agências: sistema em produção, integrações, segurança, cobertura do dev único e sistema pronto para agentes. Atendemos você ou o seu cliente, conforme o contrato.",
+        "Parceiro sênior de agências no Brasil, nos EUA e na Europa: sistema em produção, integrações, segurança e agentes com controle, conforme o contrato.",
     },
     {
       path: "/en",
-      title: "Klock Tecnologia | Old code, new pair of hands.",
+      title: "Klock Tecnologia | A system in production needs an owner.",
       description:
-        "Senior partner behind agencies: production systems, integrations, security, cover for your only developer, and systems ready for agents.",
+        "Senior partner for agencies in Brazil, the US and Europe: production systems, integrations, security and agents under control, as the contract sets out.",
     },
   ];
 
@@ -600,8 +600,8 @@ test.describe("v2 hero", () => {
   const cases = [
     {
       locale: "pt",
-      strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA"],
-      title: "Código antigo. Cuidado novo.",
+      strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA · Europa"],
+      title: "Sistema em produção precisa de dono.",
       subtitle:
         "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses: manutenção, segurança e agentes com controle. Atendemos você ou o seu cliente, conforme o contrato.",
       primary: "Chama a Klock",
@@ -610,8 +610,8 @@ test.describe("v2 hero", () => {
     },
     {
       locale: "en",
-      strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA"],
-      title: "Old code, new pair of hands.",
+      strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA · Europe"],
+      title: "A system in production needs an owner.",
       subtitle:
         "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control. We work with you or your client, as the contract sets out.",
       primary: "Call Klock",
@@ -1010,15 +1010,15 @@ test.describe("v2 clients", () => {
   ];
 
   for (const { locale, label, strip } of [
-    { locale: "pt", label: "Clientes", strip: "Clientes atendidos direto ou com times alocados" },
-    { locale: "en", label: "Clients", strip: "Clients served directly or through embedded teams" },
+    { locale: "pt", label: "Clientes", strip: "Agências e software houses atendidas no Brasil, nos EUA e na Europa" },
+    { locale: "en", label: "Clients", strip: "Agencies and software houses served in Brazil, the USA and Europe" },
   ]) {
     test(`v2 clients on /${locale}: six greyscale logo links`, async ({ page }) => {
       await page.setViewportSize({ width: 1440, height: 900 });
       await page.goto(`/${locale}`);
       const clients = page.getByRole("region", { name: label });
       await expect(clients.getByText(strip, { exact: true })).toBeVisible();
-      await expect(clients.getByText("BR · US", { exact: true })).toBeVisible();
+      await expect(clients.getByText("BR · US · PT · UK · NL", { exact: true })).toBeVisible();
       await expect(clients.getByRole("heading")).toHaveCount(0);
 
       const links = clients.getByRole("link");
@@ -1348,7 +1348,7 @@ test.describe("v2 not found", () => {
 test.describe("v2 llms", () => {
   const SITE = "https://www.klocktecnologia.com";
   const description =
-    "Senior partner behind agencies: production systems, integrations, security, cover for your only developer, and systems ready for agents.";
+    "Senior partner for agencies in Brazil, the US and Europe: production systems, integrations, security and agents under control, as the contract sets out.";
   const repos = [
     "living-docs-skill",
     "claude-code-mode",
@@ -1428,7 +1428,7 @@ test.describe("direction D motion", () => {
       .locator("#hero .slogan")
       .evaluate((el) => getComputedStyle(el).fontFamily);
     expect(family).toContain("Inter Tight");
-    await expect(page.getByRole("heading", { level: 1, name: "Código antigo. Cuidado novo." })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1, name: "Sistema em produção precisa de dono." })).toBeVisible();
 
     const situations = page.locator("#use-cases");
     // 3 situation cards plus the aria-hidden loop copy for the drift.
@@ -1463,7 +1463,7 @@ test.describe("direction D motion", () => {
   test("reduced motion keeps content visible", async ({ page }) => {
     await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto("/en");
-    await expect(page.getByRole("heading", { level: 1, name: "Old code, new pair of hands." })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1, name: "A system in production needs an owner." })).toBeVisible();
     await expect(page.locator("#services .prose__paragraph").first()).toBeVisible();
     const track = page.locator("#testimonials .card-slider__track");
     await track.scrollIntoViewIfNeeded();
