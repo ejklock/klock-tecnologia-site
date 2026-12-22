@@ -2,9 +2,9 @@ import type { Dictionary } from "./pt";
 
 export const en: Dictionary = {
   meta: {
-    title: "Klock Tecnologia | Old code, new pair of hands.",
+    title: "Klock Tecnologia | A system in production needs an owner.",
     description:
-      "Senior partner for agencies: production systems, integrations, security, cover for your only developer, and systems ready for agents. We work with you or your client, as the contract sets out.",
+      "Senior partner for agencies in Brazil, the US and Europe: production systems, integrations, security and agents under control, as the contract sets out.",
   },
   nav: {
     label: "Main navigation",
@@ -21,8 +21,8 @@ export const en: Dictionary = {
     home: "Klock Tecnologia: home",
   },
   hero: {
-    strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA"],
-    title: "Old code, new pair of hands.",
+    strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA · Europe"],
+    title: "A system in production needs an owner.",
     subtitle:
       "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control. We work with you or your client, as the contract sets out.",
     primary: "Call Klock",
@@ -39,7 +39,7 @@ export const en: Dictionary = {
     paragraphs: [
       {
         lead: "You or your client.",
-        text: "We work with agencies and software houses in Brazil and the United States. We can deal with you directly or talk to your client, whichever way the contract sets out. No surprises on either side.",
+        text: "We work with agencies and software houses in Brazil, the United States and Europe, starting with Portugal, the United Kingdom and the Netherlands. We can deal with you directly or talk to your client, whichever way the contract sets out. No surprises on either side.",
       },
       {
         lead: "Old system, no drama.",
@@ -303,14 +303,14 @@ export const en: Dictionary = {
   },
   clients: {
     label: "Clients",
-    strip: "Partners and clients served in Brazil and the USA",
-    regions: "BR · US",
+    strip: "Agencies and software houses served in Brazil, the USA and Europe",
+    regions: "BR · US · PT · UK · NL",
   },
   about: {
     label: "About",
     title: "Small by choice. Senior by necessity.",
     paragraphs: [
-      "Klock started in 2020 in Cuiabá, Brazil, and stays small by choice. We work with agencies and software houses in Brazil and the United States, serving the company or its client as the contract sets out, looking after old systems that cannot stop, and current ones that need to keep moving.",
+      "Klock started in 2020 in Cuiabá, Brazil, and stays small by choice. We work with agencies and software houses in Brazil, the United States and Europe, starting with Portugal, the United Kingdom and the Netherlands, serving the company or its client as the contract sets out, looking after systems in production that cannot stop, and current ones that need to keep moving.",
       "More than ten years of experience with web platforms and distributed systems, few people and heavy responsibility. No ambition to become a developer factory. Senior by necessity, straight in how we deal.",
     ],
   },
@@ -319,7 +319,7 @@ export const en: Dictionary = {
     name: "Evaldo Klock",
     alt: "Evaldo Klock, founder of Klock Tecnologia",
     role: "Senior software engineer",
-    bio: "10+ years building web platforms and distributed systems with Node.js, NestJS, TypeScript, PHP/Laravel and AWS. Works with clients in Brazil and the United States and leads the development of Relent.",
+    bio: "10+ years building web platforms and distributed systems with Node.js, NestJS, TypeScript, PHP/Laravel and AWS. Works with clients in Brazil, the United States and Europe and leads the development of Relent.",
     links: {
       github: "GitHub",
       linkedin: "LinkedIn",
@@ -335,7 +335,7 @@ export const en: Dictionary = {
   skipLink: "Skip to content",
   footer: {
     label: "Footer",
-    tagline: "Old code, new pair of hands. Partner to agencies and software houses in Brazil and the USA.",
+    tagline: "A system in production needs an owner. Partner to agencies and software houses in Brazil, the USA and Europe.",
     navigation: "Navigation",
     social: "Social",
     rights: "All rights reserved.",

@@ -27,7 +27,7 @@ export const professionalServiceSchema = {
   email: CONTACT_EMAIL,
   foundingDate: "2020",
   address: { "@type": "PostalAddress", addressLocality: "Cuiabá", addressRegion: "MT", addressCountry: "BR" },
-  areaServed: ["BR", "US"],
+  areaServed: ["BR", "US", "PT", "GB", "NL"],
   knowsAbout: [
     "Node.js",
     "NestJS",
