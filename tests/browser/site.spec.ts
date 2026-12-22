@@ -1431,7 +1431,10 @@ test.describe("v2 llms", () => {
     const home = await (await request.get("/en")).text();
     await request.dispose();
 
-    expect(body.startsWith(`# Klock Tecnologia\n\n> ${description}`)).toBe(true);
+    expect(body.startsWith(`# Klock Tecnologia\n\n> A system in production needs an owner.\n\n> ${description}`)).toBe(true);
+    expect(body).toContain(
+      "[See the recommendations on LinkedIn](https://www.linkedin.com/in/ejklock/details/recommendations/)",
+    );
 
     expect(body).toContain(
       "Use your own key. You choose the model and pay the provider directly. No middleman on your AI bill.",
