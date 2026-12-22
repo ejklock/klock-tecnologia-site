@@ -22,7 +22,7 @@ export const pt = {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA · Europa"],
     title: "Sistema em produção precisa de dono.",
     subtitle:
-      "Manutenção, modernização gradual e segurança para agências e software houses, no Brasil, nos Estados Unidos e na Europa. Cobertura do dev único e contrato fracional, sem parar a operação. Atendemos você ou o seu cliente, conforme o contrato.",
+      "Manutenção, modernização aos poucos e segurança para agências e software houses no Brasil, nos Estados Unidos e na Europa. A gente cobre o dev único nas férias e entra na medida do mês, sem travar o sistema. Atendemos você ou o seu cliente, do jeito que ficar combinado em contrato.",
     map: {
       label:
         "Presença da Klock: base em Cuiabá, Brasil, atendendo Estados Unidos, Portugal, Reino Unido e Holanda.",
@@ -60,8 +60,8 @@ export const pt = {
         text: "Trabalhamos com agências e software houses no Brasil, nos Estados Unidos e na Europa, começando por Portugal, Reino Unido e Holanda. Podemos atender você direto ou falar com o seu cliente, do jeito que o contrato estabelecer. Sem surpresa para nenhum dos lados.",
       },
       {
-        lead: "Sistema em produção, sem drama.",
-        text: "Entramos no código que já existe, seja PHP, Laravel, CodeIgniter, Node ou React/Next. Entendemos o que ele faz e melhoramos em passos pequenos, com teste e caminho de volta. Sem propor reescrever tudo só porque ficaria mais bonito. E a segurança vem antes do susto: acompanhamos as correções críticas de PHP e Node, conferimos o fato, corrigimos e provamos. Quando uma versão antiga fica sem correção oficial, tratamos o risco caso a caso. Não fingimos que ele sumiu.",
+        lead: "Sistema rodando, sem novela.",
+        text: "Entramos no código que já existe, seja PHP, Laravel, CodeIgniter, Node ou React/Next. Entendemos o que ele faz e mexemos pouco de cada vez, com teste e volta fácil se der errado. Sem propor reescrever tudo só porque ficaria mais bonito. E a segurança vem antes do susto: acompanhamos as correções críticas de PHP e Node, conferimos o fato, corrigimos e provamos. Quando uma versão antiga fica sem correção oficial, tratamos o risco caso a caso. Não fingimos que ele sumiu.",
       },
       {
         lead: "IA ajuda. Quem decide é gente.",
@@ -91,35 +91,45 @@ export const pt = {
     paragraphs: [
       {
         lead: "“Nosso único dev vai tirar férias.”",
-        text: "Cobrimos a ausência para ele descansar de verdade: correção urgente, dúvida do cliente e sistema no ar, sem transformar férias em plantão disfarçado. O mesmo vale para licença e sobrecarga. E quando o problema é só um mês apertado, sem espaço para contratar, o reforço sênior entra pelo tamanho do mês e o contrato diminui quando acalma.",
+        text: "Cobrimos a ausência para ele descansar de verdade: correção urgente, dúvida do cliente e sistema no ar, sem transformar férias em plantão disfarçado. O mesmo vale para licença e sobrecarga. E quando o problema é só um mês apertado, sem espaço para contratar, o reforço sênior entra na medida do mês e o contrato diminui quando acalma.",
       },
       {
         lead: "“Saiu uma falha crítica. E agora?”",
         text: "Conferimos se o seu sistema está mesmo exposto, corrigimos, testamos e deixamos registrado o que foi feito. PHP, Node e as bibliotecas do projeto na mesma rotina, sem alarmismo e sem deixar para depois. Também é assim quando vocês assumem um sistema que não conhecem: lemos o código, mapeamos o que importa e começamos pelo que dói. Trocar de time não precisa significar trocar de problema.",
       },
       {
-        lead: "“É na ligação que quebra.”",
-        text: "Quase sempre é. Integração com outro sistema, serviço externo ou programa instalado no cliente: achamos onde a conversa falha e deixamos ela mais confiável. Vale também para o portal institucional que precisa continuar no ar, com ou sem CMS: correção, segurança e velocidade sem derrubar o que o público já usa.",
+        lead: "“É na integração que quebra.”",
+        text: "Quase sempre é. Integração com outro sistema, serviço externo ou programa instalado no cliente: a gente acha onde a conversa falha e faz ela parar de falhar. Vale também para o portal institucional que precisa continuar no ar, com ou sem CMS: correção, segurança e velocidade sem derrubar o que o público já usa.",
       },
     ],
   },
   services: {
+    visual: {
+      label:
+        "Os quatro verbos do trabalho: cuidar do que já roda, ligar sem derrubar o resto, proteger antes do susto e evoluir sem tirar do ar.",
+      verbs: [
+        { word: "cuidar", support: "do que já roda" },
+        { word: "ligar", support: "sem derrubar o resto" },
+        { word: "proteger", support: "antes do susto" },
+        { word: "evoluir", support: "sem tirar do ar" },
+      ],
+    },
     label: "O que fazemos",
     title: "Cuidar, ligar, proteger, evoluir.",
     intro:
-      "Quase todo sistema em produção tem o mesmo conjunto de problemas: algo quebra, algo não conversa, algo ficou inseguro e ninguém tem tempo. A gente cuida dessas quatro frentes.",
+      "Sistema que já está rodando costuma dar os mesmos problemas: quebra, não conversa com o resto, abre brecha de segurança. E ninguém tem tempo sobrando. É disso que a gente cuida.",
     paragraphs: [
       {
-        lead: "Cuidar do que já está no ar.",
-        text: "Correção de erro, atualização de versão e de bibliotecas, testes e melhorias pequenas, em Laravel, PHP e CodeIgniter, Node e NestJS, React e Next. O sistema continua trabalhando enquanto melhora, e evolui por partes: reescrever do zero só quando fizer sentido, com o motivo explicado em português claro. Publicar também faz parte do cuidado. Docker e publicação automática bem mantidos, o mesmo caminho do código ao ar, toda vez. Menos ritual manual, menos surpresa na sexta-feira.",
+        lead: "Cuidar do que já roda.",
+        text: "Correção de erro, atualização de versão e de bibliotecas, testes e melhorias pequenas, em Laravel, PHP e CodeIgniter, Node e NestJS, React e Next. O sistema continua trabalhando enquanto melhora, e evolui por partes: reescrever do zero só quando fizer sentido, com o motivo explicado em português claro. Subir para produção também faz parte do cuidado. Docker e deploy automático bem mantidos, o mesmo caminho do código ao ar, toda vez. Menos ritual manual, menos surpresa na sexta-feira.",
       },
       {
-        lead: "Ligar sem quebrar.",
+        lead: "Ligar sem derrubar o resto.",
         text: "Integrações entre sistemas, APIs, GraphQL, filas de mensagens como RabbitMQ e programas desktop instalados no cliente. O risco costuma morar na conversa entre as partes, não dentro de cada uma. É lá que olhamos primeiro, e é lá que deixamos registro, limite e caminho de volta.",
       },
       {
-        lead: "Proteger antes do incidente.",
-        text: "Correção de falhas, leitura honesta do risco e relatório claro do que foi achado e do que foi feito. Antes do prejuízo, não depois. Segurança aqui não é um projeto com data para acabar: é rotina, enquanto o sistema estiver no ar.",
+        lead: "Proteger antes do susto.",
+        text: "Corrigimos as falhas, dizemos o risco como ele é e entregamos um relatório claro do que foi achado e do que foi feito. Antes do prejuízo, não depois. Segurança aqui não é um projeto com data para acabar: é rotina, enquanto o sistema estiver no ar.",
       },
       {
         lead: "Cobrir quem não pode parar.",
@@ -128,13 +138,21 @@ export const pt = {
     ],
   },
   agents: {
-    label: "Pronto para agentes",
-    title: "Seu sistema, pronto para agentes.",
+    visual: {
+      label:
+        "Portas de entrada do agente em arco, CLI, MCP e API, sobre a linha do sistema que já roda, com regra clara do que pode fazer.",
+      doors: ["CLI", "MCP", "API"],
+      base: "o sistema que já roda",
+      closing: "o que pode, até onde, e o registro",
+      note: "Se surgir outra porta, ela segue a mesma regra.",
+    },
+    label: "Agentes, com controle",
+    title: "Agente entra pela porta. Não pela janela.",
     intro:
-      "Não precisa ter anos de estrada. Qualquer aplicação em uso, atual, em produção, com gente dependendo dela, pode ficar pronta para agentes. E agente de IA não precisa da chave da casa inteira: API limpa, uma CLI quando faz sentido e servidor MCP com permissão, limite e registro de tudo o que foi feito.",
+      "Não precisa ser sistema velho. Se está rodando e tem gente dependendo dele, dá para preparar para agente. E agente não precisa da chave mestra: API bem feita, CLI quando ajuda e MCP com regra clara do que pode fazer, até onde pode e registro de tudo.",
     paragraphs: [
       {
-        lead: "Agente sem a chave da casa inteira.",
+        lead: "Sem a chave mestra.",
         text: "O agente consulta pedidos, tarefas e status por uma porta feita para isso, sem fuçar o banco e sem senha compartilhada em arquivo esquecido. Quando precisa agir, como abrir um chamado, atualizar uma tarefa ou lançar uma hora, age dentro do limite combinado, e cada ação fica registrada para você conferir depois. O repetitivo ele prepara; o que importa, uma pessoa aprova antes. E a documentação acompanha: viva, no formato que o agente lê sem adivinhar, dizendo o que o sistema faz, onde mexer e o que não tocar.",
       },
       {
@@ -173,11 +191,11 @@ export const pt = {
     label: "Segurança",
     title: "Depois não é plano.",
     intro:
-      "Falha crítica não espera a sprint. Acompanhamos os avisos de PHP, Node e das bibliotecas do projeto, conferimos o que é fato e corrigimos com teste antes de publicar.",
+      "Falha crítica não espera a sprint. Acompanhamos os avisos de PHP, Node e das bibliotecas do projeto, a gente confere o que é verdade e corrige com teste antes de subir.",
     paragraphs: [
       {
         lead: "Conferir antes de assustar.",
-        text: "Nem todo aviso vira emergência, e nem toda emergência aparece no aviso. Lemos a fonte oficial, vemos se o seu sistema está de fato exposto e só então mexemos. Fato conferido primeiro; alarme, só se merecer.",
+        text: "Nem todo aviso vira emergência, e nem toda emergência aparece no aviso. Lemos a fonte oficial, vemos se o seu sistema está de fato exposto e só então mexemos. Primeiro confere. Alarme só quando é sério.",
       },
       {
         lead: "Corrigir e provar.",
@@ -252,22 +270,34 @@ export const pt = {
     },
   },
   experience: {
+    visual: {
+      label:
+        "Setores dos cases em letra grande: marca global de esporte, empresa de self-storage, programa de fidelidade, integração com o desktop e portais institucionais. Nome de cliente, nunca.",
+      note: "Setor em letra grande. Nome de cliente, nunca.",
+      sectors: [
+        { name: "marca global de esporte", support: "por uma consultoria americana" },
+        { name: "empresa de self-storage", support: "Estados Unidos" },
+        { name: "programa de fidelidade", support: "Brasil" },
+        { name: "integração com o desktop", support: "Brasil" },
+        { name: "portais institucionais", support: "Brasil" },
+      ],
+    },
     label: "Cases",
-    title: "Trabalho real.",
+    title: "Trabalho de verdade.",
     intro:
-      "Alguns trabalhos recentes, descritos pelo tipo de sistema, pelo problema e pelo que foi feito. Já diz bastante.",
+      "Trabalhos recentes, contados pelo tipo de sistema e pelo problema resolvido.",
     paragraphs: [
       {
-        lead: "Marca esportiva global e self-storage americano.",
-        text: "Numa plataforma de marca esportiva global, atendida via consultoria americana, fazemos a manutenção contínua de um sistema Laravel e Next.js em produção: bibliotecas atualizadas, falhas de segurança corrigidas e blocos de conteúdo evoluindo sem tirar a plataforma do ar. Para uma empresa americana de self-storage, assumimos o site e o painel em Laravel e React no meio de uma troca de time, com regras complexas e várias integrações. A operação continuou. As entregas não perderam ritmo.",
+        lead: "Marca global de esporte e self-storage nos Estados Unidos.",
+        text: "Numa plataforma de marca global de esporte, por uma consultoria americana, fazemos a manutenção contínua de um sistema Laravel e Next.js que já roda: bibliotecas atualizadas, falhas de segurança corrigidas e páginas mudando sem tirar a plataforma do ar. Para uma empresa americana de self-storage, assumimos o site e a área administrativa em Laravel e React no meio de uma troca de time, com regras complexas e várias integrações. O sistema não parou e as entregas seguiram no ritmo.",
       },
       {
-        lead: "Clube de fidelidade e sistema ligado ao desktop.",
-        text: "Num clube de fidelidade de um grande grupo brasileiro, evoluímos uma plataforma em produção feita de serviços em NestJS conversando por GraphQL, REST e fila RabbitMQ, com React na frente. Em outro cliente, um sistema PHP em produção, em CodeIgniter, muito apoiado no banco de dados e em integrações críticas: melhoramos a ligação com o QuickBooks Desktop instalado no cliente e seguimos cuidando do conjunto.",
+        lead: "Programa de fidelidade e integração com o desktop.",
+        text: "Num programa de fidelidade de um grande grupo brasileiro, evoluímos uma plataforma que já roda, feita de serviços em NestJS conversando por GraphQL, REST e fila RabbitMQ, com React na frente. Em outro cliente, um sistema PHP que já roda, em CodeIgniter, com o banco de dados no centro e integrações críticas: melhoramos a integração com o QuickBooks Desktop instalado no cliente e seguimos cuidando do conjunto.",
       },
       {
         lead: "Portais que precisam ficar no ar.",
-        text: "Também cuidamos de portais institucionais em produção, com ou sem CMS. Segurança, velocidade, integrações e a evolução do que o público vê, mês após mês, sem transformar cada ajuste num evento.",
+        text: "Também cuidamos de portais institucionais que já estão no ar, com ou sem CMS. Segurança, velocidade, integrações e a evolução do que o público vê, mês após mês, sem transformar cada ajuste num evento.",
       },
     ],
   },
@@ -317,9 +347,9 @@ export const pt = {
   },
   audit: {
     label: "Comece pequeno",
-    title: "Primeiro, uma leitura honesta do sistema.",
-    text: "Olhamos o código, as integrações e os riscos de segurança e devolvemos um relatório curto: o que preocupa, o que pode esperar e por onde começar. Você decide o resto com o relatório na mão.",
-    cta: "Pedir a leitura do sistema",
+    title: "Primeiro a gente lê o sistema e te conta como ele está.",
+    text: "A gente olha o código, as integrações e onde a segurança está exposta, e te entrega um relatório curto: o que preocupa, o que pode esperar e por onde começar. A decisão é sua, com o relatório na mão.",
+    cta: "Quero a leitura do sistema",
     ctaSubject: "Leitura técnica e de segurança",
   },
   process: {
@@ -328,7 +358,7 @@ export const pt = {
     paragraphs: [
       {
         lead: "Você fala com quem faz.",
-        text: "Sem camada de atendimento no meio: quem ouve o problema é quem abre o código. O combinado vai por escrito antes de começar: escopo, tamanho do mês e preço. Se o mês mudar, o contrato muda junto, também por escrito, sem letra miúda.",
+        text: "Sem intermediário no meio: quem ouve o problema é quem abre o código. O combinado vai por escrito antes de começar: escopo, quantas horas por mês e preço. Se o mês mudar, o contrato muda junto, também por escrito, sem letra miúda.",
       },
       {
         lead: "Entrega que dá para conferir.",
@@ -362,8 +392,9 @@ export const pt = {
   },
   contact: {
     label: "Contato",
-    title: "Conte onde está doendo.",
-    text: "Respondemos em até 1 dia útil, em português ou inglês.",
+    title: "Conta pra gente onde dói.",
+    text: "A gente responde em até um dia útil, em português ou em inglês.",
+    signature: "Adoramos resolver problema.",
     clocks: { saoPaulo: "SÃO PAULO", newYork: "NOVA YORK", portland: "PORTLAND", lisbon: "LISBOA" },
   },
   skipLink: "Pular para o conteúdo",

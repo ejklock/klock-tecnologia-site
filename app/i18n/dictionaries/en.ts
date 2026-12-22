@@ -24,7 +24,7 @@ export const en: Dictionary = {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA · Europe"],
     title: "A system in production needs an owner.",
     subtitle:
-      "Maintenance, gradual modernization and security for agencies and software houses, in Brazil, the United States and Europe. Cover for the lone developer and a fractional contract that flexes with the month, without stopping the operation. We work with you or your client, as the contract sets out.",
+      "Maintenance, gradual modernization and security for agencies and software houses in Brazil, the United States and Europe. Backup when your only developer is away, senior help sized to the month, and the system keeps running. We work with you or your client, on the terms agreed in the contract.",
     map: {
       label:
         "Klock presence: based in Cuiabá, Brazil, serving the United States, Portugal, the United Kingdom and the Netherlands.",
@@ -35,7 +35,7 @@ export const en: Dictionary = {
       unitedKingdom: "United Kingdom",
       netherlands: "Netherlands",
     },
-    primary: "Call Klock",
+    primary: "Talk to Klock",
     primarySubject: "Production system: intro",
     secondary: "See how we help",
     now: "Now",
@@ -62,8 +62,8 @@ export const en: Dictionary = {
         text: "We work with agencies and software houses in Brazil, the United States and Europe, starting with Portugal, the United Kingdom and the Netherlands. We can deal with you directly or talk to your client, whichever way the contract sets out. No surprises on either side.",
       },
       {
-        lead: "System in production, no drama.",
-        text: "We start from the code that exists, be it PHP, Laravel, CodeIgniter, Node or React/Next. We learn what it does and improve it in small steps, with tests and a way back. No proposal to rewrite everything just because it would look nicer. Security comes before the scare, too: we follow critical PHP and Node fixes, check the facts, patch and prove it. When an old version no longer gets an official fix, we treat the risk case by case instead of pretending it went away.",
+        lead: "Live systems, handled calmly.",
+        text: "We start from the code that exists, be it PHP, Laravel, CodeIgniter, Node or React/Next. We learn what it does and change it a little at a time, tested, with an easy rollback. No proposal to rewrite everything just because it would look nicer. Security comes before the scare, too: we follow critical PHP and Node fixes, check the facts, patch and prove it. When an old version no longer gets an official fix, we treat the risk case by case instead of pretending it went away.",
       },
       {
         lead: "AI helps. Humans decide.",
@@ -101,27 +101,37 @@ export const en: Dictionary = {
       },
       {
         lead: "“It breaks where systems meet.”",
-        text: "It usually does. Another system, an outside service or software installed at the client: we find where the conversation fails and make it hold. The same goes for the institutional portal that has to stay up, with or without a content panel: fixes, security and speed without taking down what the public already uses.",
+        text: "It usually does. Another system, an outside service or desktop software on the client's machines: we find where the connection fails and make it reliable. The same goes for the institutional portal that has to stay up, with or without a CMS: fixes, security and speed without taking down what the public already uses.",
       },
     ],
   },
   services: {
+    visual: {
+      label:
+        "The four verbs of the work: look after what is already running, connect it without taking the rest down, protect it before it hurts, and keep it moving without downtime.",
+      verbs: [
+        { word: "look after it", support: "what is already running" },
+        { word: "connect it", support: "without taking the rest down" },
+        { word: "protect it", support: "before it hurts" },
+        { word: "keep it moving", support: "without downtime" },
+      ],
+    },
     label: "What we do",
-    title: "Look after it. Connect it. Protect it. Improve it.",
+    title: "Look after it. Connect it. Protect it. Keep it moving.",
     intro:
-      "Most systems in production share the same four problems: something breaks, something won't talk, something went unsafe and nobody has time. Those are the four fronts we cover.",
+      "Most live systems run into the same trouble: something breaks, something won't talk to the rest, something's exposed, and nobody has time. That's the work we take on.",
     paragraphs: [
       {
-        lead: "Care for what is already live.",
+        lead: "Look after what is already running.",
         text: "Bug fixes, version and library updates, tests and small improvements across Laravel, PHP and CodeIgniter, Node and NestJS, React and Next. The system keeps working while it gets better, and it improves in parts: a full rewrite only when it truly makes sense, with the reason explained in plain English. Shipping is part of the care. Docker and automated publishing properly kept, the same path from code to live, every time. Less manual ritual, fewer Friday surprises.",
       },
       {
-        lead: "Connect it without breaking it.",
+        lead: "Connect it without taking the rest down.",
         text: "Integrations between systems, APIs, GraphQL, message queues such as RabbitMQ and desktop software installed at the client. Risk usually lives in the conversation between the parts, not inside each one. That is where we look first, and where we leave a record, a limit and a way back.",
       },
       {
-        lead: "Protect it before the incident.",
-        text: "Flaws fixed, risk read honestly and a clear report of what was found and what was done. Before the bill, not after it. Security here is not a project with an end date. It is routine, for as long as the system is live.",
+        lead: "Protect it before it hurts.",
+        text: "We fix the flaws, tell you plainly how bad the risk is, and report clearly what we found and what we did. Before it costs you, not after. Security here is not a project with an end date. It is routine, for as long as the system is live.",
       },
       {
         lead: "Cover the person who cannot stop.",
@@ -130,13 +140,21 @@ export const en: Dictionary = {
     ],
   },
   agents: {
-    label: "Ready for agents",
-    title: "Your system, ready for agents.",
+    visual: {
+      label:
+        "Arched doors for the agent, CLI, MCP and API, standing on the line of the system already running, with clear limits and a full audit trail.",
+      doors: ["CLI", "MCP", "API"],
+      base: "the system already running",
+      closing: "clear limits, and a full audit trail",
+      note: "Whatever door comes next follows the same rule.",
+    },
+    label: "Agents, under control",
+    title: "Agents use the door. Not the window.",
     intro:
-      "It does not need years behind it. Any application in use, current, in production, with people depending on it, can be made ready for agents. And an AI agent does not need the keys to the whole house: a clean API, a CLI where it makes sense, and an MCP server with permissions, limits and a record of everything done.",
+      "It doesn't have to be old. If people rely on it today, it can be opened up to agents. And an agent doesn't need the keys to the kingdom: a tidy API, a CLI where it helps, and an MCP server with clear limits and a full audit trail.",
     paragraphs: [
       {
-        lead: "An agent without the keys to the whole house.",
+        lead: "No master key.",
         text: "The agent reads orders, tasks and status through a door built for it, without digging in the database or using a shared password from a forgotten file. When it needs to act, such as opening a ticket, updating a task or logging time, it acts inside the agreed limit, and every action is recorded for you to check later. The repetitive part it prepares; the part that matters, a person approves first. The documentation keeps up, too: alive, in a shape agents can read without guessing, saying what the system does, where to touch and what to leave alone.",
       },
       {
@@ -175,11 +193,11 @@ export const en: Dictionary = {
     label: "Security",
     title: "Later is not a plan.",
     intro:
-      "A critical flaw does not wait for the next sprint. We follow PHP, Node and library advisories, check what is fact and patch with tests before anything ships.",
+      "A critical flaw does not wait for the next sprint. We follow PHP, Node and library advisories, verify what's real, patch it, test it, then ship.",
     paragraphs: [
       {
         lead: "Check before alarming anyone.",
-        text: "Not every advisory is an emergency, and not every emergency arrives as an advisory. We read the official source, see whether your system is actually exposed, and only then touch it. Facts checked first; alarm only when it is earned.",
+        text: "Not every advisory is an emergency, and not every emergency arrives as an advisory. We read the official source, see whether your system is actually exposed, and only then touch it. Verify first. Raise the alarm only when it's warranted.",
       },
       {
         lead: "Patch it, then prove it.",
@@ -254,22 +272,34 @@ export const en: Dictionary = {
     },
   },
   experience: {
+    visual: {
+      label:
+        "Case sectors in large type: a global sports brand, a self-storage company, a loyalty program, a desktop integration and institutional portals. Client names, never.",
+      note: "The sector in large type. Client names, never.",
+      sectors: [
+        { name: "global sports brand", support: "through a US consultancy" },
+        { name: "self-storage company", support: "in the United States" },
+        { name: "loyalty program", support: "Brazil" },
+        { name: "desktop integration", support: "Brazil" },
+        { name: "institutional portals", support: "Brazil" },
+      ],
+    },
     label: "Cases",
     title: "Real work.",
     intro:
-      "Recent work, described by the kind of system, the problem and what was done. It says enough on its own.",
+      "Recent work, told by the kind of system and the problem we solved. That tells you most of what you need.",
     paragraphs: [
       {
-        lead: "A global athletic brand and US self-storage.",
-        text: "For a global athletic brand platform, served through a US consultancy, we maintain a live Laravel and Next.js system: libraries updated, security flaws fixed and content blocks improving without taking the platform down. For a US self-storage company, we took over the Laravel and React website and content panel in the middle of a team change, complex rules and several integrations included. Operations held. Delivery kept its pace.",
+        lead: "A global sports brand and US self-storage.",
+        text: "For a global sports brand platform, working through a US consultancy, we maintain a live Laravel and Next.js system: libraries updated, security flaws fixed and content shipping without downtime. For a US self-storage company, we took over the Laravel and React site and admin in the middle of a team change, complex rules and several integrations included. Nothing stopped, and delivery kept moving.",
       },
       {
-        lead: "A loyalty club and a system tied to the desktop.",
-        text: "For a loyalty club belonging to a large Brazilian group, we improve a production platform of NestJS services talking over GraphQL, REST and a RabbitMQ queue, with React out front. Elsewhere, a PHP system in production, built on CodeIgniter leans hard on its database and on critical integrations; we improved its link to the QuickBooks Desktop installed at the client and keep looking after the whole thing.",
+        lead: "A loyalty program and a desktop integration.",
+        text: "For a loyalty program run by a large Brazilian group, we keep improving a live platform of NestJS services talking over GraphQL, REST and a RabbitMQ queue, with React out front. Elsewhere, a live PHP system built on CodeIgniter, with the database at the center of everything and critical integrations to match; we improved its link to the QuickBooks Desktop installed at the client and keep looking after the whole thing.",
       },
       {
         lead: "Portals that have to stay up.",
-        text: "We also look after institutional portals in production, with or without a content panel. Security, speed, integrations and steady improvement of what the public sees, month after month, without turning every adjustment into an event.",
+        text: "We also look after live institutional portals, with or without a CMS. Security, speed, integrations and steady improvement of what the public sees, month after month, without turning every adjustment into an event.",
       },
     ],
   },
@@ -319,22 +349,22 @@ export const en: Dictionary = {
   },
   audit: {
     label: "Start small",
-    title: "First, an honest read of the system.",
-    text: "We look at the code, the integrations and the security risks, then hand back a short report: what worries us, what can wait and where to start. You decide the rest with the paper in hand.",
-    cta: "Ask for the system read",
-    ctaSubject: "Technical and security read",
+    title: "Start with a straight read on your system.",
+    text: "We look at the code, the integrations and where security is exposed, then hand back a short report: what worries us, what can wait and where to start. Then you decide, report in hand.",
+    cta: "Request a system review",
+    ctaSubject: "System review request",
   },
   process: {
     label: "How we work",
     title: "Direct talk. Written deal. Delivered in parts.",
     paragraphs: [
       {
-        lead: "You talk to who does it.",
-        text: "No account layer in between: whoever hears the problem is who opens the code. The deal goes in writing before anything starts: scope, size of the month and price. If the month changes, the contract changes with it, also in writing, no fine print.",
+        lead: "You talk to the person doing the work.",
+        text: "No account managers in the middle. The person who hears the problem opens the code. The deal goes in writing before anything starts: scope, hours and price. If the month changes, the contract changes with it, also in writing, no fine print.",
       },
       {
         lead: "Work you can check.",
-        text: "We deliver in small parts, with tests and a written record of what changed in each one. You know what went in, why it went in and how to go back if you need to. No black box at month end.",
+        text: "We deliver in small parts, with tests and a written record of what changed in each one. You know what went in, why it went in and how to go back if you need to. No black box when the invoice arrives.",
       },
     ],
   },
@@ -366,6 +396,7 @@ export const en: Dictionary = {
     label: "Contact",
     title: "Tell us where it hurts.",
     text: "We reply within one business day, in English or Portuguese.",
+    signature: "We enjoy a good problem.",
     clocks: { saoPaulo: "SÃO PAULO", newYork: "NEW YORK", portland: "PORTLAND", lisbon: "LISBON" },
   },
   skipLink: "Skip to content",
