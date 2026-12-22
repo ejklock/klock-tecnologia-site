@@ -10,6 +10,7 @@ import { LiveClocks } from "../components/home/live-clocks";
 import { OpenSource } from "../components/home/open-source";
 import { Products } from "../components/home/products";
 import { Security } from "../components/home/security";
+import { ContractCurve } from "../components/home/section-visuals";
 import { Testimonials } from "../components/home/testimonials";
 import { Prose } from "../components/prose";
 import { Slogan } from "../components/motion";
@@ -40,9 +41,12 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <section id="why-klock" className="band">
         <div className="container">
           <SectionLabel index="01">{t.moat.label}</SectionLabel>
-          <div className="section-head">
-            <Slogan text={t.moat.title} className="section-heading" />
-            <p className="section-head__intro">{t.moat.intro}</p>
+          <div className="section-head section-head--visual">
+            <div>
+              <Slogan text={t.moat.title} className="section-heading" />
+              <p className="section-head__intro">{t.moat.intro}</p>
+            </div>
+            <ContractCurve visual={t.moat.visual} />
           </div>
           <Prose paragraphs={t.moat.paragraphs} />
         </div>
@@ -64,6 +68,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         title={t.useCases.title}
         intro={t.useCases.intro}
         paragraphs={t.useCases.paragraphs}
+        visual={t.useCases.visual}
       />
 
       <Agents copy={t.agents} />

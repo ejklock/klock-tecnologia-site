@@ -611,6 +611,42 @@ test.describe("v2 meta", () => {
   }
 });
 
+test.describe("section drawings, first batch", () => {
+  const cases = [
+    {
+      locale: "pt",
+      labels: [
+        "Curva do contrato fracional ao longo dos meses: começa pequeno, aumenta quando aperta e diminui quando acalma.",
+        "Cobertura do dev único: nas férias a linha dele vira tracejado, a Klock cobre firme em verde, e no retorno tudo volta ao normal.",
+        "Linha de pulso da rotina de segurança: picos de correção em PHP e Node, mês após mês, sempre conferir, corrigir e provar.",
+      ],
+      texts: ["O contrato muda com o mês.", "Ele descansa. O sistema, não.", "conferir, corrigir, provar"],
+    },
+    {
+      locale: "en",
+      labels: [
+        "Curve of the fractional contract across the months: starts small, scales up when busy, scales down when calm.",
+        "Cover for the lone developer: on holiday their line turns dashed, Klock covers firmly in green, and on their return everything goes back to normal.",
+        "Pulse line of the security routine: patch spikes in PHP and Node, month after month, always check, patch and prove.",
+      ],
+      texts: ["The contract flexes with the month.", "They rest. The system doesn't.", "check, patch, prove"],
+    },
+  ];
+
+  for (const c of cases) {
+    test(`contract, coverage and security drawings on /${c.locale}`, async ({ page }) => {
+      await page.goto(`/${c.locale}`);
+      for (const label of c.labels) {
+        await expect(page.getByRole("img", { name: label })).toHaveCount(1);
+      }
+      for (const text of c.texts) {
+        await expect(page.locator(".section-visual", { hasText: text })).toHaveCount(1);
+      }
+      await expect(page.locator("img[src*='evaldo-klock']")).toHaveCount(0);
+    });
+  }
+});
+
 const SPEC_BLUE = "rgb(31, 54, 112)";
 
 test.describe("v2 hero", () => {

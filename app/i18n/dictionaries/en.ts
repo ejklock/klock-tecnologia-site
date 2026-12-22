@@ -42,6 +42,16 @@ export const en: Dictionary = {
     clocks: { saoPaulo: "SAO", newYork: "NYC", portland: "PDX", lisbon: "LIS" },
   },
   moat: {
+    visual: {
+      label:
+        "Curve of the fractional contract across the months: starts small, scales up when busy, scales down when calm.",
+      title: "The contract flexes with the month.",
+      support: "Not full-time. Not gone either.",
+      start: "starts small",
+      busy: "busy, scale up",
+      calm: "calms down, scale down",
+      months: ["Jan", "Mar", "May", "Jul", "Sep", "Nov"],
+    },
     label: "Why Klock",
     title: "Not just another developer.",
     intro:
@@ -66,6 +76,17 @@ export const en: Dictionary = {
     ],
   },
   useCases: {
+    visual: {
+      label:
+        "Cover for the lone developer: on holiday their line turns dashed, Klock covers firmly in green, and on their return everything goes back to normal.",
+      dev: "lone developer",
+      resting: "rests",
+      klock: "Klock",
+      covering: "covers",
+      holiday: "holiday",
+      back: "back",
+      closing: "They rest. The system doesn't.",
+    },
     label: "When people call us",
     title: "Real situations. No waffle.",
     intro: "If one of these sounds familiar, we can probably help.",
@@ -145,6 +166,12 @@ export const en: Dictionary = {
     ],
   },
   security: {
+    visual: {
+      label:
+        "Pulse line of the security routine: patch spikes in PHP and Node, month after month, always check, patch and prove.",
+      title: "PHP and Node, month after month",
+      closing: "check, patch, prove",
+    },
     label: "Security",
     title: "Later is not a plan.",
     intro:

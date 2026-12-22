@@ -1386,6 +1386,113 @@ body {
   font-size: 1.125rem;
 }
 
+/* Section drawings, first batch: contract curve, coverage lines and
+   security pulse. Thin line and type only, two columns on desktop,
+   stacking with the title first on smaller screens. */
+.section-head--visual {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.section-head__visual {
+  min-width: 0;
+}
+
+.section-visual {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.section-visual__title,
+.section-visual__closing {
+  fill: var(--text);
+  font-family: var(--font-slogan), var(--font-sans);
+  font-size: 1.625rem;
+  font-weight: 720;
+  letter-spacing: -0.01em;
+}
+
+.section-visual__name {
+  fill: var(--text);
+  font-family: var(--font-slogan), var(--font-sans);
+  font-size: 1.375rem;
+  font-weight: 720;
+}
+
+.section-visual__support,
+.section-visual__note,
+.section-visual__month {
+  fill: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+}
+
+.section-visual__line,
+.section-visual__axis {
+  stroke: var(--text);
+  stroke-width: 1.5;
+}
+
+.section-visual__axis {
+  stroke: var(--line-strong);
+}
+
+.section-visual__line--dashed {
+  stroke-dasharray: 7 7;
+  opacity: 0.55;
+}
+
+.section-visual__line--green {
+  fill: none;
+  stroke: var(--status-on-brand);
+  stroke-width: 2;
+}
+
+.section-visual__line--strong {
+  stroke-width: 3;
+}
+
+.section-visual__guide {
+  stroke: var(--line-strong);
+  stroke-width: 1;
+  stroke-dasharray: 3 6;
+}
+
+.section-visual__point {
+  fill: var(--on-brand);
+}
+
+.section-visual__rule {
+  fill: var(--status-on-brand);
+}
+
+/* Draw in once, when the shared Reveal observer marks it visible.
+   Without scripting the line is simply there. */
+@media (scripting: enabled) {
+  .section-visual__draw {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    transition: stroke-dashoffset 1.6s ease-out 150ms;
+  }
+
+  .reveal.is-visible .section-visual__draw {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (max-width: 56rem) {
+  .section-head--visual {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .section-head__visual {
+    max-width: 36rem;
+  }
+}
+
 @media (max-width: 56rem) {
   .page-hero__layout {
     grid-template-columns: minmax(0, 1fr);
@@ -1697,6 +1804,11 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .section-visual__draw {
+    stroke-dashoffset: 0;
+    transition: none;
+  }
+
   .presence-map__arc {
     stroke-dashoffset: 0;
     animation: none;

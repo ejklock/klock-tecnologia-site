@@ -40,6 +40,16 @@ export const pt = {
     clocks: { saoPaulo: "SAO", newYork: "NYC", portland: "PDX", lisbon: "LIS" },
   },
   moat: {
+    visual: {
+      label:
+        "Curva do contrato fracional ao longo dos meses: começa pequeno, aumenta quando aperta e diminui quando acalma.",
+      title: "O contrato muda com o mês.",
+      support: "Nem tempo integral. Nem sumido.",
+      start: "começa pequeno",
+      busy: "aperta, aumenta",
+      calm: "acalma, diminui",
+      months: ["jan", "mar", "mai", "jul", "set", "nov"],
+    },
     label: "Por que a Klock",
     title: "Não é só mais um dev.",
     intro:
@@ -64,6 +74,17 @@ export const pt = {
     ],
   },
   useCases: {
+    visual: {
+      label:
+        "Cobertura do dev único: nas férias a linha dele vira tracejado, a Klock cobre firme em verde, e no retorno tudo volta ao normal.",
+      dev: "dev único",
+      resting: "descansa",
+      klock: "Klock",
+      covering: "cobre",
+      holiday: "férias",
+      back: "volta",
+      closing: "Ele descansa. O sistema, não.",
+    },
     label: "Quando chamam a gente",
     title: "Situações reais. Sem rodeio.",
     intro: "Se alguma destas frases parece familiar, provavelmente dá para ajudar.",
@@ -143,6 +164,12 @@ export const pt = {
     ],
   },
   security: {
+    visual: {
+      label:
+        "Linha de pulso da rotina de segurança: picos de correção em PHP e Node, mês após mês, sempre conferir, corrigir e provar.",
+      title: "PHP e Node, mês após mês",
+      closing: "conferir, corrigir, provar",
+    },
     label: "Segurança",
     title: "Depois não é plano.",
     intro:
