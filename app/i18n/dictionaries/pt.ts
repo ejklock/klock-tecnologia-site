@@ -22,7 +22,17 @@ export const pt = {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA · Europa"],
     title: "Sistema em produção precisa de dono.",
     subtitle:
-      "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses: manutenção, segurança e agentes com controle. Atendemos você ou o seu cliente, conforme o contrato.",
+      "Manutenção, modernização gradual e segurança para agências e software houses, no Brasil, nos Estados Unidos e na Europa. Cobertura do dev único e contrato fracional, sem parar a operação. Atendemos você ou o seu cliente, conforme o contrato.",
+    map: {
+      label:
+        "Presença da Klock: base em Cuiabá, Brasil, atendendo Estados Unidos, Portugal, Reino Unido e Holanda.",
+      base: "Cuiabá, Brasil",
+      baseNote: "base da Klock desde 2020",
+      unitedStates: "Estados Unidos",
+      portugal: "Portugal",
+      unitedKingdom: "Reino Unido",
+      netherlands: "Holanda",
+    },
     primary: "Chama a Klock",
     primarySubject: "Sistema em produção: conversa",
     secondary: "Ver como ajudamos",
@@ -30,17 +40,27 @@ export const pt = {
     clocks: { saoPaulo: "SAO", newYork: "NYC", portland: "PDX", lisbon: "LIS" },
   },
   moat: {
+    visual: {
+      label:
+        "Curva do contrato fracional ao longo dos meses: começa pequeno, aumenta quando aperta e diminui quando acalma.",
+      title: "O contrato muda com o mês.",
+      support: "Nem tempo integral. Nem sumido.",
+      start: "começa pequeno",
+      busy: "aperta, aumenta",
+      calm: "acalma, diminui",
+      months: ["jan", "mar", "mai", "jul", "set", "nov"],
+    },
     label: "Por que a Klock",
     title: "Não é só mais um dev.",
     intro:
-      "Dev bom tem bastante. O difícil é achar quem entra num sistema antigo, entende rápido, cuida da segurança e continua por perto quando o mês aperta. É esse o trabalho.",
+      "Dev bom tem bastante. O difícil é achar quem entra num sistema que já roda, entende rápido, cuida da segurança e continua por perto quando o mês aperta. É esse o trabalho.",
     paragraphs: [
       {
         lead: "Você ou o seu cliente.",
         text: "Trabalhamos com agências e software houses no Brasil, nos Estados Unidos e na Europa, começando por Portugal, Reino Unido e Holanda. Podemos atender você direto ou falar com o seu cliente, do jeito que o contrato estabelecer. Sem surpresa para nenhum dos lados.",
       },
       {
-        lead: "Sistema antigo, sem drama.",
+        lead: "Sistema em produção, sem drama.",
         text: "Entramos no código que já existe, seja PHP, Laravel, CodeIgniter, Node ou React/Next. Entendemos o que ele faz e melhoramos em passos pequenos, com teste e caminho de volta. Sem propor reescrever tudo só porque ficaria mais bonito. E a segurança vem antes do susto: acompanhamos as correções críticas de PHP e Node, conferimos o fato, corrigimos e provamos. Quando uma versão antiga fica sem correção oficial, tratamos o risco caso a caso. Não fingimos que ele sumiu.",
       },
       {
@@ -54,6 +74,17 @@ export const pt = {
     ],
   },
   useCases: {
+    visual: {
+      label:
+        "Cobertura do dev único: nas férias a linha dele vira tracejado, a Klock cobre firme em verde, e no retorno tudo volta ao normal.",
+      dev: "dev único",
+      resting: "descansa",
+      klock: "Klock",
+      covering: "cobre",
+      holiday: "férias",
+      back: "volta",
+      closing: "Ele descansa. O sistema, não.",
+    },
     label: "Quando chamam a gente",
     title: "Situações reais. Sem rodeio.",
     intro: "Se alguma destas frases parece familiar, provavelmente dá para ajudar.",
@@ -76,7 +107,7 @@ export const pt = {
     label: "O que fazemos",
     title: "Cuidar, ligar, proteger, evoluir.",
     intro:
-      "Quase todo sistema antigo tem o mesmo conjunto de problemas: algo quebra, algo não conversa, algo ficou inseguro e ninguém tem tempo. A gente cuida dessas quatro frentes.",
+      "Quase todo sistema em produção tem o mesmo conjunto de problemas: algo quebra, algo não conversa, algo ficou inseguro e ninguém tem tempo. A gente cuida dessas quatro frentes.",
     paragraphs: [
       {
         lead: "Cuidar do que já está no ar.",
@@ -100,7 +131,7 @@ export const pt = {
     label: "Pronto para agentes",
     title: "Seu sistema, pronto para agentes.",
     intro:
-      "Não precisa ser sistema antigo. Qualquer aplicação em uso, atual, em produção, com gente dependendo dela, pode ficar pronta para agentes. E agente de IA não precisa da chave da casa inteira: API limpa, uma CLI quando faz sentido e servidor MCP com permissão, limite e registro de tudo o que foi feito.",
+      "Não precisa ter anos de estrada. Qualquer aplicação em uso, atual, em produção, com gente dependendo dela, pode ficar pronta para agentes. E agente de IA não precisa da chave da casa inteira: API limpa, uma CLI quando faz sentido e servidor MCP com permissão, limite e registro de tudo o que foi feito.",
     paragraphs: [
       {
         lead: "Agente sem a chave da casa inteira.",
@@ -133,6 +164,12 @@ export const pt = {
     ],
   },
   security: {
+    visual: {
+      label:
+        "Linha de pulso da rotina de segurança: picos de correção em PHP e Node, mês após mês, sempre conferir, corrigir e provar.",
+      title: "PHP e Node, mês após mês",
+      closing: "conferir, corrigir, provar",
+    },
     label: "Segurança",
     title: "Depois não é plano.",
     intro:
@@ -225,8 +262,8 @@ export const pt = {
         text: "Numa plataforma de marca esportiva global, atendida via consultoria americana, fazemos a manutenção contínua de um sistema Laravel e Next.js em produção: bibliotecas atualizadas, falhas de segurança corrigidas e blocos de conteúdo evoluindo sem tirar a plataforma do ar. Para uma empresa americana de self-storage, assumimos o site e o painel em Laravel e React no meio de uma troca de time, com regras complexas e várias integrações. A operação continuou. As entregas não perderam ritmo.",
       },
       {
-        lead: "Clube de fidelidade e sistema antigo ligado ao desktop.",
-        text: "Num clube de fidelidade de um grande grupo brasileiro, evoluímos uma plataforma em produção feita de serviços em NestJS conversando por GraphQL, REST e fila RabbitMQ, com React na frente. Em outro cliente, um sistema PHP antigo, em CodeIgniter, muito apoiado no banco de dados e em integrações críticas: melhoramos a ligação com o QuickBooks Desktop instalado no cliente e seguimos cuidando do conjunto.",
+        lead: "Clube de fidelidade e sistema ligado ao desktop.",
+        text: "Num clube de fidelidade de um grande grupo brasileiro, evoluímos uma plataforma em produção feita de serviços em NestJS conversando por GraphQL, REST e fila RabbitMQ, com React na frente. Em outro cliente, um sistema PHP em produção, em CodeIgniter, muito apoiado no banco de dados e em integrações críticas: melhoramos a ligação com o QuickBooks Desktop instalado no cliente e seguimos cuidando do conjunto.",
       },
       {
         lead: "Portais que precisam ficar no ar.",
@@ -315,7 +352,6 @@ export const pt = {
   founder: {
     eyebrow: "Fundador",
     name: "Evaldo Klock",
-    alt: "Evaldo Klock, fundador da Klock Tecnologia",
     role: "Engenheiro de software sênior",
     bio: "Mais de 10 anos em plataformas web e sistemas distribuídos com Node.js, NestJS, TypeScript, PHP/Laravel e AWS. Atende clientes no Brasil, nos Estados Unidos e na Europa e lidera o desenvolvimento do Relent.",
     links: {

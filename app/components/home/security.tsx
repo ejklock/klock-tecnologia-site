@@ -5,6 +5,7 @@ import type { Dictionary } from "../../i18n/dictionaries/pt";
 import { founderLinks } from "../../i18n/site";
 import { Prose } from "../prose";
 import { SectionLabel } from "../section-label";
+import { SecurityPulse } from "./section-visuals";
 
 type Props = { copy: Dictionary["security"] };
 
@@ -13,9 +14,12 @@ export function Security({ copy }: Props): ReactElement {
     <section id="security" className="band">
       <div className="container">
         <SectionLabel index="05">{copy.label}</SectionLabel>
-        <div className="section-head">
-          <Slogan text={copy.title} className="section-heading" />
-          <p className="section-head__intro">{copy.intro}</p>
+        <div className="section-head section-head--visual">
+          <div>
+            <Slogan text={copy.title} className="section-heading" />
+            <p className="section-head__intro">{copy.intro}</p>
+          </div>
+          <SecurityPulse visual={copy.visual} />
         </div>
         <Prose paragraphs={copy.paragraphs} />
         <div className="proof">

@@ -93,7 +93,8 @@ test.describe("home page", () => {
   test("founder section links to GitHub, LinkedIn and email", async ({ page }) => {
     await page.goto("/en");
     const founder = page.locator("#founder");
-    await expect(founder.getByRole("img", { name: "Evaldo Klock" })).toBeVisible();
+    await expect(founder.locator("img[src*='evaldo-klock']")).toHaveCount(0);
+    await expect(founder.locator(".founder__crest")).toBeVisible();
     await expect(founder.getByRole("link", { name: "GitHub" })).toHaveAttribute("href", "https://github.com/ejklock");
     await expect(founder.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://www.linkedin.com/in/ejklock");
     await expect(founder.getByRole("link", { name: /email/i })).toHaveAttribute("href", `mailto:${CONTACT_EMAIL}`);
@@ -214,6 +215,22 @@ test.describe("skip link", () => {
 });
 
 test.describe("founder section", () => {
+  test("testimonials link straight to the LinkedIn recommendations", async ({ page }) => {
+    const cases = [
+      { path: "/pt", label: "Ver as recomendações no LinkedIn" },
+      { path: "/en", label: "See the recommendations on LinkedIn" },
+    ] as const;
+    for (const c of cases) {
+      await page.goto(c.path);
+      const link = page.locator("#testimonials").getByRole("link", { name: c.label });
+      await expect(link).toBeVisible();
+      await expect(link).toHaveAttribute(
+        "href",
+        "https://www.linkedin.com/in/ejklock/details/recommendations/",
+      );
+    }
+  });
+
   test("founder role line is separated from the bio", async ({ page }) => {
     await page.goto("/pt");
     const founder = page.locator("#founder");
@@ -594,6 +611,42 @@ test.describe("v2 meta", () => {
   }
 });
 
+test.describe("section drawings, first batch", () => {
+  const cases = [
+    {
+      locale: "pt",
+      labels: [
+        "Curva do contrato fracional ao longo dos meses: começa pequeno, aumenta quando aperta e diminui quando acalma.",
+        "Cobertura do dev único: nas férias a linha dele vira tracejado, a Klock cobre firme em verde, e no retorno tudo volta ao normal.",
+        "Linha de pulso da rotina de segurança: picos de correção em PHP e Node, mês após mês, sempre conferir, corrigir e provar.",
+      ],
+      texts: ["O contrato muda com o mês.", "Ele descansa. O sistema, não.", "conferir, corrigir, provar"],
+    },
+    {
+      locale: "en",
+      labels: [
+        "Curve of the fractional contract across the months: starts small, scales up when busy, scales down when calm.",
+        "Cover for the lone developer: on holiday their line turns dashed, Klock covers firmly in green, and on their return everything goes back to normal.",
+        "Pulse line of the security routine: patch spikes in PHP and Node, month after month, always check, patch and prove.",
+      ],
+      texts: ["The contract flexes with the month.", "They rest. The system doesn't.", "check, patch, prove"],
+    },
+  ];
+
+  for (const c of cases) {
+    test(`contract, coverage and security drawings on /${c.locale}`, async ({ page }) => {
+      await page.goto(`/${c.locale}`);
+      for (const label of c.labels) {
+        await expect(page.getByRole("img", { name: label })).toHaveCount(1);
+      }
+      for (const text of c.texts) {
+        await expect(page.locator(".section-visual", { hasText: text })).toHaveCount(1);
+      }
+      await expect(page.locator("img[src*='evaldo-klock']")).toHaveCount(0);
+    });
+  }
+});
+
 const SPEC_BLUE = "rgb(31, 54, 112)";
 
 test.describe("v2 hero", () => {
@@ -603,9 +656,12 @@ test.describe("v2 hero", () => {
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA · Europa"],
       title: "Sistema em produção precisa de dono.",
       subtitle:
-        "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses: manutenção, segurança e agentes com controle. Atendemos você ou o seu cliente, conforme o contrato.",
+        "Manutenção, modernização gradual e segurança para agências e software houses, no Brasil, nos Estados Unidos e na Europa. Cobertura do dev único e contrato fracional, sem parar a operação. Atendemos você ou o seu cliente, conforme o contrato.",
+      mapLabel:
+        "Presença da Klock: base em Cuiabá, Brasil, atendendo Estados Unidos, Portugal, Reino Unido e Holanda.",
+      mapNames: ["Estados Unidos", "Portugal", "Reino Unido", "Holanda", "Cuiabá, Brasil"],
       primary: "Chama a Klock",
-      subject: "Sistema%20em%20produ%C3%A7%C3%A3o%20%E2%80%94%20conversa",
+      subject: "Sistema%20em%20produ%C3%A7%C3%A3o%3A%20conversa",
       secondary: "Ver como ajudamos",
     },
     {
@@ -613,9 +669,12 @@ test.describe("v2 hero", () => {
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA · Europe"],
       title: "A system in production needs an owner.",
       subtitle:
-        "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control. We work with you or your client, as the contract sets out.",
+        "Maintenance, gradual modernization and security for agencies and software houses, in Brazil, the United States and Europe. Cover for the lone developer and a fractional contract that flexes with the month, without stopping the operation. We work with you or your client, as the contract sets out.",
+      mapLabel:
+        "Klock presence: based in Cuiabá, Brazil, serving the United States, Portugal, the United Kingdom and the Netherlands.",
+      mapNames: ["United States", "Portugal", "United Kingdom", "Netherlands", "Cuiabá, Brazil"],
       primary: "Call Klock",
-      subject: "Production%20system%20%E2%80%94%20intro",
+      subject: "Production%20system%3A%20intro",
       secondary: "See how we help",
     },
   ];
@@ -644,6 +703,9 @@ test.describe("v2 hero", () => {
       );
       await expect(hero.getByRole("link", { name: c.secondary })).toHaveAttribute("href", /#services$/);
 
+      const map = hero.getByRole("img", { name: c.mapLabel });
+      await expect(map).toBeVisible();
+      for (const name of c.mapNames) await expect(map.getByText(name, { exact: true })).toBeVisible();
       await expect(hero.locator("dl")).toHaveCount(0);
       await expect(hero.getByText("klock.spec", { exact: true })).toHaveCount(0);
       await expect(hero.locator(".tag-list")).toHaveCount(0);
@@ -718,7 +780,7 @@ test.describe("v2 services", () => {
       label: "O que fazemos",
       title: "Cuidar, ligar, proteger, evoluir.",
       intro:
-        "Quase todo sistema antigo tem o mesmo conjunto de problemas: algo quebra, algo não conversa, algo ficou inseguro e ninguém tem tempo. A gente cuida dessas quatro frentes.",
+        "Quase todo sistema em produção tem o mesmo conjunto de problemas: algo quebra, algo não conversa, algo ficou inseguro e ninguém tem tempo. A gente cuida dessas quatro frentes.",
       leads: ["Cuidar do que já está no ar.", "Ligar sem quebrar.", "Proteger antes do incidente.", "Cobrir quem não pode parar."],
     },
     {
@@ -726,7 +788,7 @@ test.describe("v2 services", () => {
       label: "What we do",
       title: "Look after it. Connect it. Protect it. Improve it.",
       intro:
-        "Most old systems share the same four problems: something breaks, something won't talk, something went unsafe and nobody has time. Those are the four fronts we cover.",
+        "Most systems in production share the same four problems: something breaks, something won't talk, something went unsafe and nobody has time. Those are the four fronts we cover.",
       leads: ["Care for what is already live.", "Connect it without breaking it.", "Protect it before the incident.", "Cover the person who cannot stop."],
     },
   ] as const;
@@ -934,7 +996,6 @@ test.describe("v2 about and contact", () => {
       locale: "pt",
       title: "Pequena por escolha. Sênior por necessidade.",
       text: /A Klock nasceu em 2020, em Cuiabá, e continua pequena por escolha\./,
-      alt: "Evaldo Klock, fundador da Klock Tecnologia",
       label: "Fundador",
       role: "Engenheiro de software sênior",
       bio: /^Mais de 10 anos em plataformas web e sistemas distribuídos/,
@@ -946,7 +1007,6 @@ test.describe("v2 about and contact", () => {
       locale: "en",
       title: "Small by choice. Senior by necessity.",
       text: /Klock started in 2020 in Cuiabá, Brazil, and stays small by choice\./,
-      alt: "Evaldo Klock, founder of Klock Tecnologia",
       label: "Founder",
       role: "Senior software engineer",
       bio: /^10\+ years building web platforms and distributed systems/,
@@ -966,11 +1026,8 @@ test.describe("v2 about and contact", () => {
       await expect(about.locator("dl")).toHaveCount(0);
 
       const founder = about.locator("#founder");
-      const portrait = founder.getByRole("img", { name: c.alt, exact: true });
-      await expect(portrait).toBeVisible();
-      const box = await portrait.boundingBox();
-      expect([box?.width, box?.height]).toEqual([136, 136]);
-      await expect(portrait).toHaveCSS("object-fit", "cover");
+      await expect(founder.locator("img[src*='evaldo-klock']")).toHaveCount(0);
+      await expect(founder.locator(".founder__crest")).toBeVisible();
       await expect(founder.getByText(c.label, { exact: true })).toBeVisible();
       await expect(founder.getByRole("heading", { level: 3 })).toHaveText("Evaldo Klock");
       await expect(founder.getByText(c.role, { exact: true })).toBeVisible();

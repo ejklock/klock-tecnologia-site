@@ -2,7 +2,7 @@ import Image from "next/image";
 
 import type { Dictionary } from "../../i18n/dictionaries/pt";
 import { founderLinks, mailto } from "../../i18n/site";
-import portrait from "@/public/images/evaldo-klock.jpg";
+import crest from "@/public/images/klock_marca_brasao_azul.svg";
 
 type Props = { copy: Dictionary["founder"] };
 
@@ -15,7 +15,7 @@ export function Founder({ copy }: Props) {
 
   return (
     <article id="founder" className="founder">
-      <Image src={portrait} alt={copy.alt} className="founder__portrait" sizes="8.5rem" />
+      <Image src={crest} alt="" aria-hidden="true" className="founder__crest" sizes="5.5rem" />
       <div className="founder__identity">
         <p className="mono-label founder__label">{copy.eyebrow}</p>
         <h3 className="founder__name">{copy.name}</h3>

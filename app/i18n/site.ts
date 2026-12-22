@@ -7,6 +7,7 @@ export const CONTACT_EMAIL = "evaldo@klocktecnologia.com";
 export const founderLinks = {
   github: "https://github.com/ejklock",
   linkedin: "https://www.linkedin.com/in/ejklock",
+  linkedinRecommendations: "https://www.linkedin.com/in/ejklock/details/recommendations/",
 } as const;
 
 export const companyLinks = {

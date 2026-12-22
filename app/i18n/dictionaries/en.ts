@@ -24,7 +24,17 @@ export const en: Dictionary = {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA · Europe"],
     title: "A system in production needs an owner.",
     subtitle:
-      "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control. We work with you or your client, as the contract sets out.",
+      "Maintenance, gradual modernization and security for agencies and software houses, in Brazil, the United States and Europe. Cover for the lone developer and a fractional contract that flexes with the month, without stopping the operation. We work with you or your client, as the contract sets out.",
+    map: {
+      label:
+        "Klock presence: based in Cuiabá, Brazil, serving the United States, Portugal, the United Kingdom and the Netherlands.",
+      base: "Cuiabá, Brazil",
+      baseNote: "Klock base since 2020",
+      unitedStates: "United States",
+      portugal: "Portugal",
+      unitedKingdom: "United Kingdom",
+      netherlands: "Netherlands",
+    },
     primary: "Call Klock",
     primarySubject: "Production system: intro",
     secondary: "See how we help",
@@ -32,17 +42,27 @@ export const en: Dictionary = {
     clocks: { saoPaulo: "SAO", newYork: "NYC", portland: "PDX", lisbon: "LIS" },
   },
   moat: {
+    visual: {
+      label:
+        "Curve of the fractional contract across the months: starts small, scales up when busy, scales down when calm.",
+      title: "The contract flexes with the month.",
+      support: "Not full-time. Not gone either.",
+      start: "starts small",
+      busy: "busy, scale up",
+      calm: "calms down, scale down",
+      months: ["Jan", "Mar", "May", "Jul", "Sep", "Nov"],
+    },
     label: "Why Klock",
     title: "Not just another developer.",
     intro:
-      "Good developers are not rare. Rare is someone who walks into an old system, gets it quickly, watches the security side and is still there when the month gets busy. That is the job.",
+      "Good developers are not rare. Rare is someone who walks into a system that is already running, gets it quickly, watches the security side and is still there when the month gets busy. That is the job.",
     paragraphs: [
       {
         lead: "You or your client.",
         text: "We work with agencies and software houses in Brazil, the United States and Europe, starting with Portugal, the United Kingdom and the Netherlands. We can deal with you directly or talk to your client, whichever way the contract sets out. No surprises on either side.",
       },
       {
-        lead: "Old system, no drama.",
+        lead: "System in production, no drama.",
         text: "We start from the code that exists, be it PHP, Laravel, CodeIgniter, Node or React/Next. We learn what it does and improve it in small steps, with tests and a way back. No proposal to rewrite everything just because it would look nicer. Security comes before the scare, too: we follow critical PHP and Node fixes, check the facts, patch and prove it. When an old version no longer gets an official fix, we treat the risk case by case instead of pretending it went away.",
       },
       {
@@ -56,6 +76,17 @@ export const en: Dictionary = {
     ],
   },
   useCases: {
+    visual: {
+      label:
+        "Cover for the lone developer: on holiday their line turns dashed, Klock covers firmly in green, and on their return everything goes back to normal.",
+      dev: "lone developer",
+      resting: "rests",
+      klock: "Klock",
+      covering: "covers",
+      holiday: "holiday",
+      back: "back",
+      closing: "They rest. The system doesn't.",
+    },
     label: "When people call us",
     title: "Real situations. No waffle.",
     intro: "If one of these sounds familiar, we can probably help.",
@@ -78,7 +109,7 @@ export const en: Dictionary = {
     label: "What we do",
     title: "Look after it. Connect it. Protect it. Improve it.",
     intro:
-      "Most old systems share the same four problems: something breaks, something won't talk, something went unsafe and nobody has time. Those are the four fronts we cover.",
+      "Most systems in production share the same four problems: something breaks, something won't talk, something went unsafe and nobody has time. Those are the four fronts we cover.",
     paragraphs: [
       {
         lead: "Care for what is already live.",
@@ -102,7 +133,7 @@ export const en: Dictionary = {
     label: "Ready for agents",
     title: "Your system, ready for agents.",
     intro:
-      "It does not have to be an old system. Any application in use, current, in production, with people depending on it, can be made ready for agents. And an AI agent does not need the keys to the whole house: a clean API, a CLI where it makes sense, and an MCP server with permissions, limits and a record of everything done.",
+      "It does not need years behind it. Any application in use, current, in production, with people depending on it, can be made ready for agents. And an AI agent does not need the keys to the whole house: a clean API, a CLI where it makes sense, and an MCP server with permissions, limits and a record of everything done.",
     paragraphs: [
       {
         lead: "An agent without the keys to the whole house.",
@@ -135,6 +166,12 @@ export const en: Dictionary = {
     ],
   },
   security: {
+    visual: {
+      label:
+        "Pulse line of the security routine: patch spikes in PHP and Node, month after month, always check, patch and prove.",
+      title: "PHP and Node, month after month",
+      closing: "check, patch, prove",
+    },
     label: "Security",
     title: "Later is not a plan.",
     intro:
@@ -227,8 +264,8 @@ export const en: Dictionary = {
         text: "For a global athletic brand platform, served through a US consultancy, we maintain a live Laravel and Next.js system: libraries updated, security flaws fixed and content blocks improving without taking the platform down. For a US self-storage company, we took over the Laravel and React website and content panel in the middle of a team change, complex rules and several integrations included. Operations held. Delivery kept its pace.",
       },
       {
-        lead: "A loyalty club and an old system tied to the desktop.",
-        text: "For a loyalty club belonging to a large Brazilian group, we improve a production platform of NestJS services talking over GraphQL, REST and a RabbitMQ queue, with React out front. Elsewhere, an old PHP system in CodeIgniter leans hard on its database and on critical integrations; we improved its link to the QuickBooks Desktop installed at the client and keep looking after the whole thing.",
+        lead: "A loyalty club and a system tied to the desktop.",
+        text: "For a loyalty club belonging to a large Brazilian group, we improve a production platform of NestJS services talking over GraphQL, REST and a RabbitMQ queue, with React out front. Elsewhere, a PHP system in production, built on CodeIgniter leans hard on its database and on critical integrations; we improved its link to the QuickBooks Desktop installed at the client and keep looking after the whole thing.",
       },
       {
         lead: "Portals that have to stay up.",
@@ -317,7 +354,6 @@ export const en: Dictionary = {
   founder: {
     eyebrow: "Founder",
     name: "Evaldo Klock",
-    alt: "Evaldo Klock, founder of Klock Tecnologia",
     role: "Senior software engineer",
     bio: "10+ years building web platforms and distributed systems with Node.js, NestJS, TypeScript, PHP/Laravel and AWS. Works with clients in Brazil, the United States and Europe and leads the development of Relent.",
     links: {
