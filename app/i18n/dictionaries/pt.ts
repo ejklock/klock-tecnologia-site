@@ -22,7 +22,17 @@ export const pt = {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA · Europa"],
     title: "Sistema em produção precisa de dono.",
     subtitle:
-      "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses: manutenção, segurança e agentes com controle. Atendemos você ou o seu cliente, conforme o contrato.",
+      "Manutenção, modernização gradual e segurança para agências e software houses, no Brasil, nos Estados Unidos e na Europa. Cobertura do dev único e contrato fracional, sem parar a operação. Atendemos você ou o seu cliente, conforme o contrato.",
+    map: {
+      label:
+        "Presença da Klock: base em Cuiabá, Brasil, atendendo Estados Unidos, Portugal, Reino Unido e Holanda.",
+      base: "Cuiabá, Brasil",
+      baseNote: "base da Klock desde 2020",
+      unitedStates: "Estados Unidos",
+      portugal: "Portugal",
+      unitedKingdom: "Reino Unido",
+      netherlands: "Holanda",
+    },
     primary: "Chama a Klock",
     primarySubject: "Sistema em produção: conversa",
     secondary: "Ver como ajudamos",

@@ -603,9 +603,12 @@ test.describe("v2 hero", () => {
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA · Europa"],
       title: "Sistema em produção precisa de dono.",
       subtitle:
-        "Ele descansa. O sistema, não. Cobertura sênior para agências e software houses: manutenção, segurança e agentes com controle. Atendemos você ou o seu cliente, conforme o contrato.",
+        "Manutenção, modernização gradual e segurança para agências e software houses, no Brasil, nos Estados Unidos e na Europa. Cobertura do dev único e contrato fracional, sem parar a operação. Atendemos você ou o seu cliente, conforme o contrato.",
+      mapLabel:
+        "Presença da Klock: base em Cuiabá, Brasil, atendendo Estados Unidos, Portugal, Reino Unido e Holanda.",
+      mapNames: ["Estados Unidos", "Portugal", "Reino Unido", "Holanda", "Cuiabá, Brasil"],
       primary: "Chama a Klock",
-      subject: "Sistema%20em%20produ%C3%A7%C3%A3o%20%E2%80%94%20conversa",
+      subject: "Sistema%20em%20produ%C3%A7%C3%A3o%3A%20conversa",
       secondary: "Ver como ajudamos",
     },
     {
@@ -613,9 +616,12 @@ test.describe("v2 hero", () => {
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA · Europe"],
       title: "A system in production needs an owner.",
       subtitle:
-        "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control. We work with you or your client, as the contract sets out.",
+        "Maintenance, gradual modernization and security for agencies and software houses, in Brazil, the United States and Europe. Cover for the lone developer and a fractional contract that flexes with the month, without stopping the operation. We work with you or your client, as the contract sets out.",
+      mapLabel:
+        "Klock presence: based in Cuiabá, Brazil, serving the United States, Portugal, the United Kingdom and the Netherlands.",
+      mapNames: ["United States", "Portugal", "United Kingdom", "Netherlands", "Cuiabá, Brazil"],
       primary: "Call Klock",
-      subject: "Production%20system%20%E2%80%94%20intro",
+      subject: "Production%20system%3A%20intro",
       secondary: "See how we help",
     },
   ];
@@ -644,6 +650,9 @@ test.describe("v2 hero", () => {
       );
       await expect(hero.getByRole("link", { name: c.secondary })).toHaveAttribute("href", /#services$/);
 
+      const map = hero.getByRole("img", { name: c.mapLabel });
+      await expect(map).toBeVisible();
+      for (const name of c.mapNames) await expect(map.getByText(name, { exact: true })).toBeVisible();
       await expect(hero.locator("dl")).toHaveCount(0);
       await expect(hero.getByText("klock.spec", { exact: true })).toHaveCount(0);
       await expect(hero.locator(".tag-list")).toHaveCount(0);

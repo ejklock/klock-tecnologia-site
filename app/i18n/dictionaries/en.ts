@@ -24,7 +24,17 @@ export const en: Dictionary = {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA · Europe"],
     title: "A system in production needs an owner.",
     subtitle:
-      "They rest. The system doesn't. Senior cover for agencies and software houses: maintenance, security and agents under control. We work with you or your client, as the contract sets out.",
+      "Maintenance, gradual modernization and security for agencies and software houses, in Brazil, the United States and Europe. Cover for the lone developer and a fractional contract that flexes with the month, without stopping the operation. We work with you or your client, as the contract sets out.",
+    map: {
+      label:
+        "Klock presence: based in Cuiabá, Brazil, serving the United States, Portugal, the United Kingdom and the Netherlands.",
+      base: "Cuiabá, Brazil",
+      baseNote: "Klock base since 2020",
+      unitedStates: "United States",
+      portugal: "Portugal",
+      unitedKingdom: "United Kingdom",
+      netherlands: "Netherlands",
+    },
     primary: "Call Klock",
     primarySubject: "Production system: intro",
     secondary: "See how we help",
