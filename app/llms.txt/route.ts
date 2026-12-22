@@ -23,6 +23,8 @@ function buildLlmsTxt(): string {
   const lines = [
     "# Klock Tecnologia",
     "",
+    `> ${en.hero.title}`,
+    "",
     `> ${en.meta.description}`,
     "",
     ...about.paragraphs.flatMap((paragraph) => [paragraph, ""]),
@@ -68,6 +70,8 @@ function buildLlmsTxt(): string {
     "## Testimonials",
     "",
     testimonials.intro,
+    "",
+    `[${testimonials.linkLabel}](${founderLinks.linkedinRecommendations})`,
     "",
     ...testimonials.items.flatMap((item) => [`"${item.quote}" (${item.attribution})`, ""]),
     "## Products",

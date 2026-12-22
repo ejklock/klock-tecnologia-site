@@ -19,10 +19,10 @@ function PresenceMap({ map }: { map: Dictionary["hero"]["map"] }) {
     "M230 556 C 380 420, 540 280, 652 238",
   ];
   const destinations = [
-    { x: 72, y: 250, label: map.unitedStates, labelX: 94, labelY: 262 },
-    { x: 424, y: 300, label: map.portugal, labelX: 356, labelY: 358 },
-    { x: 522, y: 82, label: map.unitedKingdom, labelX: 546, labelY: 94 },
-    { x: 652, y: 236, label: map.netherlands, labelX: 588, labelY: 292 },
+    { x: 72, y: 250, label: map.unitedStates, labelX: 94, labelY: 262, anchor: "start" as const },
+    { x: 424, y: 300, label: map.portugal, labelX: 356, labelY: 358, anchor: "start" as const },
+    { x: 522, y: 82, label: map.unitedKingdom, labelX: 498, labelY: 94, anchor: "end" as const },
+    { x: 652, y: 236, label: map.netherlands, labelX: 588, labelY: 292, anchor: "start" as const },
   ];
   return (
     <svg
@@ -44,7 +44,7 @@ function PresenceMap({ map }: { map: Dictionary["hero"]["map"] }) {
       {destinations.map((point) => (
         <g key={point.label}>
           <circle className="presence-map__point" cx={point.x} cy={point.y} r={7} />
-          <text className="presence-map__name" x={point.labelX} y={point.labelY}>
+          <text className="presence-map__name" x={point.labelX} y={point.labelY} textAnchor={point.anchor}>
             {point.label}
           </text>
         </g>
