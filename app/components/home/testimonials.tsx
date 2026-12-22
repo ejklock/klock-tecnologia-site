@@ -25,8 +25,12 @@ export function Testimonials({ copy }: Props): ReactElement {
             </figure>
           ))}
         </CardSlider>
-        <a href={founderLinks.linkedin} rel="noopener" className="underlined-link testimonial-link">
-          {copy.linkLabel}
+        <a
+          href={founderLinks.linkedinRecommendations}
+          rel="noopener"
+          className="underlined-link testimonial-link"
+        >
+          {copy.linkLabel} <span aria-hidden="true">↗</span>
         </a>
       </div>
     </section>

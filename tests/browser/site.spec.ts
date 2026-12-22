@@ -93,7 +93,8 @@ test.describe("home page", () => {
   test("founder section links to GitHub, LinkedIn and email", async ({ page }) => {
     await page.goto("/en");
     const founder = page.locator("#founder");
-    await expect(founder.getByRole("img", { name: "Evaldo Klock" })).toBeVisible();
+    await expect(founder.locator("img[src*='evaldo-klock']")).toHaveCount(0);
+    await expect(founder.locator(".founder__crest")).toBeVisible();
     await expect(founder.getByRole("link", { name: "GitHub" })).toHaveAttribute("href", "https://github.com/ejklock");
     await expect(founder.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://www.linkedin.com/in/ejklock");
     await expect(founder.getByRole("link", { name: /email/i })).toHaveAttribute("href", `mailto:${CONTACT_EMAIL}`);
@@ -214,6 +215,22 @@ test.describe("skip link", () => {
 });
 
 test.describe("founder section", () => {
+  test("testimonials link straight to the LinkedIn recommendations", async ({ page }) => {
+    const cases = [
+      { path: "/pt", label: "Ver as recomendações no LinkedIn" },
+      { path: "/en", label: "See the recommendations on LinkedIn" },
+    ] as const;
+    for (const c of cases) {
+      await page.goto(c.path);
+      const link = page.locator("#testimonials").getByRole("link", { name: c.label });
+      await expect(link).toBeVisible();
+      await expect(link).toHaveAttribute(
+        "href",
+        "https://www.linkedin.com/in/ejklock/details/recommendations/",
+      );
+    }
+  });
+
   test("founder role line is separated from the bio", async ({ page }) => {
     await page.goto("/pt");
     const founder = page.locator("#founder");
@@ -727,7 +744,7 @@ test.describe("v2 services", () => {
       label: "O que fazemos",
       title: "Cuidar, ligar, proteger, evoluir.",
       intro:
-        "Quase todo sistema antigo tem o mesmo conjunto de problemas: algo quebra, algo não conversa, algo ficou inseguro e ninguém tem tempo. A gente cuida dessas quatro frentes.",
+        "Quase todo sistema em produção tem o mesmo conjunto de problemas: algo quebra, algo não conversa, algo ficou inseguro e ninguém tem tempo. A gente cuida dessas quatro frentes.",
       leads: ["Cuidar do que já está no ar.", "Ligar sem quebrar.", "Proteger antes do incidente.", "Cobrir quem não pode parar."],
     },
     {
@@ -735,7 +752,7 @@ test.describe("v2 services", () => {
       label: "What we do",
       title: "Look after it. Connect it. Protect it. Improve it.",
       intro:
-        "Most old systems share the same four problems: something breaks, something won't talk, something went unsafe and nobody has time. Those are the four fronts we cover.",
+        "Most systems in production share the same four problems: something breaks, something won't talk, something went unsafe and nobody has time. Those are the four fronts we cover.",
       leads: ["Care for what is already live.", "Connect it without breaking it.", "Protect it before the incident.", "Cover the person who cannot stop."],
     },
   ] as const;
@@ -943,7 +960,6 @@ test.describe("v2 about and contact", () => {
       locale: "pt",
       title: "Pequena por escolha. Sênior por necessidade.",
       text: /A Klock nasceu em 2020, em Cuiabá, e continua pequena por escolha\./,
-      alt: "Evaldo Klock, fundador da Klock Tecnologia",
       label: "Fundador",
       role: "Engenheiro de software sênior",
       bio: /^Mais de 10 anos em plataformas web e sistemas distribuídos/,
@@ -955,7 +971,6 @@ test.describe("v2 about and contact", () => {
       locale: "en",
       title: "Small by choice. Senior by necessity.",
       text: /Klock started in 2020 in Cuiabá, Brazil, and stays small by choice\./,
-      alt: "Evaldo Klock, founder of Klock Tecnologia",
       label: "Founder",
       role: "Senior software engineer",
       bio: /^10\+ years building web platforms and distributed systems/,
@@ -975,11 +990,8 @@ test.describe("v2 about and contact", () => {
       await expect(about.locator("dl")).toHaveCount(0);
 
       const founder = about.locator("#founder");
-      const portrait = founder.getByRole("img", { name: c.alt, exact: true });
-      await expect(portrait).toBeVisible();
-      const box = await portrait.boundingBox();
-      expect([box?.width, box?.height]).toEqual([136, 136]);
-      await expect(portrait).toHaveCSS("object-fit", "cover");
+      await expect(founder.locator("img[src*='evaldo-klock']")).toHaveCount(0);
+      await expect(founder.locator(".founder__crest")).toBeVisible();
       await expect(founder.getByText(c.label, { exact: true })).toBeVisible();
       await expect(founder.getByRole("heading", { level: 3 })).toHaveText("Evaldo Klock");
       await expect(founder.getByText(c.role, { exact: true })).toBeVisible();
