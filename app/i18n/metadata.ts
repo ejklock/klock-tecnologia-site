@@ -11,6 +11,16 @@ export function localizedMetadata(locale: Locale, path: string, meta: PageMeta):
   );
   languages["x-default"] = `/${defaultLocale}${path}`;
 
+  const ogImage = {
+    url: `/og-${locale}.png`,
+    width: 1200,
+    height: 630,
+    alt:
+      locale === "pt"
+        ? "Sistema em produção precisa de dono. Klock Tecnologia"
+        : "A system in production needs an owner. Klock Tecnologia",
+  };
+
   return {
     metadataBase: new URL(SITE_URL),
     title: meta.title,
@@ -23,6 +33,13 @@ export function localizedMetadata(locale: Locale, path: string, meta: PageMeta):
       siteName: "Klock Tecnologia",
       locale: htmlLang[locale].replace("-", "_"),
       type: "website",
+      images: [ogImage],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: meta.title,
+      description: meta.description,
+      images: [ogImage],
     },
   };
 }
