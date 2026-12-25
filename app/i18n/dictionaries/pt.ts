@@ -53,7 +53,7 @@ export const pt = {
     label: "Por que a Klock",
     title: "Não é só mais um dev.",
     intro:
-      "Dev bom tem bastante. O difícil é achar quem entra num sistema que já roda, entende rápido, cuida da segurança e continua por perto quando o mês aperta. É esse o trabalho.",
+      "A Klock existe para resolver problema de cliente com tecnologia, inclusive o problema que ninguém quer pegar: o sistema que já roda, paga as contas e não pode parar. Dev bom tem bastante. O difícil é achar quem entra nesse sistema, entende rápido, cuida da segurança e continua por perto quando o mês aperta. É esse o trabalho.",
     paragraphs: [
       {
         lead: "Você ou o seu cliente.",
@@ -65,7 +65,7 @@ export const pt = {
       },
       {
         lead: "IA ajuda. Quem decide é gente.",
-        text: "Usamos IA para ler código desconhecido, procurar problema e testar mais do que daria tempo na mão. Isso deixa a manutenção mais rápida e mais consistente. A decisão, porém, continua com uma pessoa sênior, com nome e responsabilidade pelo que entra em produção. Rápido, sim. No automático, não.",
+        text: "Usamos IA para ler código desconhecido, procurar problema, testar mais do que daria tempo na mão e medir o que importa: desempenho, estrutura de dados, tempo de resposta e custo de infraestrutura. Isso deixa a manutenção mais rápida e mais consistente, sempre atrás da melhor prática para aquele sistema, não da moda da semana. A decisão, porém, continua com uma pessoa sênior, com nome e responsabilidade pelo que entra em produção. Rápido, sim. No automático, não.",
       },
       {
         lead: "O contrato muda com o mês.",
@@ -375,7 +375,7 @@ export const pt = {
     label: "Sobre",
     title: "Pequena por escolha. Sênior por necessidade.",
     paragraphs: [
-      "A Klock nasceu em 2020, em Cuiabá, e continua pequena por escolha. Trabalhamos com agências e software houses do Brasil, dos Estados Unidos e da Europa, começando por Portugal, Reino Unido e Holanda, atendendo a empresa ou o cliente dela, conforme o contrato, cuidando de sistemas em produção que não podem parar e sistemas atuais que precisam continuar evoluindo.",
+      "A Klock nasceu em 2020, em Cuiabá, e continua pequena por escolha. Trabalhamos para agências e software houses do Brasil, dos Estados Unidos e da Europa, começando por Portugal, Reino Unido e Holanda, cuidando dos sistemas delas e dos clientes delas, conforme o contrato: mantemos, melhoramos, corrigimos e atualizamos, com a casa em ordem e sem medo de tocar no código que outra pessoa escreveu. Vale para o sistema em produção que não pode parar e para o sistema atual que precisa continuar evoluindo.",
       "São mais de dez anos de experiência em plataformas web e sistemas distribuídos, com pouca gente e muita responsabilidade. Nenhuma vontade de virar uma fábrica de devs. Sênior por necessidade, direto no trato.",
     ],
   },

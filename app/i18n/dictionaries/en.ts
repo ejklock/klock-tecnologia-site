@@ -55,7 +55,7 @@ export const en: Dictionary = {
     label: "Why Klock",
     title: "Not just another developer.",
     intro:
-      "Good developers are not rare. Rare is someone who walks into a system that is already running, gets it quickly, watches the security side and is still there when the month gets busy. That is the job.",
+      "Klock exists to solve client problems with technology, including the one nobody wants to touch: the system that is already running, paying the bills and unable to stop. Good developers are not rare. Rare is someone who walks into that system, gets it quickly, watches the security side and is still there when the month gets busy. That is the job.",
     paragraphs: [
       {
         lead: "You or your client.",
@@ -67,7 +67,7 @@ export const en: Dictionary = {
       },
       {
         lead: "AI helps. Humans decide.",
-        text: "AI helps us read unfamiliar code, hunt for problems and test more than hands alone would manage. That makes maintenance faster and more consistent. The call, though, stays with a named senior human who answers for what reaches production. Faster, yes. On autopilot, no.",
+        text: "AI helps us read unfamiliar code, hunt for problems, test more than hands alone would manage, and measure what matters: performance, data structures, response times and infrastructure cost. That makes maintenance faster and more consistent, chasing the right practice for that system rather than this week's fashion. The call, though, stays with a named senior human who answers for what reaches production. Faster, yes. On autopilot, no.",
       },
       {
         lead: "The contract flexes with the month.",
@@ -377,7 +377,7 @@ export const en: Dictionary = {
     label: "About",
     title: "Small by choice. Senior by necessity.",
     paragraphs: [
-      "Klock started in 2020 in Cuiabá, Brazil, and stays small by choice. We work with agencies and software houses in Brazil, the United States and Europe, starting with Portugal, the United Kingdom and the Netherlands, serving the company or its client as the contract sets out, looking after systems in production that cannot stop, and current ones that need to keep moving.",
+      "Klock started in 2020 in Cuiabá, Brazil, and stays small by choice. We work for agencies and software houses in Brazil, the United States and Europe, starting with Portugal, the United Kingdom and the Netherlands, looking after their systems and their clients' systems, as the contract sets out. We maintain, improve, fix and update, keep the house in order, and we are not afraid to touch code someone else wrote. That covers the production system that cannot stop and the current one that still needs to move.",
       "More than ten years of experience with web platforms and distributed systems, few people and heavy responsibility. No ambition to become a developer factory. Senior by necessity, straight in how we deal.",
     ],
   },
