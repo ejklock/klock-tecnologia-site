@@ -123,7 +123,7 @@ export const en: Dictionary = {
     paragraphs: [
       {
         lead: "Look after what is already running.",
-        text: "Bug fixes, version and library updates, tests and small improvements across Laravel, PHP and CodeIgniter, Node and NestJS, React and Next. The system keeps working while it gets better, and it improves in parts: a full rewrite only when it truly makes sense, with the reason explained in plain English. Shipping is part of the care. Docker and automated publishing properly kept, the same path from code to live, every time. Less manual ritual, fewer Friday surprises.",
+        text: "Bug fixes, version and library updates, tests and small improvements across Laravel, PHP and CodeIgniter, Node and NestJS, React and Next. Rust earns its place where a service needs speed and a smaller bill, without rewriting the whole system. Laravel in Rust stays on our bench for now, tested carefully before anyone trusts it with production. The system keeps working while it gets better, and it improves in parts: a full rewrite only when it truly makes sense, with the reason explained in plain English. Shipping is part of the care, too: Docker, AWS and Terraform where the infrastructure calls for it, Laravel Cloud or Hostinger where the system already lives. The path from code to live stays written down and repeatable, every time. Less manual ritual, fewer Friday surprises.",
       },
       {
         lead: "Connect it without taking the rest down.",
@@ -385,7 +385,7 @@ export const en: Dictionary = {
     eyebrow: "Founder",
     name: "Evaldo Klock",
     role: "Senior software engineer",
-    bio: "10+ years building web platforms and distributed systems with Node.js, NestJS, TypeScript, PHP/Laravel and AWS. Works with clients in Brazil, the United States and Europe and leads the development of Relent.",
+    bio: "10+ years building web platforms and distributed systems across Laravel, Node.js and Rust, with infrastructure on AWS and Terraform. Works with clients in Brazil, the United States and Europe and leads the development of Relent.",
     links: {
       github: "GitHub",
       linkedin: "LinkedIn",

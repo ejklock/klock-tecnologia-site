@@ -561,6 +561,10 @@ test.describe("v2 json-ld", () => {
       "Laravel",
       "PHP",
       "AWS",
+      "Rust",
+      "Terraform",
+      "Laravel Cloud",
+      "Hostinger",
       "AI-assisted software engineering",
       "Model Context Protocol (MCP)",
       "Retrieval-Augmented Generation (RAG)",
@@ -1453,6 +1457,10 @@ test.describe("v2 llms", () => {
       expect(home).toContain(lead);
     }
     expect(body).not.toContain("tags:");
+    expect(body).toContain("## Stack and infrastructure");
+    expect(body).toContain(
+      "Day to day: Laravel, PHP, CodeIgniter, Node, NestJS, React, Next, TypeScript and Rust. Infrastructure and hosting: Docker, AWS, Terraform, Laravel Cloud and Hostinger, depending on where the system already lives. Laravel in Rust is followed and tested carefully. It is not sold as production ready.",
+    );
     expect(body).toContain("AI discovers. Code repeats.");
 
     expect(body).toContain(`[Relent](${SITE}/en/relent):`);
