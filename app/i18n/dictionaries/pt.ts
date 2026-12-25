@@ -1,6 +1,6 @@
 export const pt = {
   meta: {
-    title: "Klock Tecnologia | Sistema em produção precisa de dono.",
+    title: "Klock Tecnologia | Cuidar do que funciona também é engenharia.",
     description:
       "Parceiro sênior de agências no Brasil, nos EUA e na Europa: sistema em produção, integrações, segurança e agentes com controle, conforme o contrato.",
   },
@@ -20,7 +20,7 @@ export const pt = {
   },
   hero: {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA · Europa"],
-    title: "Sistema em produção precisa de dono.",
+    title: "Cuidar do que funciona também é engenharia.",
     subtitle:
       "Manutenção, modernização aos poucos e segurança para agências e software houses no Brasil, nos Estados Unidos e na Europa. A gente cobre o dev único nas férias e entra na medida do mês, sem travar o sistema. Atendemos você ou o seu cliente, do jeito que ficar combinado em contrato.",
     map: {
@@ -400,7 +400,7 @@ export const pt = {
   skipLink: "Pular para o conteúdo",
   footer: {
     label: "Rodapé",
-    tagline: "Sistema em produção precisa de dono. Parceiro de agências e software houses no Brasil, nos EUA e na Europa.",
+    tagline: "Cuidar do que funciona também é engenharia. Parceiro de agências e software houses no Brasil, nos EUA e na Europa.",
     navigation: "Navegação",
     social: "Redes",
     rights: "Todos os direitos reservados.",
