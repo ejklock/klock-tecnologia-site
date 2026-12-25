@@ -18,7 +18,7 @@ export function localizedMetadata(locale: Locale, path: string, meta: PageMeta):
     alt:
       locale === "pt"
         ? "Cuidar do que funciona também é engenharia. Klock Tecnologia"
-        : "Looking after what works is engineering too. Klock Tecnologia",
+        : "Keeping what works running is engineering too. Klock Tecnologia",
   };
 
   return {

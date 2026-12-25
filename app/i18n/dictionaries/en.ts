@@ -2,7 +2,7 @@ import type { Dictionary } from "./pt";
 
 export const en: Dictionary = {
   meta: {
-    title: "Klock Tecnologia | Looking after what works is engineering too.",
+    title: "Klock Tecnologia | Keeping what works running is engineering too.",
     description:
       "Senior partner for agencies in Brazil, the US and Europe: production systems, integrations, security and agents under control, as the contract sets out.",
   },
@@ -22,7 +22,7 @@ export const en: Dictionary = {
   },
   hero: {
     strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA · Europe"],
-    title: "Looking after what works is engineering too.",
+    title: "Keeping what works running is engineering too.",
     subtitle:
       "Maintenance, gradual modernization and security for agencies and software houses in Brazil, the United States and Europe. Backup when your only developer is away, senior help sized to the month, and the system keeps running. We work with you or your client, on the terms agreed in the contract.",
     map: {
@@ -402,7 +402,7 @@ export const en: Dictionary = {
   skipLink: "Skip to content",
   footer: {
     label: "Footer",
-    tagline: "Looking after what works is engineering too. Partner to agencies and software houses in Brazil, the USA and Europe.",
+    tagline: "Keeping what works running is engineering too. Partner to agencies and software houses in Brazil, the USA and Europe.",
     navigation: "Navigation",
     social: "Social",
     rights: "All rights reserved.",
