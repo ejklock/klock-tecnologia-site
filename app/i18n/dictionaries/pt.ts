@@ -121,7 +121,7 @@ export const pt = {
     paragraphs: [
       {
         lead: "Cuidar do que já roda.",
-        text: "Correção de erro, atualização de versão e de bibliotecas, testes e melhorias pequenas, em Laravel, PHP e CodeIgniter, Node e NestJS, React e Next. O sistema continua trabalhando enquanto melhora, e evolui por partes: reescrever do zero só quando fizer sentido, com o motivo explicado em português claro. Subir para produção também faz parte do cuidado. Docker e deploy automático bem mantidos, o mesmo caminho do código ao ar, toda vez. Menos ritual manual, menos surpresa na sexta-feira.",
+        text: "Correção de erro, atualização de versão e de bibliotecas, testes e melhorias pequenas, em Laravel, PHP e CodeIgniter, Node e NestJS, React e Next. Quando um trecho pede desempenho e conta menor, Rust entra no serviço certo, sem reescrever o sistema inteiro. E o Laravel em Rust a gente estuda e testa com calma, sem pressa de colocar em produção o que ainda está amadurecendo. O sistema continua trabalhando enquanto melhora, e evolui por partes: reescrever do zero só quando fizer sentido, com o motivo explicado em português claro. Subir para produção também faz parte do cuidado: Docker, AWS e Terraform quando a infraestrutura pede, Laravel Cloud ou Hostinger quando o sistema já mora lá. O caminho do código ao ar fica registrado e repetível, toda vez. Menos ritual manual, menos surpresa na sexta-feira.",
       },
       {
         lead: "Ligar sem derrubar o resto.",
@@ -383,7 +383,7 @@ export const pt = {
     eyebrow: "Fundador",
     name: "Evaldo Klock",
     role: "Engenheiro de software sênior",
-    bio: "Mais de 10 anos em plataformas web e sistemas distribuídos com Node.js, NestJS, TypeScript, PHP/Laravel e AWS. Atende clientes no Brasil, nos Estados Unidos e na Europa e lidera o desenvolvimento do Relent.",
+    bio: "Mais de 10 anos em plataformas web e sistemas distribuídos com Laravel, Node.js e Rust, e infraestrutura em AWS e Terraform. Atende clientes no Brasil, nos Estados Unidos e na Europa e lidera o desenvolvimento do Relent.",
     links: {
       github: "GitHub",
       linkedin: "LinkedIn",
