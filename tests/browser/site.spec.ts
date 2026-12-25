@@ -67,7 +67,7 @@ test.describe("home page", () => {
 
   test("English home is translated", async ({ page }) => {
     await page.goto("/en");
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Looking after what works is engineering too.");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Keeping what works running is engineering too.");
     await expect(
       page.getByRole("heading", { name: "Look after it. Connect it. Protect it. Keep it moving." }),
     ).toBeVisible();
@@ -505,7 +505,7 @@ test.describe("v2 footer", () => {
     },
     {
       path: "/en/relent",
-      tagline: "Looking after what works is engineering too. Partner to agencies and software houses in Brazil, the USA and Europe.",
+      tagline: "Keeping what works running is engineering too. Partner to agencies and software houses in Brazil, the USA and Europe.",
       label: "Footer",
       links: ["Services", "Security", "Products", "↳ Relent", "Open source", "About", "Contact"],
       relent: "/en/relent",
@@ -594,7 +594,7 @@ test.describe("v2 meta", () => {
     },
     {
       path: "/en",
-      title: "Klock Tecnologia | Looking after what works is engineering too.",
+      title: "Klock Tecnologia | Keeping what works running is engineering too.",
       description:
         "Senior partner for agencies in Brazil, the US and Europe: production systems, integrations, security and agents under control, as the contract sets out.",
     },
@@ -667,7 +667,7 @@ test.describe("v2 hero", () => {
     {
       locale: "en",
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA · Europe"],
-      title: "Looking after what works is engineering too.",
+      title: "Keeping what works running is engineering too.",
       subtitle:
         "Maintenance, gradual modernization and security for agencies and software houses in Brazil, the United States and Europe. Backup when your only developer is away, senior help sized to the month, and the system keeps running. We work with you or your client, on the terms agreed in the contract.",
       mapLabel:
@@ -1431,7 +1431,7 @@ test.describe("v2 llms", () => {
     const home = await (await request.get("/en")).text();
     await request.dispose();
 
-    expect(body.startsWith(`# Klock Tecnologia\n\n> Looking after what works is engineering too.\n\n> ${description}`)).toBe(true);
+    expect(body.startsWith(`# Klock Tecnologia\n\n> Keeping what works running is engineering too.\n\n> ${description}`)).toBe(true);
     expect(body).toContain(
       "[See the recommendations on LinkedIn](https://www.linkedin.com/in/ejklock/details/recommendations/)",
     );
@@ -1523,7 +1523,7 @@ test.describe("direction D motion", () => {
   test("reduced motion keeps content visible", async ({ page }) => {
     await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto("/en");
-    await expect(page.getByRole("heading", { level: 1, name: "Looking after what works is engineering too." })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1, name: "Keeping what works running is engineering too." })).toBeVisible();
     await expect(page.locator("#services .prose__paragraph").first()).toBeVisible();
     const track = page.locator("#testimonials .card-slider__track");
     await track.scrollIntoViewIfNeeded();
