@@ -17,8 +17,8 @@ export function localizedMetadata(locale: Locale, path: string, meta: PageMeta):
     height: 630,
     alt:
       locale === "pt"
-        ? "Sistema em produção precisa de dono. Klock Tecnologia"
-        : "A system in production needs an owner. Klock Tecnologia",
+        ? "Cuidar do que funciona também é engenharia. Klock Tecnologia"
+        : "Looking after what works is engineering too. Klock Tecnologia",
   };
 
   return {

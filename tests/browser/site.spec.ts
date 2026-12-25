@@ -51,7 +51,7 @@ test.describe("locale routing", () => {
 test.describe("home page", () => {
   test("Portuguese home shows services, Relent, clients, founder and contact", async ({ page }) => {
     await page.goto("/pt");
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Sistema em produção precisa de dono.");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Cuidar do que funciona também é engenharia.");
     await expect(
       page.getByRole("heading", { name: "Cuidar, ligar, proteger, evoluir." }),
     ).toBeVisible();
@@ -67,7 +67,7 @@ test.describe("home page", () => {
 
   test("English home is translated", async ({ page }) => {
     await page.goto("/en");
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("A system in production needs an owner.");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Looking after what works is engineering too.");
     await expect(
       page.getByRole("heading", { name: "Look after it. Connect it. Protect it. Keep it moving." }),
     ).toBeVisible();
@@ -497,7 +497,7 @@ test.describe("v2 footer", () => {
   const cases = [
     {
       path: "/pt",
-      tagline: "Sistema em produção precisa de dono. Parceiro de agências e software houses no Brasil, nos EUA e na Europa.",
+      tagline: "Cuidar do que funciona também é engenharia. Parceiro de agências e software houses no Brasil, nos EUA e na Europa.",
       label: "Rodapé",
       links: ["Serviços", "Segurança", "Produtos", "↳ Relent", "Open source", "Sobre", "Contato"],
       relent: "/pt/relent",
@@ -505,7 +505,7 @@ test.describe("v2 footer", () => {
     },
     {
       path: "/en/relent",
-      tagline: "A system in production needs an owner. Partner to agencies and software houses in Brazil, the USA and Europe.",
+      tagline: "Looking after what works is engineering too. Partner to agencies and software houses in Brazil, the USA and Europe.",
       label: "Footer",
       links: ["Services", "Security", "Products", "↳ Relent", "Open source", "About", "Contact"],
       relent: "/en/relent",
@@ -588,13 +588,13 @@ test.describe("v2 meta", () => {
   const cases = [
     {
       path: "/pt",
-      title: "Klock Tecnologia | Sistema em produção precisa de dono.",
+      title: "Klock Tecnologia | Cuidar do que funciona também é engenharia.",
       description:
         "Parceiro sênior de agências no Brasil, nos EUA e na Europa: sistema em produção, integrações, segurança e agentes com controle, conforme o contrato.",
     },
     {
       path: "/en",
-      title: "Klock Tecnologia | A system in production needs an owner.",
+      title: "Klock Tecnologia | Looking after what works is engineering too.",
       description:
         "Senior partner for agencies in Brazil, the US and Europe: production systems, integrations, security and agents under control, as the contract sets out.",
     },
@@ -654,7 +654,7 @@ test.describe("v2 hero", () => {
     {
       locale: "pt",
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brasil · EUA · Europa"],
-      title: "Sistema em produção precisa de dono.",
+      title: "Cuidar do que funciona também é engenharia.",
       subtitle:
         "Manutenção, modernização aos poucos e segurança para agências e software houses no Brasil, nos Estados Unidos e na Europa. A gente cobre o dev único nas férias e entra na medida do mês, sem travar o sistema. Atendemos você ou o seu cliente, do jeito que ficar combinado em contrato.",
       mapLabel:
@@ -667,7 +667,7 @@ test.describe("v2 hero", () => {
     {
       locale: "en",
       strip: ["Klock Tecnologia", "Est. 2020", "Cuiabá, BR", "Brazil · USA · Europe"],
-      title: "A system in production needs an owner.",
+      title: "Looking after what works is engineering too.",
       subtitle:
         "Maintenance, gradual modernization and security for agencies and software houses in Brazil, the United States and Europe. Backup when your only developer is away, senior help sized to the month, and the system keeps running. We work with you or your client, on the terms agreed in the contract.",
       mapLabel:
@@ -1431,7 +1431,7 @@ test.describe("v2 llms", () => {
     const home = await (await request.get("/en")).text();
     await request.dispose();
 
-    expect(body.startsWith(`# Klock Tecnologia\n\n> A system in production needs an owner.\n\n> ${description}`)).toBe(true);
+    expect(body.startsWith(`# Klock Tecnologia\n\n> Looking after what works is engineering too.\n\n> ${description}`)).toBe(true);
     expect(body).toContain(
       "[See the recommendations on LinkedIn](https://www.linkedin.com/in/ejklock/details/recommendations/)",
     );
@@ -1488,7 +1488,7 @@ test.describe("direction D motion", () => {
       .locator("#hero .slogan")
       .evaluate((el) => getComputedStyle(el).fontFamily);
     expect(family).toContain("Inter Tight");
-    await expect(page.getByRole("heading", { level: 1, name: "Sistema em produção precisa de dono." })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1, name: "Cuidar do que funciona também é engenharia." })).toBeVisible();
 
     const situations = page.locator("#use-cases");
     // 3 situation cards plus the aria-hidden loop copy for the drift.
@@ -1523,7 +1523,7 @@ test.describe("direction D motion", () => {
   test("reduced motion keeps content visible", async ({ page }) => {
     await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto("/en");
-    await expect(page.getByRole("heading", { level: 1, name: "A system in production needs an owner." })).toBeVisible();
+    await expect(page.getByRole("heading", { level: 1, name: "Looking after what works is engineering too." })).toBeVisible();
     await expect(page.locator("#services .prose__paragraph").first()).toBeVisible();
     const track = page.locator("#testimonials .card-slider__track");
     await track.scrollIntoViewIfNeeded();
